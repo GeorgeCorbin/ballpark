@@ -120,5 +120,5 @@ if subprocess.run(['systemctl','is-active','--quiet','pm2-ballpark']).returncode
     run(['systemctl','start','pm2-ballpark'])
 run(['systemctl','start','ballpark-certbot-renew.timer'])
 run([certbot,'renew','--cert-name','ballpark-ip','--dry-run'])
-run(['curl','--fail','--silent','https://'+ip+'/api/health'])
+run(['curl','--fail','--silent','--connect-to',ip+':443:127.0.0.1:443','https://'+ip+'/api/health'])
 print('\nBallpark production server is healthy at https://'+ip)

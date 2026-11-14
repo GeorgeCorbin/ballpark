@@ -9,7 +9,15 @@ The application is **not live yet**. Infrastructure already created in the sandb
 - AWS lists the instance at $12/month. No snapshots or managed database have been provisioned.
 - Bootstrap instructions were submitted as launch user data; their completion has not been verified because this workspace cannot connect using SSH.
 
-The managed workspace can make proxied HTTP API calls, but direct TCP connections fail and its TCP proxy is unavailable. Its GitHub integration also substitutes a different account's authentication. **The intended repository is `GeorgeCorbin/ballpark`, not `geocorbin/ballpark`.** The resume command uses your Doppler token from the deployment host's normal Git connection instead of that integration.
+The managed workspace can make HTTP API calls but cannot make direct SSH connections. The code is now pushed to the correct private repository, `GeorgeCorbin/ballpark`.
+
+## Preferred: GitHub Actions
+
+The workflow **Deploy Ballpark to Lightsail** (`.github/workflows/deploy.yml`) performs the deployment from a GitHub-hosted runner. Its one-time prerequisite is the encrypted repository Actions secret `BALLPARK_DOPPLER_TOKEN`. Copy its value from Doppler `ballpark/prd`, key `BALLPARK_GITHUB_ACTIONS_DOPPLER_TOKEN`; this is a service token scoped to that config. Do not put the value in code, a workflow input, or chat.
+
+Once that encrypted secret is present, run the workflow on `main`. It uses the role and installer described below; it does not push code again or require a personal GitHub token for checkout. At preparation time, the connected API credential allowed pushing code and reading workflow runs but rejected Actions-secret management with HTTP 403, so the initial secret entry required the repository owner.
+
+## Alternative: a trusted computer
 
 Run the following from a trusted Mac/Linux computer with Python 3.10+, Git, and outbound SSH access. Use the complete source archive containing `ballpark-main.bundle`, or a Git checkout. From its `ballpark` directory:
 

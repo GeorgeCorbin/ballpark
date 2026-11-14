@@ -20,6 +20,10 @@ The execution role does not currently grant Route 53 access. The owner plans to 
 
 The owner-specified repository is `https://github.com/GeorgeCorbin/ballpark.git` (private). Do not substitute the connected integration's `geocorbin` account for the owner's account.
 
-This managed environment supplies a connected GitHub integration credential even when a request provides a different Authorization token. Its integration cannot currently resolve the owner-specified private repository. The classic personal access token stored in Doppler must be verified independently on the deployment host as part of its normal Git setup; validate the authenticated username before using it. Keep tokens out of Git remote URLs, command arguments, logs, and committed configuration. Prefer a repository-scoped deploy credential for ongoing pull access rather than persisting a broad personal token on the host.
+The Doppler GitHub credential now authenticates as `GeorgeCorbin`, and the prepared source is pushed to the correct private repository. The managed workspace's connected integration previously substituted another identity; that path is no longer being used for the successful Git push. Do not substitute any other account for the owner-specified repository.
+
+The API credential can push source and read Actions runs, but Actions secret management is denied. The deployment workflow expects encrypted repository secret `BALLPARK_DOPPLER_TOKEN`. Its value is stored in Doppler `ballpark/prd` as `BALLPARK_GITHUB_ACTIONS_DOPPLER_TOKEN`, a service token scoped to that config. The repository owner must perform that one-time encrypted-secret entry if the API cannot.
+
+The workflow checks out the source using its read-only GitHub Actions token, then fetches deployment secrets from Doppler and assumes the AWS execution role. A personal GitHub token is not persisted on the deployment host.
 
 Never paste access tokens, AWS secret keys, or SSH private keys into chat. Update Doppler or the environment's secret settings.

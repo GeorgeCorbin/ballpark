@@ -101,6 +101,8 @@ with tempfile.TemporaryDirectory() as d:
             sftp.chmod('/tmp/ballpark-runtime.json',0o600);sftp.close()
             command(ssh,'sudo python3 /tmp/ballpark-install.py 2>&1')
             command(ssh,'rm -f /tmp/ballpark-push.py /tmp/ballpark-install.py /tmp/ballpark.bundle')
+        with urllib.request.urlopen('https://'+ip+'/api/health',timeout=30) as response:
+            if json.load(response).get('status')!='ok':raise RuntimeError('Public HTTPS health check failed')
         print('Deployed:',REPO,'→','https://'+ip)
         print('Admin password is stored only in Doppler as BALLPARK_ADMIN_PASSWORD.')
     finally:ssh.close()
