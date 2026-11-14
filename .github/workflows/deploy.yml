@@ -5,12 +5,12 @@ on:
       operation:
         description: Deploy the release or verify the live game
         type: choice
-        options: [deploy, verify]
+        options: [deploy, verify, inspect]
         default: deploy
 permissions:
   contents: read
 concurrency:
-  group: ballpark-production
+  group: ${{ inputs.operation == 'inspect' && 'ballpark-inspection' || 'ballpark-production' }}
   cancel-in-progress: false
 jobs:
   deploy:

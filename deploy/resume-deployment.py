@@ -87,6 +87,21 @@ def main():
     ssh.connect(ip,username=access['username'],pkey=private,allow_agent=False,look_for_keys=False,timeout=15)
     try:
         print('SSH connected with AWS-verified host keys.',flush=True)
+        if os.environ.get('BALLPARK_OPERATION')=='inspect':
+            diagnostic="""import pathlib,subprocess
+commands=[['systemctl','is-active','nginx','postgresql','pm2-ballpark'],['curl','--silent','--show-error','--max-time','10','http://127.0.0.1:3001/api/health'],['openssl','x509','-in','/etc/letsencrypt/live/ballpark-ip/fullchain.pem','-noout','-dates','-issuer','-ext','subjectAltName']]
+for args in commands:
+ print('Inspect:',args[0],flush=True);subprocess.run(args,check=False)
+p=pathlib.Path('/var/log/letsencrypt/letsencrypt.log')
+if p.exists():
+ print('Recent certificate status:',flush=True)
+ lines=p.read_text(errors='replace').splitlines()
+ selected=[line for line in lines if any(word in line.lower() for word in ['random delay','error','warning','info:','challenge failed','renewal','certificate saved'])]
+ print('\n'.join(selected[-35:]),flush=True)
+else:print('No certificate log exists yet.',flush=True)
+"""
+            command(ssh,'sudo python3 -c '+shlex.quote(diagnostic)+' 2>&1')
+            return
         if os.environ.get('BALLPARK_OPERATION')=='verify':
             verify_public_game(ssh,ip)
             return
