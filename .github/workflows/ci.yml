@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     services:
       postgres:
@@ -28,9 +28,11 @@ jobs:
       APP_URL: http://localhost:3000
       SESSION_SECRET: isolated-ci-only-session-secret-at-least-32-characters
       NEXT_TELEMETRY_DISABLED: '1'
+      PLAYWRIGHT_SERVER_COMMAND: npm run start
+      PLAYWRIGHT_CHROMIUM_EXECUTABLE: ''
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: '24'
           cache: npm
@@ -41,4 +43,14 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: npx playwright install --with-deps chromium
-      - run: npm run test:e2e
+      - name: Browser tests against the production build
+        run: npm run test:e2e
+        timeout-minutes: 5
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: browser-test-diagnostics
+          path: |
+            test-results/
+            playwright-report/
+          retention-days: 7

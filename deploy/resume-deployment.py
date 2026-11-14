@@ -1,7 +1,7 @@
 """Resume this deployment from a trusted computer with direct SSH connectivity.
 Requires DOPPLER_TOKEN; fetches all other credentials from ballpark/prd.
 """
-import base64,hashlib,http.cookiejar,io,json,os,pathlib,re,secrets,shlex,shutil,subprocess,sys,tempfile,urllib.request
+import base64,hashlib,http.cookiejar,io,json,os,pathlib,re,secrets,shlex,shutil,subprocess,sys,tempfile,urllib.request,socket
 import boto3,paramiko
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 ROLE='arn:aws:iam::793545131910:role/AIAgentExecutionRole'
@@ -77,6 +77,11 @@ def main():
     ls=session.client('lightsail')
     access=ls.get_instance_access_details(instanceName='ballpark-prod',protocol='ssh')['accessDetails']
     ip=ls.get_instance(instanceName='ballpark-prod')['instance']['publicIpAddress']
+    try:
+        domain_ready=all(ip in socket.gethostbyname_ex(host)[2] for host in ['ballparkit.xyz','www.ballparkit.xyz'])
+    except socket.gaierror:domain_ready=False
+    target_host='ballparkit.xyz' if domain_ready else ip
+    if not domain_ready:print('::warning::Domain DNS is not delegated yet. Keeping the working HTTPS IP origin; rerun deployment after propagation.',flush=True)
     ssh=paramiko.SSHClient()
     for host in access['hostKeys']:
         parts=host['publicKey'].split()
@@ -103,7 +108,7 @@ else:print('No certificate log exists yet.',flush=True)
             command(ssh,'sudo python3 -c '+shlex.quote(diagnostic)+' 2>&1')
             return
         if os.environ.get('BALLPARK_OPERATION')=='verify':
-            verify_public_game(ssh,'ballparkit.xyz')
+            verify_public_game(ssh,target_host)
             return
         with tempfile.TemporaryDirectory() as temp:
             bundle=pathlib.Path(temp)/'ballpark.bundle'
@@ -147,7 +152,7 @@ with tempfile.TemporaryDirectory() as d:
                 password=secrets.token_urlsafe(24);salt=secrets.token_hex(24)
                 digest=hashlib.scrypt(password.encode(),salt=salt.encode(),n=16384,r=8,p=1,maxmem=64*1024*1024,dklen=64).hex()
                 updates.update(ADMIN_PASSWORD_HASH=salt+':'+digest,BALLPARK_ADMIN_PASSWORD=password)
-            updates['APP_URL']='https://ballparkit.xyz'
+            updates['APP_URL']='https://'+target_host
             doppler('POST',updates);data.update(updates)
             appenv={k:data[k] for k in ['DATABASE_URL','APP_URL','SESSION_SECRET','ADMIN_PASSWORD_HASH']}
             appenv.update(RESET_HOUR_UTC='0',NEXT_PUBLIC_GA_ID=data.get('NEXT_PUBLIC_GA_ID',''),PORT='3001')
@@ -155,9 +160,9 @@ with tempfile.TemporaryDirectory() as d:
                 f.chmod(0o600)
                 f.write(json.dumps({'ip':ip,'env':appenv}))
             sftp.chmod('/tmp/ballpark-runtime.json',0o600);sftp.close()
-            command(ssh,'sudo python3 /tmp/ballpark-install.py 2>&1')
+            command(ssh,'sudo flock -w 30 /var/lock/ballpark-deploy.lock python3 /tmp/ballpark-install.py 2>&1')
             command(ssh,'rm -f /tmp/ballpark-push.py /tmp/ballpark-install.py /tmp/ballpark-bootstrap.sh /tmp/ballpark.bundle')
-        verify_public_game(ssh,'ballparkit.xyz')
+        verify_public_game(ssh,target_host)
         print('Deployed:',REPO,'→','https://'+ip)
         print('Admin password is stored only in Doppler as BALLPARK_ADMIN_PASSWORD.')
     finally:ssh.close()

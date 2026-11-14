@@ -13,6 +13,7 @@ if os.geteuid()!=0:raise SystemExit('This installer requires sudo on the dedicat
 config_path=pathlib.Path('/tmp/ballpark-runtime.json')
 config=json.loads(config_path.read_text())
 ip=config['ip'];env=config['env'];root=pathlib.Path('/srv/ballpark')
+domain_ready=urllib.parse.urlparse(env['APP_URL']).hostname=='ballparkit.xyz'
 if not re.fullmatch(r'\d+\.\d+\.\d+\.\d+',ip):raise SystemExit('Expected a public IPv4 address')
 if not pathlib.Path('/var/lib/ballpark/bootstrap-ready').exists():
     subprocess.run(['cloud-init','status','--wait'],check=False)
@@ -108,16 +109,9 @@ if not link.exists():link.symlink_to(site)
 run(['nginx','-t']);run(['systemctl','reload','nginx'])
 certbot='/opt/certbot/bin/certbot'
 cert=['certonly','--non-interactive','--agree-tos','--register-unsafely-without-email','--preferred-profile','shortlived','--webroot','--webroot-path',str(acme),'--ip-address',ip,'-d','ballparkit.xyz','-d','www.ballparkit.xyz','--expand']
-# Wait for registry delegation before asking ACME to validate the new hostnames.
-import socket,time
-for attempt in range(60):
-    try:
-        ready=all(ip in socket.gethostbyname_ex(host)[2] for host in ['ballparkit.xyz','www.ballparkit.xyz'])
-    except socket.gaierror:ready=False
-    if ready:break
-    print('Waiting for public domain DNS propagation...',flush=True)
-    time.sleep(15)
-else:raise SystemExit('Domain DNS has not propagated; existing HTTPS remains available. Retry deployment later.')
+if not domain_ready:
+    cert=cert[:cert.index('-d')]+['--expand']
+    https=https.replace('server_name ballparkit.xyz;',f'server_name {ip} ballparkit.xyz www.ballparkit.xyz;')
 # Validate the challenge path against staging before requesting a trusted certificate.
 run([certbot,*cert,'--staging','--cert-name','ballpark-ip-staging'])
 run([certbot,*cert,'--cert-name','ballpark-ip'])
@@ -129,7 +123,7 @@ redirect=f'''server {{
  return 301 https://ballparkit.xyz$request_uri;
 }}
 '''
-site.write_text(http+https+redirect)
+site.write_text(http+https+(redirect if domain_ready else ''))
 run(['nginx','-t']);run(['systemctl','reload','nginx'])
 pathlib.Path('/etc/systemd/system/ballpark-certbot-renew.service').write_text('''[Unit]
 Description=Renew Ballpark IP certificate
