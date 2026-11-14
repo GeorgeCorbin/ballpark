@@ -101,7 +101,8 @@ https=f'''server {{
  }}
 }}
 '''
-site.write_text(http+(https if pathlib.Path('/etc/letsencrypt/live/ballpark-ip/fullchain.pem').exists() else ''))
+fallback=https.replace('server_name ballparkit.xyz;',f'server_name {ip} ballparkit.xyz www.ballparkit.xyz;')
+site.write_text(http+(fallback if pathlib.Path('/etc/letsencrypt/live/ballpark-ip/fullchain.pem').exists() else ''))
 link=pathlib.Path('/etc/nginx/sites-enabled/ballpark')
 if not link.exists():link.symlink_to(site)
 run(['nginx','-t']);run(['systemctl','reload','nginx'])
