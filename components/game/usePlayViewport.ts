@@ -17,7 +17,6 @@ export function usePlayViewport(enabled: boolean) {
         const viewport = window.visualViewport;
         root.style.setProperty('--play-height', `${viewport?.height ?? window.innerHeight}px`);
         root.style.setProperty('--play-top', `${viewport?.offsetTop ?? 0}px`);
-        root.dataset.playHeight = (viewport?.height ?? innerHeight) < 450 ? 'short' : 'full';
       });
     };
     update();
@@ -30,7 +29,6 @@ export function usePlayViewport(enabled: boolean) {
       document.body.style.overflow = previous[1];
       root.style.removeProperty('--play-height');
       root.style.removeProperty('--play-top');
-      delete root.dataset.playHeight;
       window.removeEventListener('resize', update);
       window.visualViewport?.removeEventListener('resize', update);
       window.visualViewport?.removeEventListener('scroll', update);

@@ -26,7 +26,9 @@ This is server and business-logic coverage, not a claim of whole-application or 
 - Request schemas, hostile origins, forged scores, active-answer privacy, invalid JSON, and safe outage responses.
 - Persistent anonymous cookies, secure production options, tampered/expired admin sessions, secret rotation and scrypt passwords.
 - Source verification, publication eligibility, valid calendar dates, distinct scheduled questions, immutable scheduled content, draft edits and chronological scheduling.
-- Complete five-question browser games, refresh recovery, automatic timeouts, compact layouts, WCAG checks, spoiler-free native/clipboard sharing, live homepage rollover, and nonblocking page turns with reduced-motion support.
+- Complete five-question browser games, refresh recovery, automatic timeouts, compact layouts, WCAG checks, spoiler-free native/clipboard sharing, and live homepage rollover.
+- Unchanged question/control geometry on focus, visual viewport resizing and panning, layout viewport resizing, and keyboard dismissal at three mobile widths; longest reviewed question/reference at 320×360 and 375×360.
+- Visible page-turn geometry at multiple frames and uninterrupted answering during slowed playback; homepage animation triggered once on entering view, finite playback, no horizontal overflow, and reduced-motion support.
 
 Mocks isolate browser APIs, Next's request cookie store, and one deliberate database-outage test. Database transaction and scheduling tests use PostgreSQL rather than mocked Prisma outcomes. Fixtures are explicitly unpublished test content and are cleaned up after each suite.
 

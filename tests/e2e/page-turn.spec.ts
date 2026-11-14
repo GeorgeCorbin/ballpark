@@ -11,10 +11,6 @@ for (const reduced of [false, true]) {
     await expect(page.locator(".play-page-turn")).toHaveCount(0);
     await page.getByLabel("Your educated guess").fill("500");
     await page.getByRole("button", { name: "Lock in guess" }).click();
-    // Deliberately prolong the decorative animation to catch interaction gates.
-    await page.addStyleTag({
-      content: ".play-page-turn{animation-duration:30s!important}",
-    });
     const started = page.waitForResponse(
       (r) =>
         r.url().endsWith("/api/game") &&
@@ -38,12 +34,33 @@ for (const reduced of [false, true]) {
         await leaf.evaluate((el) => getComputedStyle(el).animationName),
       ).toBe("none");
       await expect(leaf).not.toBeVisible();
-    } else
-      expect(
-        await leaf.evaluate((el) =>
-          el.getAnimations().some((a) => a.playState === "running"),
-        ),
-      ).toBe(true);
+    } else {
+      const frames = await leaf.evaluate(el => {
+        const animation = el.getAnimations()[0];
+        const duration = Number(animation.effect!.getTiming().duration);
+        animation.pause();
+        const frames = [0, 300, 600].map(time => {
+          animation.currentTime = time;
+          const style = getComputedStyle(el);
+          const box = el.getBoundingClientRect();
+          const clip = el.parentElement!.getBoundingClientRect();
+          return { transform: style.transform, opacity: Number(style.opacity), shadow: style.boxShadow, visibleHeight: Math.min(box.bottom, clip.bottom) - Math.max(box.top, clip.top) };
+        });
+        // Slow the real animation to prove controls work while the sheet moves.
+        animation.currentTime = 0;
+        animation.playbackRate = .02;
+        animation.play();
+        return { duration, frames };
+      });
+      expect(frames.duration).toBeGreaterThanOrEqual(650);
+      expect(frames.duration).toBeLessThanOrEqual(1200);
+      expect(new Set(frames.frames.map(frame => frame.transform)).size).toBe(3);
+      for (const frame of frames.frames) {
+        expect(frame.opacity).toBeGreaterThan(.5);
+        expect(frame.shadow).not.toBe('none');
+        expect(frame.visibleHeight).toBeGreaterThan(30);
+      }
+    }
     await expect(page.getByLabel("Your educated guess")).toBeEditable({
       timeout: 3000,
     });

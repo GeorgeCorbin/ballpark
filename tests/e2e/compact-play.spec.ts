@@ -55,13 +55,13 @@ for (const viewport of [{ width: 320, height: 568 }, { width: 375, height: 667 }
   });
 }
 
-test('question and reference remain usable with a keyboard-sized viewport', async ({ page }) => {
-  await page.setViewportSize({ width: 375, height: 667 });
+for (const width of [320, 375]) test(`question and reference remain usable with a keyboard-sized viewport at ${width}px`, async ({ page }) => {
+  await page.setViewportSize({ width, height: 667 });
   await page.goto('/');
   await page.getByRole('button', { name: 'Play today’s game' }).click();
   await page.getByLabel('Your educated guess').fill('500');
-  await page.setViewportSize({ width: 375, height: 360 });
-  await expect(page.locator('html')).toHaveAttribute('data-play-height', 'short');
+  await page.setViewportSize({ width, height: 360 });
+  await expect(page.locator('.play-shell')).toHaveCSS('height', '360px');
   await fits(page, ['.play-header', '#question-title', '.play-timer', '.play-input', '.play-reference-button', '.play-primary']);
   await page.getByRole('button', { name: 'Reveal reference' }).click();
   await expect(page.locator('.play-reference')).toBeVisible();
@@ -77,5 +77,59 @@ test('question and reference remain usable with a keyboard-sized viewport', asyn
   await page.getByRole('button', { name: 'Reveal reference' }).click();
   await expect(page.locator('.play-reference')).toBeVisible();
   await fits(page, ['#question-title', '.play-input', '.play-reference', '.play-primary']);
-  await page.screenshot({animations:'disabled',path:'docs/previews/compact-keyboard.png'});
+  if (width === 375) await page.screenshot({animations:'disabled',path:'docs/previews/compact-keyboard.png'});
 });
+
+for (const width of [320, 375, 390]) {
+  test(`question geometry stays fixed through keyboard opening and closing at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 740 });
+    await page.goto('/');
+    await page.getByRole('button', { name: 'Play today’s game' }).click();
+    await expect(page.getByLabel('Your educated guess')).toBeVisible();
+    await page.evaluate(() => document.fonts.ready);
+    const selectors = ['.play-header', '.play-card', '#question-title', '.play-timer', '.play-input', '.play-reference-button', '.play-primary'];
+    const boxes = () => page.evaluate(selectors => selectors.map(selector => {
+      const el = document.querySelector(selector)!;
+      const { x, y, width, height } = el.getBoundingClientRect();
+      return { x, y: y - (visualViewport?.offsetTop ?? 0), width, height, fontSize: getComputedStyle(el).fontSize };
+    }), selectors);
+    const before = await boxes();
+    await page.getByLabel('Your educated guess').focus();
+    expect(await boxes()).toEqual(before);
+    // iOS resizes the visual viewport while keeping the layout viewport intact.
+    await page.evaluate(() => {
+      Object.defineProperty(visualViewport, 'height', { configurable: true, get: () => 360 });
+      visualViewport!.dispatchEvent(new Event('resize'));
+    });
+    await expect(page.locator('.play-shell')).toHaveCSS('height', '360px');
+    expect(await boxes()).toEqual(before);
+    await fits(page, selectors);
+    await page.getByLabel('Your educated guess').fill('500');
+    // Safari can pan the visual viewport to the focused input. Keep the same
+    // on-screen geometry even when its offset changes during keyboard entry.
+    await page.evaluate(() => {
+      Object.defineProperty(visualViewport, 'offsetTop', { configurable: true, get: () => 24 });
+      visualViewport!.dispatchEvent(new Event('scroll'));
+    });
+    await expect(page.locator('.play-shell')).toHaveCSS('top', '24px');
+    expect(await boxes()).toEqual(before);
+    await page.evaluate(() => {
+      delete (visualViewport as unknown as {offsetTop?: number}).offsetTop;
+      visualViewport!.dispatchEvent(new Event('scroll'));
+    });
+    await expect(page.locator('.play-shell')).toHaveCSS('top', '0px');
+    // Android/browser configurations may resize the layout viewport as well.
+    await page.setViewportSize({ width, height: 360 });
+    expect(await boxes()).toEqual(before);
+    await fits(page, selectors);
+    await page.getByLabel('Your educated guess').blur();
+    await page.evaluate(() => {
+      delete (visualViewport as unknown as {height?: number}).height;
+      visualViewport!.dispatchEvent(new Event('resize'));
+    });
+    await page.setViewportSize({ width, height: 740 });
+    await expect(page.locator('.play-shell')).toHaveCSS('height', '740px');
+    expect(await boxes()).toEqual(before);
+    await expect(page.getByLabel('Your educated guess')).toHaveValue('500');
+  });
+}

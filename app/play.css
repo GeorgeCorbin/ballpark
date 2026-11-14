@@ -35,22 +35,7 @@
 .play-result-meta{font:11px/1.5 'Courier New',monospace;margin:0}.play-result-meta>span{margin:0 7px}.play-reset{font:10px/1.5 'Courier New',monospace;margin:0;color:var(--muted)}.play-reset strong{color:var(--ink);white-space:nowrap}
 @media(max-height:740px),(max-width:400px){.play-main{padding:15px 0 18px}.play-header{min-height:54px}.play-card{padding:20px;gap:14px}.play-question h1{font-size:29px;margin:3px 0 8px}.play-guess-form{gap:12px}.play-input{min-height:57px}.play-reveal-heading h1,.play-results h1{font-size:28px}.play-card .play-points{font-size:77px}.play-discovery{font-size:17px}.play-card .play-total{font-size:96px}}
 @media(max-height:620px){.play-card{padding:16px;gap:10px}.play-header{min-height:48px}.play-question h1{font-size:26px;margin:2px 0 5px}.play-input{min-height:52px}.play-reference-button,.play-reference{min-height:48px;padding:8px 10px}.play-card .play-primary{min-height:48px;padding:10px 14px}.play-card .play-points{font-size:65px;margin:5px 0 0}.play-reveal-heading h1,.play-results h1{font-size:25px}.play-comparison{padding:10px 0}.play-comparison strong{font-size:30px}.play-discovery{font-size:16px}.play-unit{margin-top:-5px}.play-card .play-total{font-size:80px}.play-score-row>div{padding:8px 0;gap:4px}.play-main{padding:12px 0}.play-results{gap:10px}}
-/* Keyboard-sized viewports retain the question and both actions. */
-html[data-play-height=short] .play-shell{padding-top:0;padding-bottom:0}
-html[data-play-height=short] .play-header{min-height:36px}.play-header button:focus-visible{outline-offset:-3px}
-html[data-play-height=short] .play-header>button{height:34px}.play-header>button:focus-visible{outline-offset:-3px}
-html[data-play-height=short] .play-brand{font-size:22px}html[data-play-height=short] .play-brand svg{width:20px;height:20px}
-html[data-play-height=short] .play-main{padding:7px 0}
-html[data-play-height=short] .play-card{padding:10px 14px;gap:7px}
-html[data-play-height=short] .play-round{min-height:24px;font-size:10px}html[data-play-height=short] .play-timer{font-size:24px}
-html[data-play-height=short] .play-clock-track{margin-top:-3px;height:2px}
-html[data-play-height=short] .play-question h1{font-size:21px;line-height:1.15;margin:0}
-html[data-play-height=short] .play-guess-form{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-html[data-play-height=short] .play-input{grid-column:1/-1;min-height:44px}html[data-play-height=short] .play-input input{font-size:29px;padding:3px 6px}html[data-play-height=short] .play-input input::placeholder{font-size:25px}
-html[data-play-height=short] .play-reference-button,html[data-play-height=short] .play-reference{min-height:48px;gap:5px;padding:6px;font-size:11px}
-html[data-play-height=short] .play-reference-button{flex-wrap:wrap;justify-content:center;align-content:center;row-gap:3px}html[data-play-height=short] .play-reference-button strong{font-size:12px}html[data-play-height=short] .play-reference-button>span{width:100%;text-align:center;margin:0;font-size:9px}
-html[data-play-height=short] .play-reference p{font-size:11px}html[data-play-height=short] .play-reference small{display:none}html[data-play-height=short] .play-reference svg{width:14px}
-html[data-play-height=short] .play-card .play-primary{min-height:48px;font-size:10px;padding:8px;letter-spacing:.3px;gap:4px}
+.play-header button:focus-visible{outline-offset:-3px}
 @media(prefers-reduced-motion:reduce){.play-clock-track>div{transition:none}}
 
 /* Match the clubhouse score pad: wire binding, ruled stock, and red pencil. */
@@ -87,20 +72,60 @@ html[data-play-height=short] .play-card .play-primary{min-height:48px;font-size:
 .play-reference p{font-style:italic}
 .play-question .play-primary{box-shadow:inset 0 0 0 3px var(--orange),inset 0 0 0 4px #fff4d657,2px 2px 0 #263b4b22}
 
-/* A blank paper leaf turns behind the ink. Content is never hidden, delayed,
-   transformed, or made inert; the server starts the visible question normally. */
-.play-page-motion{position:absolute;inset:1px;z-index:0;overflow:hidden;contain:paint;pointer-events:none}
-.play-page-turn{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transform-origin:left center;background:#fbf4df;box-shadow:5px 2px 9px #263b4b25;animation:scorebook-page-turn 240ms cubic-bezier(.2,.7,.25,1) both;backface-visibility:hidden}
-.play-page-turn:after{content:'';position:absolute;top:0;right:0;bottom:0;width:22px;background:linear-gradient(90deg,transparent,#d5c8a466 60%,#fff8e7);border-radius:0 0 65% 0;box-shadow:3px 1px 5px #263b4b14}
-@keyframes scorebook-page-turn{0%{opacity:1;transform:perspective(900px) rotateY(-24deg) skewY(-1deg)}65%{opacity:.7}100%{opacity:0;transform:perspective(900px) rotateY(-88deg) skewY(-2deg)}}
+/* A ruled sheet lifts around the spiral binding. The ink stays on the usable
+   new page above it; the turning leaf and its cast shadow never catch taps. */
+.play-page-motion{position:absolute;inset:1px;z-index:0;overflow:hidden;contain:paint;pointer-events:none;perspective:950px}
+.play-page-turn{position:absolute;inset:0;pointer-events:none;transform-origin:center top;background:repeating-linear-gradient(0deg,transparent 0 27px,#52687a26 27px 28px),linear-gradient(100deg,#e4d7b6,#fff9e8 45%,#ded0ab);border-bottom:1px solid #a49671;box-shadow:0 16px 18px #263b4b45;animation:scorebook-page-turn 950ms cubic-bezier(.35,.05,.25,1) both;backface-visibility:visible}
+.play-page-turn:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#93815c55,transparent 22%,#fffbed88 78%);border-radius:0 0 50% 8%;box-shadow:inset 0 -9px 12px #93815c44}
+@keyframes scorebook-page-turn{
+  0%{opacity:1;transform:rotateX(0deg);border-radius:0}
+  35%{opacity:1;transform:rotateX(28deg);border-radius:0 0 35% 8%}
+  75%{opacity:1;transform:rotateX(72deg);border-radius:0 0 12% 3%}
+  100%{opacity:0;transform:rotateX(170deg);border-radius:0}
+}
 @media(max-height:620px){.play-input{min-height:57px;padding-top:12px}.play-input input{font-size:34px}.play-input input::placeholder{font-size:28px}.play-at-bat b{font-size:26px}}
-html[data-play-height=short] .play-round{padding-bottom:3px}
-html[data-play-height=short] .play-at-bat{font-size:8px;gap:4px}
-html[data-play-height=short] .play-at-bat b{font-size:22px}
-html[data-play-height=short] .play-input{min-height:48px;padding-top:10px}
-html[data-play-height=short] .play-input .play-input-caption{top:2px;font-size:7px}
-html[data-play-height=short] .play-input #guess-unit{font-size:8px;padding:4px 3px 4px 6px}
-html[data-play-height=short] .play-question:after{left:6px}
-html[data-play-height=short] .play-reference-button strong{font-size:9px}
 @media(prefers-reduced-motion:reduce){.play-page-turn{display:none;animation:none}}
 @media(max-width:359px){.play-brand{font-size:24px}.play-brand svg{width:22px;height:22px}.play-header{gap:8px}}
+
+/* Mobile uses one keyboard-ready layout from first paint. Height changes only
+   clip the empty space below it: no centering, type resize, or button reflow. */
+@media(max-width:760px){
+  .play-shell{padding-top:0;padding-bottom:0}
+  .play-header{min-height:44px;height:44px;gap:8px}
+  .play-brand{font-size:25px}.play-brand svg{width:23px;height:23px}
+  .play-header>span{font-size:9px}.play-header>button{height:44px}
+  .play-main:has(.play-question){justify-content:flex-start;padding:18px 0 8px;flex:none}
+  .play-question{padding:12px 14px;gap:8px;flex:none}
+  .play-question .play-round{min-height:30px;padding-bottom:4px}
+  .play-question .play-at-bat{font-size:8px;gap:4px}
+  .play-question .play-at-bat b{font-size:24px}
+  .play-question .play-timer{font-size:25px;min-width:51px}
+  .play-question .play-clock-track{margin-top:-8px;height:2px}
+  .play-question h1{font-size:22px;line-height:1.15;letter-spacing:-.6px;min-height:76px;margin:0;display:flex;align-items:center}
+  .play-question .play-guess-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+  .play-question .play-input{grid-column:1/-1;min-height:52px;padding-top:10px}
+  .play-question .play-input input{font-size:30px;padding:3px 6px;outline-width:2px}
+  .play-question .play-input input::placeholder{font-size:27px}
+  .play-question .play-input-caption{top:3px;font-size:7px}
+  .play-question .play-input #guess-unit{font-size:8px;padding:4px 3px 4px 7px}
+  .play-question .play-reference-button,.play-question .play-reference{min-height:72px;padding:6px;gap:5px}
+  .play-question .play-reference-button{flex-wrap:wrap;align-content:center;justify-content:center;row-gap:4px}
+  .play-question .play-reference-button strong{font-size:10px}
+  .play-question .play-reference-button>span{width:100%;margin:0;text-align:center;font-size:9px}
+  .play-question .play-reference p{font-size:12px;line-height:1.2}
+  .play-question .play-reference small{display:none}.play-question .play-reference svg{display:none}
+  .play-question .play-primary{min-height:72px;padding:8px;font-size:10px;letter-spacing:.3px;gap:4px}
+}
+@media(max-width:359px){
+  .play-main:has(.play-question){padding-top:14px}
+  .play-question{padding:10px 14px}
+  .play-question h1{font-size:20px;min-height:92px}
+  .play-question .play-reference-button,.play-question .play-reference,.play-question .play-primary{min-height:64px}
+  .play-question .play-reference p{font-size:11px}
+  .play-question .play-reference-button strong{font-size:9px}
+  .play-question .play-primary{font-size:9px}
+}
+
+/* Focus marks the writing line without drawing a new box around the field. */
+.play-input:focus-within{border-bottom-color:var(--orange);box-shadow:0 1px 0 var(--orange);background-color:#a63e3206}
+.play-input input:focus-visible{outline:none}
