@@ -1,17 +1,25 @@
 # Deployment access
 
-Doppler access has been verified for project `ballpark`, config `prd`. Secret names used are `GITHUB_ACCESS_TOKEN`, `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, and `AWS_REGION`. Credentials are fetched only into process memory and are never committed. The configured AWS region is `us-east-1`.
+Doppler project `ballpark`, config `prd`, stores `GITHUB_ACCESS_TOKEN`, `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, and `AWS_REGION`. Fetch secret values only into process memory or protected application configuration; never commit them. The configured region is `us-east-1`.
 
-## AWS
+## AWS execution role
 
-The authenticated IAM principal is `AIAgentIdentity`. AWS explicitly denied Lightsail read operations because no identity-based policy allowed them. An AWS account administrator can attach the policy in `deploy/aws-lightsail-policy.json` to that identity. It grants listed Lightsail deployment operations in `us-east-1`; it does not grant IAM administration, instance deletion, unrelated AWS services, or general AWS administrator access. The writes cover Lightsail resources in that region, so they are not a substitute for operational care around existing projects. Review or narrow the policy using your organization's existing policies as appropriate.
+The baseline credentials must only call `sts:AssumeRole` for:
 
-If Lightsail has never been initialized in this account, an administrator may also need to initialize its service-linked role. Do not grant the deployment agent broad IAM access to work around that.
+`arn:aws:iam::793545131910:role/AIAgentExecutionRole`
 
-For a Route 53-hosted domain, `deploy/aws-route53-policy.example.json` shows separate optional DNS permissions. Replace the hosted-zone placeholder with the chosen zone before use. This example is not required when DNS is managed elsewhere. Domain/subdomain selection is still needed before DNS records or public HTTPS can be configured.
+Use the returned temporary access key, secret key, and session token for **every** Lightsail request. Do not use the baseline IAM principal for Lightsail operations or modify its permissions. The execution role already grants `lightsail:*` in the sandbox account.
+
+For AWS CLI users, configure a role profile whose `role_arn` is the ARN above and whose `source_profile` is the baseline profile. Use that execution profile explicitly for all deployment commands. SDK callers should use an assumed-role session with automatic refresh for long deployments. Verify the assumed-role identity before provisioning.
+
+The intended instance is `ballpark-prod`, using Ubuntu 24.04, the 2 GB `small_3_0` bundle in `us-east-1a`, with a dedicated `ballpark-static-ip`. The bundle is listed by AWS at $12/month; additional snapshots or other resources are billed separately. Keep PostgreSQL and the application port private; expose Nginx on 80/443. A dedicated deployment key is stored securely, never in this repository.
+
+The execution role does not currently grant Route 53 access. The owner plans to register a domain with Cloudflare later. Until then, public IP certificates are supported by Let's Encrypt's short-lived profile with Certbot 5.4+ using HTTP webroot validation. Such certificates require frequent automated renewal and an Nginx reload hook. A later Cloudflare domain can point to the same static IP.
 
 ## GitHub
 
-The intended private repository is `geocorbin/ballpark`. Repository creation has been rejected by the GitHub API. This environment supplies the connected GitHub integration credential even when a request provides a different Authorization token: a read-only request with a deliberately invalid token still authenticated as `geocorbin`. Consequently, the Doppler-stored classic personal access token has not been independently validated; the observed creation rejection belongs to the managed GitHub integration path. Do not replace the Doppler token solely on that evidence. The connection must support the required repository operations, or the owner can create an empty private repository and grant the integration access. Access must allow writing the source. The optional GitHub Actions workflow also requires workflow-write access. A repository owner can alternatively create an empty private repository and grant the connected GitHub integration access to it.
+The owner-specified repository is `https://github.com/GeorgeCorbin/ballpark.git` (private). Do not substitute the connected integration's `geocorbin` account for the owner's account.
 
-Never paste personal access tokens, AWS secret keys, or SSH private keys into chat. Update the existing Doppler configuration or the environment's secret settings.
+This managed environment supplies a connected GitHub integration credential even when a request provides a different Authorization token. Its integration cannot currently resolve the owner-specified private repository. The classic personal access token stored in Doppler must be verified independently on the deployment host as part of its normal Git setup; validate the authenticated username before using it. Keep tokens out of Git remote URLs, command arguments, logs, and committed configuration. Prefer a repository-scoped deploy credential for ongoing pull access rather than persisting a broad personal token on the host.
+
+Never paste access tokens, AWS secret keys, or SSH private keys into chat. Update Doppler or the environment's secret settings.
