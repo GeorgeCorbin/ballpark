@@ -1,0 +1,87 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+model Question {
+  id String @id @default(cuid())
+  text String
+  category String
+  difficulty String @default("medium")
+  unit String
+  target String
+  low String?
+  high String?
+  reference String
+  explanation String
+  fact String @default("")
+  sources Json
+  verifiedAt DateTime?
+  status String @default("draft")
+  eligible Boolean @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  slots Slot[]
+}
+model Challenge {
+  id String @id @default(cuid())
+  date String @unique
+  number Int @unique
+  slots Slot[]
+  games Game[]
+}
+model Slot {
+  id String @id @default(cuid())
+  challengeId String
+  questionId String
+  position Int
+  challenge Challenge @relation(fields:[challengeId], references:[id])
+  question Question @relation(fields:[questionId], references:[id])
+  @@unique([challengeId,position])
+  @@unique([challengeId,questionId])
+}
+model Player {
+  id String @id
+  createdAt DateTime @default(now())
+  games Game[]
+}
+model Game {
+  id String @id @default(cuid())
+  playerId String
+  challengeId String
+  startedAt DateTime @default(now())
+  completedAt DateTime?
+  total Int @default(0)
+  player Player @relation(fields:[playerId], references:[id])
+  challenge Challenge @relation(fields:[challengeId], references:[id])
+  rounds Round[]
+  @@unique([playerId,challengeId])
+}
+model Round {
+  id String @id @default(cuid())
+  gameId String
+  position Int
+  deadline DateTime
+  referenceUsed Boolean @default(false)
+  guess String?
+  score Int?
+  accuracy Int?
+  submittedAt DateTime?
+  game Game @relation(fields:[gameId], references:[id])
+  @@unique([gameId,position])
+}
+model Event {
+  id String @id @default(cuid())
+  name String
+  playerId String
+  challengeId String?
+  data Json?
+  createdAt DateTime @default(now())
+}
+model RateLimit {
+  key String @id
+  count Int
+  until DateTime
+}

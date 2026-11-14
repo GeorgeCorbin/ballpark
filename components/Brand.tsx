@@ -1,0 +1,3 @@
+import { ChartNoAxesColumnIncreasing, CircleHelp } from 'lucide-react';
+import { BaseballMark } from './ScorebookArt';
+export default function Brand(){return <header className="header"><a href="/" className="brand" aria-label="Ballpark home"><BaseballMark className="brand-baseball"/><span>Ballpark<span className="brand-period">.</span></span><span className="brand-subtitle">THE DAILY<br/>GUESSING CLUB</span></a><nav><a href="/about" aria-label="How to play"><CircleHelp size={20}/><span>The rulebook</span></a><a href="/stats" aria-label="Your statistics"><ChartNoAxesColumnIncreasing size={21}/><span>Your scorebook</span></a><span className="daily-link">NO CLEATS. JUST CURIOSITY.</span></nav></header>}

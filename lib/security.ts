@@ -1,0 +1,10 @@
+import { cookies } from 'next/headers';
+import { randomUUID,createHmac,timingSafeEqual,scryptSync } from 'node:crypto';
+import { db } from './db';
+export async function player(){const jar=await cookies();let id=jar.get('bp_player')?.value;if(!id||!/^[0-9a-f-]{36}$/.test(id)){id=randomUUID();jar.set('bp_player',id,{httpOnly:true,sameSite:'lax',secure:process.env.NODE_ENV==='production',maxAge:60*60*24*730,path:'/'});}return id;}
+export function sameOrigin(req:Request){const origin=req.headers.get('origin');if(origin && origin!==new URL(process.env.APP_URL??req.url).origin)throw new Error('Invalid origin');}
+export async function limit(key:string,max=120){const now=new Date();const count=await db.$transaction(async tx=>{await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${key}))`;const old=await tx.rateLimit.findUnique({where:{key}});if(!old||old.until<=now){await tx.rateLimit.upsert({where:{key},create:{key,count:1,until:new Date(+now+60000)},update:{count:1,until:new Date(+now+60000)}});return 1;}return (await tx.rateLimit.update({where:{key},data:{count:{increment:1}}})).count;});if(count>max)throw new Error('Too many requests. Please wait a minute.');}
+function sign(v:string){const secret=process.env.SESSION_SECRET;if(!secret||secret.length<32)throw new Error('Admin authentication is not configured');return createHmac('sha256',secret).update(v).digest('hex');}
+export function session(){const v=String(Date.now()+8*3600000);return v+'.'+sign(v);}
+export async function isAdmin(){try{const v=(await cookies()).get('bp_admin')?.value??'';const [expires,sig]=v.split('.');const expected=sign(expires);return Number(expires)>Date.now()&&sig?.length===expected.length&&timingSafeEqual(Buffer.from(sig),Buffer.from(expected));}catch{return false;}}
+export function passwordValid(password:string){const [salt,hash]=(process.env.ADMIN_PASSWORD_HASH??'').split(':');if(!salt||!hash)return false;const test=scryptSync(password,salt,64).toString('hex');return test.length===hash.length&&timingSafeEqual(Buffer.from(test),Buffer.from(hash));}

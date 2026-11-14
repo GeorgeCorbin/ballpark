@@ -1,0 +1,52 @@
+# Ballpark
+
+A mobile-first daily Fermi estimation game. Five guesses, 25 seconds each, and an optional reference that trades 15 points for 10 seconds. Next.js App Router, React, TypeScript, Tailwind 4, Lucide, Prisma and PostgreSQL. No account or paid service required.
+
+## Run locally
+
+Requirements: Node 22.12+ and PostgreSQL 16+. From this directory:
+
+```sh
+npm ci
+cp .env.example .env
+# Set DATABASE_URL to your local PostgreSQL database.
+# Set SESSION_SECRET and ADMIN_PASSWORD_HASH to enable admin.
+npm run db:migrate
+npm run db:seed
+npm run dev
+```
+
+Open http://localhost:3000. A PostgreSQL container works too, bound to localhost with a dedicated database and credentials. The current development workspace already has a local `ballpark-db` container and an ignored `.env`; these are not production credentials. To create an admin hash, use `node scripts/admin-password.mjs`. Admin access is at `/admin`.
+
+```sh
+npm test                  # unit + real PostgreSQL integration tests
+npx playwright test       # run against a running localhost:3000 app
+npm run build
+npm start
+```
+
+Playwright uses `/usr/bin/chromium` when present, otherwise its installed Chromium. You can override it with `PLAYWRIGHT_CHROMIUM_EXECUTABLE`; run `npx playwright install chromium` for the bundled browser. It starts a local development server when needed. Integration and browser tests require the seeded challenge for today. Use a dedicated test database; tests create temporary anonymous players. `docs/desktop-home.png` and `docs/mobile-home.png` are browser screenshots.
+
+## Architecture
+
+- `lib/game/rules.ts`: centralized ratio scoring, 100-digit decimal arithmetic, date boundaries, streaks, share thresholds.
+- `lib/game/service.ts`: PostgreSQL transactions and per-player advisory locks serialize all official mutations. Unique constraints provide a second defense against replay and duplicate rounds. Deadlines survive refreshes and background tabs. References are charged once and cannot extend expired rounds. Request position checks reject stale double-clicks.
+- `app/api/game`: validated, same-origin mutations. HttpOnly anonymous cookie identifies server progress. Client clocks are offset from the server. Draft guesses are saved after 250ms of inactivity; expiration uses the latest server-saved valid guess. The UI submits on expiration, and any later request finalizes an overdue round. No background worker is required. Offline unsaved keystrokes cannot be recovered or awarded after the deadline.
+- Answers and sources are omitted from active-round responses. Only submitted rounds include answer details. The question bank is server-only.
+- `app/api/admin`: scrypt password verification, HMAC-signed eight-hour session, HttpOnly/SameSite cookies, server authorization, shared DB rate limiting, validated editorial workflow, transactional scheduling. Public admin HTML is a sign-in shell; private content requires authentication.
+- Schedule dates use UTC with `RESET_HOUR_UTC`. Challenge numbers increase with chronological scheduling. No valid schedule means no game; content is never silently generated. Optional future account linkage can extend Player without changing game records.
+- `Event` records power a real rolling-24-hour admin overview. Anonymous active/return metrics refer to browser identities, not verified people. Share actions do not prove delivery. Optional GA4 records custom events without raw guesses.
+
+## Content
+
+The seed has **30 candidates: 5 source-checked, approved questions and 25 unpublished drafts**. Draft targets are explicitly marked non-publishable placeholders; do not approve them without replacing the answer and reviewing sources and references. Five source pages from NASA/USGS were fetched and inspected during implementation; source descriptions record the relevant facts. Mathematical reference comparisons are derived explicitly. The checked initial set leans toward space/geography; more category diversity needs editorial research before release. See `docs/CONTENT.md`.
+
+## Deployment and limits
+
+See [Lightsail deployment](docs/DEPLOYMENT.md) for migrations, seed behavior, HTTPS, dedicated Nginx host, PM2, health checks, logs and backups. No production infrastructure was modified. Operator identity/contact, privacy retention policy and any jurisdiction-specific analytics consent remain deployment responsibilities. No accounts, leaderboards, synthetic player metrics, practice mode or automatically generated questions are included.
+
+## Visual direction
+
+The interface uses an old baseball scorebook theme: navy printing, red pencil, aged paper, spiral bindings, ruled inputs, and five diamond score cells. `components/ScorebookArt.tsx` and `public/baseball-pal.svg` are original flat vector illustrations. `app/scorebook.css` holds the theme separately from base layout styles. The handwriting font is self-hosted Caveat Bold (SIL Open Font License, bundled in `public/fonts/OFL-Caveat.txt`); no runtime font service is required. Mobile previews are saved under `docs/previews/baseball-*.png`.
+
+GitHub Actions validates migrations, seed data, 45 unit/integration tests, a production build, and browser tests against an isolated PostgreSQL service on pushes and pull requests.

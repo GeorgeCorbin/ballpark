@@ -1,0 +1,9 @@
+# Editorial checklist
+
+Research the exact interpretation first. Select credible primary sources; record the source description and verification date, not just a URL. Calculate unit conversions independently. Use sensible accepted ranges for uncertain estimates; the selected target must lie within the range. Explain where the uncertainty comes from. References must be quick, true, and helpful without providing the calculation directly. Check all reference facts too. Preview question and reveal, then approve and enable publication.
+
+The five initial questions were checked against fetched NASA Sun, Earth, Moon and USGS water inventory pages on the implementation date (2026-11-13). The 490–510 second sunlight interval and water/age ranges are editorial tolerances around approximate source values, not quoted scientific confidence intervals. The 10 km cube reference is a direct volume calculation, while seconds/minute and millennium/year are definitions. Other references use the cited NASA Earth Facts. Seed verification dates record the source review on 2026-11-13; installing or re-running the seed does not claim a new source review.
+
+Remaining 25 candidates are explicitly drafts with no asserted target or source. Some container questions still need a specified model and compartment dimensions, packing method, and accessible source. Pizza/bee/rice examples may be too variable for defensible publication and should be replaced if good evidence cannot be found. Avoid near-duplicate questions even when they have distinct IDs; automatic checks detect exact IDs only.
+
+The initial five cannot sustain a daily publication calendar. Research and approve more questions before launch, then schedule five in chronological order. The admin prevents exact-question reuse within seven days. It does not substitute for human editorial review.

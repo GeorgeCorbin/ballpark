@@ -1,0 +1,1 @@
+module.exports={apps:[{name:'ballpark',cwd:process.env.BALLPARK_DIR||'/srv/ballpark',script:'node_modules/next/dist/bin/next',args:'start -H 127.0.0.1 -p '+(process.env.PORT||3001),instances:1,exec_mode:'fork',env:{NODE_ENV:'production'},time:true,max_memory_restart:'450M',kill_timeout:10000,merge_logs:true}]};

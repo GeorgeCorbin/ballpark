@@ -1,0 +1,21 @@
+import {describe,it,expect} from 'vitest';
+import {score,numeric,referenceDeadline,challengeDate,streak,emoji} from '../lib/game/rules';
+import {questionSchema,scheduleSchema} from '../lib/validation';
+describe('ratio scoring',()=>{
+ it.each([['100',100,false,100],['200',100,false,50],['50',100,false,50],['125',100,false,80],['100',100,true,85],['1000',100,true,0],['300',100,false,33]])('scores %s vs %s',(g,t,h,s)=>expect(score(g,String(t),null,null,h).score).toBe(s));
+ it.each([null,undefined,'','0','-1','NaN','Infinity','1e30','1.2.3'])('rejects invalid %s',g=>expect(score(g,'100').score).toBe(0));
+ it('scores ranges relative to closest boundary',()=>{expect(score('120','100','80','120').score).toBe(100);expect(score('40','100','80','120').score).toBe(50);expect(score('240','100','80','120',true).score).toBe(35);});
+ it('retains very large integers',()=>{const n='12345678901234567890123456789012345678901234567890';expect(numeric(n)).toBe(n);expect(score(n,n).score).toBe(100);});
+ it('has consistent emoji thresholds',()=>expect([100,99,75,74,40,39,15,14,0].map(emoji)).toEqual(['🎯','🟩','🟩','🟨','🟨','🟧','🟧','🟥','🟥']));
+});
+describe('clock and daily dates',()=>{
+ it('adds ten seconds without resetting deadline',()=>expect(referenceDeadline(25000,10000)).toBe(35000));
+ it('caps at 35 remaining',()=>expect(referenceDeadline(40000,10000)).toBe(45000));
+ it('uses UTC boundaries and reset offset',()=>{expect(challengeDate(new Date('2026-11-13T00:00:00Z'),0)).toBe('2026-11-13');expect(challengeDate(new Date('2026-11-13T03:59:59Z'),4)).toBe('2026-11-12');});
+ it('tracks completion streaks and breaks missed days',()=>{expect(streak(['2026-11-10','2026-11-11','2026-11-12'],'2026-11-13')).toEqual({current:3,longest:3});expect(streak(['2026-11-10','2026-11-11'],'2026-11-13')).toEqual({current:0,longest:2});});
+});
+describe('editorial validation',()=>{
+ it('rejects repeated questions',()=>expect(scheduleSchema.safeParse({date:'2026-11-14',questionIds:['a','a','b','c','d']}).success).toBe(false));
+ it('rejects invalid dates',()=>expect(scheduleSchema.safeParse({date:'2026-02-31',questionIds:['a','b','c','d','e']}).success).toBe(false));
+ it('rejects unverified publication',()=>expect(questionSchema.safeParse({text:'A valid question?',category:'Science',unit:'items',target:'100',reference:'A good reference',explanation:'An explanation here.',fact:'',sources:[],status:'approved',eligible:true,difficulty:'medium'}).success).toBe(false));
+});

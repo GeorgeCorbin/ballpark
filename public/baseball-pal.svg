@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 300" fill="none">
+<title>Ballpark's little baseball scorekeeper</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(22)"><path d="M0 0v7" stroke="#253b4a" stroke-opacity=".2" stroke-width="1"/></pattern></defs>
+<g stroke="#263b4b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="m92 215-7 39-21 9c-9 4-5 12 3 12h35l9-50m45-10 12 38 22 6c11 3 12 13 0 15h-35l-20-49" fill="#263b4b"/>
+<path d="M58 152c-20 8-27 28-24 45m167-43c16 6 24 16 29 32"/>
+<path d="M26 189c-8-9-14-7-12 0l8 13c-5 3-3 13 5 15 11 3 23-3 23-12l-1-13c-1-7-9-8-10 0l-2 7" fill="#f9eed5"/>
+<path d="m215 179 17-9c9-3 13 5 8 12l-10 12c-6 7-20 2-21-5" fill="#f9eed5"/>
+<path d="M57 87c20-35 80-42 117-15 37 25 43 82 13 119-30 37-87 43-121 10-31-28-34-77-9-114Z" fill="#f9eed5"/>
+<path d="M57 111c-6 42 11 84 47 101-36-4-64-36-64-72 0-19 5-35 14-48" fill="url(#hatch)" stroke="none"/>
+<path d="M62 85c34 24 39 87 6 115m102-126c-31 24-37 94-4 130" stroke="#ad4437"/>
+<path d="m71 103 10-3m-4 17 10-2m-6 18 11-1m-8 18 11 1m-13 17 11 2m-17 15 10 4m73-84-10-3m5 18-10-2m6 19-11-1m8 19-11 1m13 17-11 2m17 15-10 4" stroke="#ad4437" stroke-width="2"/>
+<ellipse cx="109" cy="131" rx="4" ry="7" fill="#263b4b" stroke="none"/><ellipse cx="143" cy="128" rx="4" ry="7" fill="#263b4b" stroke="none"/>
+<path d="M113 153q15 17 29-4"/><path d="m101 113 11-3m24-2 11 2" stroke-width="2"/>
+<path d="M48 91c-2-39 20-66 56-72 29-5 58 11 67 43l-48 25Z" fill="#263b4b"/>
+<path d="M49 86c23-17 47-20 75-16l37-7c17-2 43 4 44 14 0 11-42 13-65 12-33-1-54 7-73 12-11 2-20-5-18-15Z" fill="#ad4437"/>
+<path d="M83 28c-17 13-22 29-22 47m55-52c12 13 17 28 16 43" stroke="#f9eed5" stroke-width="1" opacity=".4"/>
+<path d="m99 38-6 22m4-12c19-12 22 10-2 11m4-18c18-8 18 6-3 9" stroke="#f9eed5" stroke-width="3"/>
+<path d="m108 18-2-5c0-5 9-6 12-1l2 5" fill="#ad4437"/>
+<path d="m70 266 21-1m75 0 18 1" stroke="#f9eed5" stroke-width="1.5"/>
+</g></svg>
