@@ -81,7 +81,7 @@ export function ResultCard({ game, number, streak, reset, copied, onShare, onHom
 }) {
   const references = game.rounds?.filter(r => r.referenceUsed).length ?? 0;
   return <section className="play-card play-results" aria-labelledby="result-title">
-    <p className="play-kicker">Ballpark #{String(number).padStart(3, '0')} · Final score</p>
+    <p className="play-kicker">Ballpark It #{String(number).padStart(3, '0')} · Final score</p>
     <h1 id="result-title">One for <em>the books.</em></h1>
     <div className="total play-total">{game.total}<span>/ 500</span></div>
     <div className="play-score-row" aria-label="Individual question scores">{game.rounds?.map((r, i) => <div key={i}><span aria-hidden="true">{emoji(r.score ?? 0)}</span><strong>{r.score}</strong><small>Q{i + 1}</small></div>)}</div>

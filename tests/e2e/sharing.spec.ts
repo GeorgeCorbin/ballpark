@@ -53,7 +53,7 @@ for (const native of [true, false]) {
       () => (window as unknown as { sharedResult: string }).sharedResult,
     );
     expect(text).toMatch(
-      /^BALLPARK #\d+\n500 \/ 500\n🎯🎯🎯🎯🎯\nReferences: 0\/5\n/,
+      /^BALLPARK IT #\d+\n500 \/ 500\n🎯🎯🎯🎯🎯\nReferences: 0\/5\n/,
     );
     expect(text).toContain(new URL(page.url()).origin);
     expect(text).not.toMatch(

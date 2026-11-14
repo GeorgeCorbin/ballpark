@@ -1,4 +1,4 @@
-# Ballpark
+# Ballpark It
 
 A mobile-first daily Fermi estimation game. Five guesses, 25 seconds each, and an optional reference that trades 15 points for 10 seconds. Next.js App Router, React, TypeScript, Tailwind 4, Lucide, Prisma and PostgreSQL. No account or paid service required.
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 300" fill="none">
-<title>Ballpark's little baseball scorekeeper</title>
+<title>The Ballpark It baseball scorekeeper</title>
 <defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(22)"><path d="M0 0v7" stroke="#253b4a" stroke-opacity=".2" stroke-width="1"/></pattern></defs>
 <g stroke="#263b4b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <path d="m92 215-7 39-21 9c-9 4-5 12 3 12h35l9-50m45-10 12 38 22 6c11 3 12 13 0 15h-35l-20-49" fill="#263b4b"/>
