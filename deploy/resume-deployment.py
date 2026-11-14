@@ -78,10 +78,11 @@ with tempfile.TemporaryDirectory() as d:
  env=dict(os.environ,BALLPARK_GIT_TOKEN=token,GIT_ASKPASS=str(ask),GIT_TERMINAL_PROMPT='0')
  subprocess.run(['git','-C',str(repo),'-c','credential.helper=','push','--set-upstream','origin','main'],env=env,check=True)
 '''
-            remote_script='/tmp/ballpark-push.py'
-            with sftp.open(remote_script,'w') as f:f.write(remote_git)
-            sftp.chmod(remote_script,0o600)
-            command(ssh,'python3 /tmp/ballpark-push.py 2>&1',json.dumps({'token':data['GITHUB_ACCESS_TOKEN']}))
+            if '--skip-github-push' not in sys.argv:
+                remote_script='/tmp/ballpark-push.py'
+                with sftp.open(remote_script,'w') as f:f.write(remote_git)
+                sftp.chmod(remote_script,0o600)
+                command(ssh,'python3 /tmp/ballpark-push.py 2>&1',json.dumps({'token':data['GITHUB_ACCESS_TOKEN']}))
             updates={}
             if not data.get('DATABASE_URL'):
                 updates['DATABASE_URL']='postgresql://ballpark:'+secrets.token_hex(24)+'@127.0.0.1:5432/ballpark'
