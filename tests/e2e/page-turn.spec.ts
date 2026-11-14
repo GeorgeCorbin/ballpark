@@ -77,16 +77,13 @@ test("homepage refreshes the daily challenge when its server reset arrives", asy
     state.nextReset = new Date(
       Date.now() + (loads === 1 ? 1000 : 86400000),
     ).toISOString();
-    state.resetLabel =
-      loads === 1 ? "midnight Pacific Time" : "midnight Test Time";
+
     await route.fulfill({ response, json: state });
   });
   await page.goto("/");
-  await expect(
-    page.getByText("New lineup at midnight Pacific Time."),
-  ).toBeVisible();
-  await expect(page.getByText("New lineup at midnight Test Time.")).toBeVisible(
-    { timeout: 5000 },
+  await expect(page.getByText("A new lineup. Every single day.")).toBeVisible();
+  await expect.poll(() => loads, { timeout: 5000 }).toBe(2);
+  await expect(page.locator(".tomorrow strong")).toContainText(
+    /^(23:59:|24:00:)/,
   );
-  expect(loads).toBe(2);
 });
