@@ -11,3 +11,7 @@ shared/
 library-files/
 
 .next-*/
+
+__pycache__/
+*.py[cod]
+.deploy-venv/
