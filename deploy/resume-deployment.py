@@ -62,6 +62,7 @@ def main():
             sftp.put(str(bundle),'/tmp/ballpark.bundle')
             sftp.chmod('/tmp/ballpark.bundle',0o644)
             sftp.put(str(ROOT/'deploy/install-on-server.py'),'/tmp/ballpark-install.py')
+            sftp.put(str(ROOT/'deploy/bootstrap-server.sh'),'/tmp/ballpark-bootstrap.sh')
             # Push using the owner's Doppler token from the deployment host. No saved PAT.
             remote_git='''import json,os,pathlib,subprocess,tempfile,urllib.request,sys
 v=json.load(sys.stdin);token=v['token']
@@ -100,7 +101,7 @@ with tempfile.TemporaryDirectory() as d:
                 f.write(json.dumps({'ip':ip,'env':appenv}))
             sftp.chmod('/tmp/ballpark-runtime.json',0o600);sftp.close()
             command(ssh,'sudo python3 /tmp/ballpark-install.py 2>&1')
-            command(ssh,'rm -f /tmp/ballpark-push.py /tmp/ballpark-install.py /tmp/ballpark.bundle')
+            command(ssh,'rm -f /tmp/ballpark-push.py /tmp/ballpark-install.py /tmp/ballpark-bootstrap.sh /tmp/ballpark.bundle')
         with urllib.request.urlopen('https://'+ip+'/api/health',timeout=30) as response:
             if json.load(response).get('status')!='ok':raise RuntimeError('Public HTTPS health check failed')
         print('Deployed:',REPO,'→','https://'+ip)
