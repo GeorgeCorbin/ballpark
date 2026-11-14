@@ -1,6 +1,6 @@
 # Lightsail deployment
 
-No infrastructure has been provisioned or deployed. These instructions assume an Ubuntu host you administer. Keep other virtual hosts, databases, ports and PM2 applications intact.
+Ballpark is deployed at https://54.157.124.40 on `ballpark-prod` in `us-east-1`. See [the active deployment runbook](../deploy/RESUME.md) for the assumed role, GitHub Actions workflow, Doppler secret names, and verification results. The general instructions below cover a fresh Ubuntu installation. Keep other virtual hosts, databases, ports and PM2 applications intact.
 
 1. Install Node.js 22.12+ (Node 24 is tested), PostgreSQL 16+, Nginx, PM2 and Certbot from trusted package sources. A 1–2 GB instance should use a single Node process; build elsewhere if RAM is tight. Bind PostgreSQL and Next.js to loopback. Expose only 80/443, plus restricted administration access.
 2. Create a dedicated Linux service user and `/srv/ballpark`; copy this repository there. Create a dedicated PostgreSQL role and database with ownership limited to Ballpark. Use a strong unique DB password; do not grant superuser privileges. Back up first if making changes to an existing server.

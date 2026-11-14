@@ -43,7 +43,7 @@ The seed has **30 candidates: 5 source-checked, approved questions and 25 unpubl
 
 ## Deployment and limits
 
-See [Lightsail deployment](docs/DEPLOYMENT.md) for migrations, seed behavior, HTTPS, dedicated Nginx host, PM2, health checks, logs and backups. No production infrastructure was modified. Operator identity/contact, privacy retention policy and any jurisdiction-specific analytics consent remain deployment responsibilities. No accounts, leaderboards, synthetic player metrics, practice mode or automatically generated questions are included.
+See [Lightsail deployment](docs/DEPLOYMENT.md) for migrations, seed behavior, HTTPS, dedicated Nginx host, PM2, health checks, logs and backups. The application is now deployed at https://54.157.124.40; see [the active runbook](deploy/RESUME.md). Operator identity/contact, privacy retention policy and any jurisdiction-specific analytics consent remain deployment responsibilities. No accounts, leaderboards, synthetic player metrics, practice mode or automatically generated questions are included.
 
 ## Visual direction
 

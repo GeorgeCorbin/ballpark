@@ -103,10 +103,6 @@ else:print('No certificate log exists yet.',flush=True)
             command(ssh,'sudo python3 -c '+shlex.quote(diagnostic)+' 2>&1')
             return
         if os.environ.get('BALLPARK_OPERATION')=='verify':
-            # Recover only the uniquely identifiable automated result from the failed
-            # cleanup at 06:09:47 UTC. Never remove records on an ambiguous match.
-            recovery="""process.loadEnvFile('/srv/ballpark/.env');const{PrismaClient}=require('/srv/ballpark/node_modules/@prisma/client');const db=new PrismaClient();(async()=>{try{const games=await db.game.findMany({where:{startedAt:{gte:new Date('2026-11-14T06:09:45Z'),lt:new Date('2026-11-14T06:09:49Z')},total:6,completedAt:{not:null}},include:{rounds:{orderBy:{position:'asc'}},player:true}});const matches=games.filter(g=>g.rounds.length===5&&g.rounds.every((r,i)=>r.position===i&&r.guess==='100'&&r.referenceUsed===(i===0))&&g.player.createdAt>=new Date('2026-11-14T06:09:45Z')&&g.player.createdAt<new Date('2026-11-14T06:09:49Z'));if(matches.length===1){const id=matches[0].playerId;await db.$transaction(async tx=>{await tx.round.deleteMany({where:{gameId:matches[0].id}});await tx.game.delete({where:{id:matches[0].id}});await tx.event.deleteMany({where:{playerId:id}});await tx.player.delete({where:{id}});await tx.rateLimit.deleteMany({where:{key:'game:'+id}});});console.log('Removed the uniquely matched prior smoke-test result.');}else console.log('Prior smoke-test cleanup matches: '+matches.length+'; no ambiguous deletion performed.');}finally{await db.$disconnect();}})();"""
-            command(ssh,'sudo -u ballpark /usr/bin/env -C /srv/ballpark /usr/local/bin/node -e '+shlex.quote(recovery)+' 2>&1')
             verify_public_game(ssh,ip)
             return
         with tempfile.TemporaryDirectory() as temp:
