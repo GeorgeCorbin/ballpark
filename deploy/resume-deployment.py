@@ -103,7 +103,7 @@ else:print('No certificate log exists yet.',flush=True)
             command(ssh,'sudo python3 -c '+shlex.quote(diagnostic)+' 2>&1')
             return
         if os.environ.get('BALLPARK_OPERATION')=='verify':
-            verify_public_game(ssh,ip)
+            verify_public_game(ssh,'ballparkit.xyz')
             return
         with tempfile.TemporaryDirectory() as temp:
             bundle=pathlib.Path(temp)/'ballpark.bundle'
@@ -147,7 +147,7 @@ with tempfile.TemporaryDirectory() as d:
                 password=secrets.token_urlsafe(24);salt=secrets.token_hex(24)
                 digest=hashlib.scrypt(password.encode(),salt=salt.encode(),n=16384,r=8,p=1,maxmem=64*1024*1024,dklen=64).hex()
                 updates.update(ADMIN_PASSWORD_HASH=salt+':'+digest,BALLPARK_ADMIN_PASSWORD=password)
-            updates['APP_URL']='https://'+ip
+            updates['APP_URL']='https://ballparkit.xyz'
             doppler('POST',updates);data.update(updates)
             appenv={k:data[k] for k in ['DATABASE_URL','APP_URL','SESSION_SECRET','ADMIN_PASSWORD_HASH']}
             appenv.update(RESET_HOUR_UTC='0',NEXT_PUBLIC_GA_ID=data.get('NEXT_PUBLIC_GA_ID',''),PORT='3001')
@@ -157,7 +157,7 @@ with tempfile.TemporaryDirectory() as d:
             sftp.chmod('/tmp/ballpark-runtime.json',0o600);sftp.close()
             command(ssh,'sudo python3 /tmp/ballpark-install.py 2>&1')
             command(ssh,'rm -f /tmp/ballpark-push.py /tmp/ballpark-install.py /tmp/ballpark-bootstrap.sh /tmp/ballpark.bundle')
-        verify_public_game(ssh,ip)
+        verify_public_game(ssh,'ballparkit.xyz')
         print('Deployed:',REPO,'→','https://'+ip)
         print('Admin password is stored only in Doppler as BALLPARK_ADMIN_PASSWORD.')
     finally:ssh.close()
