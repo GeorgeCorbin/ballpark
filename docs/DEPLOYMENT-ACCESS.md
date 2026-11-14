@@ -22,7 +22,7 @@ The owner-specified repository is `https://github.com/GeorgeCorbin/ballpark.git`
 
 The Doppler GitHub credential now authenticates as `GeorgeCorbin`, and the prepared source is pushed to the correct private repository. The managed workspace's connected integration previously substituted another identity; that path is no longer being used for the successful Git push. Do not substitute any other account for the owner-specified repository.
 
-The API credential can push source and read Actions runs, but Actions secret management is denied. The deployment workflow expects encrypted repository secret `BALLPARK_DOPPLER_TOKEN`. Its value is stored in Doppler `ballpark/prd` as `BALLPARK_GITHUB_ACTIONS_DOPPLER_TOKEN`, a service token scoped to that config. The repository owner must perform that one-time encrypted-secret entry if the API cannot.
+The API credential can push source and read Actions runs, but Actions secret management is denied. The deployment workflow expects encrypted repository secret `DOPPLER_TOKEN`. Its value is stored in Doppler `ballpark/prd` as `BALLPARK_GITHUB_ACTIONS_DOPPLER_TOKEN`, a service token scoped to that config. The repository owner must perform that one-time encrypted-secret entry if the API cannot.
 
 The workflow checks out the source using its read-only GitHub Actions token, then fetches deployment secrets from Doppler and assumes the AWS execution role. A personal GitHub token is not persisted on the deployment host.
 

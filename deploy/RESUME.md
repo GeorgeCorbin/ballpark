@@ -13,7 +13,7 @@ The managed workspace can make HTTP API calls but cannot make direct SSH connect
 
 ## Preferred: GitHub Actions
 
-The workflow **Deploy Ballpark to Lightsail** (`.github/workflows/deploy.yml`) performs the deployment from a GitHub-hosted runner. Its one-time prerequisite is the encrypted repository Actions secret `BALLPARK_DOPPLER_TOKEN`. Copy its value from Doppler `ballpark/prd`, key `BALLPARK_GITHUB_ACTIONS_DOPPLER_TOKEN`; this is a service token scoped to that config. Do not put the value in code, a workflow input, or chat.
+The workflow **Deploy Ballpark to Lightsail** (`.github/workflows/deploy.yml`) performs the deployment from a GitHub-hosted runner. Its one-time prerequisite is the encrypted repository Actions secret `DOPPLER_TOKEN`. Copy its value from Doppler `ballpark/prd`, key `BALLPARK_GITHUB_ACTIONS_DOPPLER_TOKEN`; this is a service token scoped to that config. Do not put the value in code, a workflow input, or chat.
 
 Once that encrypted secret is present, run the workflow on `main`. It uses the role and installer described below; it does not push code again or require a personal GitHub token for checkout. At preparation time, the connected API credential allowed pushing code and reading workflow runs but rejected Actions-secret management with HTTP 403, so the initial secret entry required the repository owner.
 
