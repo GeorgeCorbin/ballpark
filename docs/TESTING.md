@@ -20,12 +20,13 @@ This is server and business-logic coverage, not a claim of whole-application or 
 
 ## What the tests protect
 
-- Decimal-safe ratio scoring, ranges, penalty floors, reset boundaries and streaks.
+- Decimal-safe ratio scoring, ranges and penalty floors; Pacific midnight boundaries, 23/25-hour DST days, leap/year boundaries, configurable IANA zones, 25-hour countdowns, and streaks.
+- Real PostgreSQL challenge selection and one-result enforcement across Pacific midnight, including the spring DST change; controlled unscheduled days.
 - Real PostgreSQL concurrency for official games, reference claims, duplicate submissions and rate limiting; saved drafts and authoritative deadline expiry.
 - Request schemas, hostile origins, forged scores, active-answer privacy, invalid JSON, and safe outage responses.
 - Persistent anonymous cookies, secure production options, tampered/expired admin sessions, secret rotation and scrypt passwords.
 - Source verification, publication eligibility, valid calendar dates, distinct scheduled questions, immutable scheduled content, draft edits and chronological scheduling.
-- Complete five-question browser games, refresh recovery, automatic timeouts, compact layouts, WCAG checks, and spoiler-free native/clipboard sharing.
+- Complete five-question browser games, refresh recovery, automatic timeouts, compact layouts, WCAG checks, spoiler-free native/clipboard sharing, live homepage rollover, and nonblocking page turns with reduced-motion support.
 
 Mocks isolate browser APIs, Next's request cookie store, and one deliberate database-outage test. Database transaction and scheduling tests use PostgreSQL rather than mocked Prisma outcomes. Fixtures are explicitly unpublished test content and are cleaned up after each suite.
 

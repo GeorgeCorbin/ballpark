@@ -1,4 +1,6 @@
 import Decimal from 'decimal.js';
+import { challengeDate } from './calendar';
+export { challengeDate, nextReset } from './calendar';
 Decimal.set({ precision: 100 });
 export const RULES = { questions:5, seconds:25, penalty:15, bonus:10, cap:35 } as const;
 export function numeric(value: unknown): string | null {
@@ -12,7 +14,5 @@ export function score(guess: unknown,target:string,low?:string|null,high?:string
  return {accuracy,score:Math.max(0,accuracy-(reference?RULES.penalty:0))};
 }
 export function referenceDeadline(deadline:number,now:number){return Math.min(deadline+RULES.bonus*1000,now+RULES.cap*1000);}
-export function challengeDate(now=new Date(),hour=Number(process.env.RESET_HOUR_UTC??0)){return new Date(now.getTime()-hour*3600000).toISOString().slice(0,10);}
-export function nextReset(now=new Date()){const d=new Date(challengeDate(now));d.setUTCDate(d.getUTCDate()+1);d.setUTCHours(Number(process.env.RESET_HOUR_UTC??0));return d.toISOString();}
 export function streak(dates:string[],today=challengeDate()) { const set=new Set(dates); let d=new Date(today);if(!set.has(today)) d.setUTCDate(d.getUTCDate()-1);let current=0;while(set.has(d.toISOString().slice(0,10))){current++;d.setUTCDate(d.getUTCDate()-1);} let longest=0,run=0,previous='';for(const date of [...set].sort()){run=previous&&Date.parse(date)-Date.parse(previous)===86400000?run+1:1;longest=Math.max(longest,run);previous=date;}return {current,longest}; }
 export function emoji(n:number){return n===100?'🎯':n>=75?'🟩':n>=40?'🟨':n>=15?'🟧':'🟥';}

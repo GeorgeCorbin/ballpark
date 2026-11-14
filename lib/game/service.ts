@@ -1,5 +1,6 @@
 import { db } from '../db';
 import { RULES,challengeDate,nextReset,score,numeric,referenceDeadline,streak } from './rules';
+import { resetTimeZone, resetLabel } from './calendar';
 import type { Prisma } from '@prisma/client';
 export async function gameAction(playerId:string,action:string,guess?:string,position?:number,clock=()=>new Date()){
  return db.$transaction(async tx=>{
@@ -8,8 +9,8 @@ export async function gameAction(playerId:string,action:string,guess?:string,pos
  await tx.player.upsert({where:{id:playerId},create:{id:playerId},update:{}});
  const challenge=await tx.challenge.findUnique({where:{date},include:{slots:{orderBy:{position:'asc'},include:{question:true}}}});
  const history=await tx.game.findMany({where:{playerId,completedAt:{not:null}},include:{challenge:true,rounds:true},orderBy:{completedAt:'desc'}});
- const stats={games:history.length,best:Math.max(0,...history.map(g=>g.total)),average:history.length?Math.round(history.reduce((s,g)=>s+g.total,0)/history.length):0,references:history.reduce((s,g)=>s+g.rounds.filter(r=>r.referenceUsed).length,0),accuracy:history.length?Math.round(history.flatMap(g=>g.rounds).reduce((s,r)=>s+(r.accuracy??0),0)/(history.length*5)):0,...streak(history.map(g=>g.challenge.date)),history:history.map(g=>({date:g.challenge.date,number:g.challenge.number,total:g.total}))};
- const base={date,nextReset:nextReset(now),serverNow:now.toISOString(),stats};
+ const stats={games:history.length,best:Math.max(0,...history.map(g=>g.total)),average:history.length?Math.round(history.reduce((s,g)=>s+g.total,0)/history.length):0,references:history.reduce((s,g)=>s+g.rounds.filter(r=>r.referenceUsed).length,0),accuracy:history.length?Math.round(history.flatMap(g=>g.rounds).reduce((s,r)=>s+(r.accuracy??0),0)/(history.length*5)):0,...streak(history.map(g=>g.challenge.date),date),history:history.map(g=>({date:g.challenge.date,number:g.challenge.number,total:g.total}))};
+ const base={date,nextReset:nextReset(now),resetTimeZone:resetTimeZone(),resetLabel:resetLabel(),serverNow:now.toISOString(),stats};
  if(!challenge||challenge.slots.length!==RULES.questions||challenge.slots.some(s=>s.question.status!=='approved'||!s.question.eligible||!s.question.verifiedAt))return {...base,available:false as const};
  let game=await tx.game.findUnique({where:{playerId_challengeId:{playerId,challengeId:challenge.id}},include:{rounds:{orderBy:{position:'asc'}}}});
  const event=async(name:string,data:Prisma.InputJsonValue={})=>tx.event.create({data:{name,playerId,challengeId:challenge.id,data}});

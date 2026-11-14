@@ -1,6 +1,6 @@
 'use client';
 import { useRef } from 'react';
-import { ArrowRight, Clock3, Lightbulb, Share2, X } from 'lucide-react';
+import { ArrowRight, Lightbulb, Share2, X } from 'lucide-react';
 import type { GameState } from '@/lib/game/service';
 import { emoji } from '@/lib/game/rules';
 
@@ -18,21 +18,22 @@ function short(value: string) {
   return new Intl.NumberFormat('en', { notation: Number(value) < 1e15 ? 'compact' : 'scientific', maximumFractionDigits: 2 }).format(Number(value));
 }
 
-export function QuestionCard({ round, remaining, guess, busy, onGuess, onReference, onSubmit }: {
-  round: Round; remaining: number; guess: string; busy: boolean;
+export function QuestionCard({ round, remaining, guess, busy, turnPage, onGuess, onReference, onSubmit }: {
+  round: Round; remaining: number; guess: string; busy: boolean; turnPage: boolean;
   onGuess: (value: string) => void; onReference: () => void; onSubmit: () => void;
 }) {
   return <section className="play-card play-question" aria-labelledby="question-title">
+    {turnPage && <span className="play-page-motion" aria-hidden="true"><span className="play-page-turn" /></span>}
     <div className="play-round">
-      <span>Question {round.position + 1} / 5</span>
+      <span className="play-at-bat" aria-label={`Question ${round.position + 1} of 5`}><span>AT BAT</span><b>{String(round.position + 1).padStart(2, '0')}</b><span>/ 05</span></span>
       <span className="play-diamonds" aria-hidden="true">{[0, 1, 2, 3, 4].map(i => <i key={i} className={i === round.position ? 'current' : i < round.position ? 'done' : ''} />)}</span>
-      <span className={`play-timer ${remaining <= 5 ? 'urgent' : ''}`} role="timer" aria-label={`${Math.ceil(remaining)} seconds remaining`}><Clock3 size={17} />{Math.ceil(remaining)}<small>s</small></span>
+      <span className={`play-timer ${remaining <= 5 ? 'urgent' : ''}`} role="timer" aria-label={`${Math.ceil(remaining)} seconds remaining`}>{Math.ceil(remaining)}<small>s</small></span>
     </div>
     <div className="play-clock-track" aria-hidden="true"><div style={{ width: `${Math.min(100, remaining / (round.referenceUsed ? 35 : 25) * 100)}%` }} /></div>
     <h1 id="question-title">{round.question.text}</h1>
     <form className="play-guess-form" onSubmit={e => { e.preventDefault(); onSubmit(); }}>
       <label className="sr-only" htmlFor="guess">Your educated guess</label>
-      <div className="play-input"><input id="guess" inputMode="decimal" autoComplete="off" placeholder="Your best guess…" value={exact(guess)} aria-describedby="guess-unit" onChange={e => {
+      <div className="play-input"><span className="play-input-caption" aria-hidden="true">YOUR GUESS</span><input id="guess" inputMode="decimal" autoComplete="off" placeholder="Pencil it in…" value={exact(guess)} aria-describedby="guess-unit" onChange={e => {
         const value = e.target.value.replaceAll(',', '');
         if (/^\d*(\.\d*)?$/.test(value) && value.length <= 85) onGuess(value);
       }} /><span id="guess-unit">{round.question.unit}</span></div>

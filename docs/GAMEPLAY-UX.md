@@ -13,3 +13,11 @@ Browser checks cover the complete game at 320×568, 375×667, 390×844, and 1440
 Keep published questions and references brief: aim for 140 characters or fewer for questions and 110 for references. Full context belongs in the explanation. Longer future content and enlarged browser text need previewing before publication; hiding overflow is not a substitute for checking that the content fits.
 
 Current mobile previews are in `docs/previews/compact-*.png`.
+
+## Scorebook refinement and page turns
+
+The question screen uses the clubhouse’s spiral binding, ruled paper, red pencil margin, handwritten numbers, printed at-bat counter and circled clock. Input units stay in a separate scorecard column. These decorations do not introduce another instruction row or take over the mobile keyboard layout.
+
+Advancing starts a 240 ms decorative paper-leaf turn behind the new question’s ink. The question and controls are visible and interactive on the first frame. The animation has no JavaScript timeout, never extends or delays the server deadline, and cannot intercept pointer events. It runs only on explicit advancement, not on initial entry, refresh or reference use. Reduced-motion preferences remove the animation. Browser tests deliberately lengthen it to 30 seconds to prove guesses can still be entered and submitted during it.
+
+The homepage and About page identify the shared daily reset as midnight Pacific Time. Countdowns use the server’s next reset instant and can display 25 hours on the autumn clock-change day. Scheduling and streaks use the same Pacific calendar; browser location does not change anyone’s daily lineup.

@@ -2,6 +2,8 @@
 Requires DOPPLER_TOKEN; fetches all other credentials from ballpark/prd.
 """
 import base64,hashlib,http.cookiejar,io,json,os,pathlib,re,secrets,shlex,shutil,subprocess,sys,tempfile,urllib.request,socket
+from datetime import datetime, timedelta, time, timezone
+from zoneinfo import ZoneInfo
 import boto3,paramiko
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 ROLE='arn:aws:iam::793545131910:role/AIAgentExecutionRole'
@@ -43,6 +45,12 @@ def verify_public_game(ssh,ip):
         with client.open(origin,timeout=30) as response:
             if b'Ballpark' not in response.read():raise RuntimeError('Public homepage did not render')
         state=action('start')
+        zone=ZoneInfo(state['resetTimeZone'])
+        local_now=datetime.fromisoformat(state['serverNow'].replace('Z','+00:00')).astimezone(zone)
+        midnight=datetime.combine(local_now.date()+timedelta(days=1),time.min,tzinfo=zone).astimezone(timezone.utc)
+        if state['date']!=local_now.date().isoformat() or datetime.fromisoformat(state['nextReset'].replace('Z','+00:00'))!=midnight:
+            raise RuntimeError('Public challenge date or reset does not match its shared time zone')
+        print('Verified shared midnight calendar and next reset: '+state['resetTimeZone'],flush=True)
         if not state.get('available'):
             print('::warning::HTTPS and homepage are healthy; no reviewed challenge is scheduled today, so the full-game smoke test was skipped.',flush=True)
             return
@@ -157,9 +165,10 @@ with tempfile.TemporaryDirectory() as d:
                 digest=hashlib.scrypt(password.encode(),salt=salt.encode(),n=16384,r=8,p=1,maxmem=64*1024*1024,dklen=64).hex()
                 updates.update(ADMIN_PASSWORD_HASH=salt+':'+digest,BALLPARK_ADMIN_PASSWORD=password)
             updates['APP_URL']='https://'+target_host
+            updates['RESET_TIME_ZONE']=data.get('RESET_TIME_ZONE') or 'America/Los_Angeles'
             doppler('POST',updates);data.update(updates)
             appenv={k:data[k] for k in ['DATABASE_URL','APP_URL','SESSION_SECRET','ADMIN_PASSWORD_HASH']}
-            appenv.update(RESET_HOUR_UTC='0',NEXT_PUBLIC_GA_ID=data.get('NEXT_PUBLIC_GA_ID',''),PORT='3001')
+            appenv.update(RESET_TIME_ZONE=data['RESET_TIME_ZONE'],NEXT_PUBLIC_GA_ID=data.get('NEXT_PUBLIC_GA_ID',''),PORT='3001')
             with sftp.open('/tmp/ballpark-runtime.json','w') as f:
                 f.chmod(0o600)
                 f.write(json.dumps({'ip':ip,'env':appenv}))

@@ -26,12 +26,12 @@ for (const viewport of [{ width: 320, height: 568 }, { width: 375, height: 667 }
     await expect(page.getByLabel('Your educated guess')).toBeVisible();
     expect(parseInt(await page.getByRole('timer').innerText())).toBeLessThanOrEqual(25);
     await fits(page, ['.play-header', '#question-title', '.play-timer', '.play-input', '.play-reference-button', '.play-primary']);
-    if (viewport.width === 390) await page.screenshot({ path: 'docs/previews/compact-question.png' });
+    if (viewport.width === 390) await page.screenshot({ animations:'disabled', path: 'docs/previews/compact-question.png' });
     await page.getByRole('button', { name: 'Reveal reference' }).click();
     await expect(page.locator('.play-reference')).toBeVisible();
     expect(parseInt(await page.getByRole('timer').innerText())).toBeLessThanOrEqual(35);
     await fits(page, ['#question-title', '.play-input', '.play-reference', '.play-primary']);
-    if (viewport.width === 390) await page.screenshot({ path: 'docs/previews/compact-reference.png' });
+    if (viewport.width === 390) await page.screenshot({ animations:'disabled', path: 'docs/previews/compact-reference.png' });
     for (const [index, value] of ['500', '384400', '1386000000', '12756', '4500000000'].entries()) {
       await page.getByLabel('Your educated guess').fill(value);
       await page.getByRole('button', { name: 'Lock in guess' }).click();
@@ -39,7 +39,7 @@ for (const viewport of [{ width: 320, height: 568 }, { width: 375, height: 667 }
       await fits(page, ['#reveal-title', '.play-points', '.play-comparison', '.play-discovery', '.play-primary']);
       if (index === 0) {
         if (viewport.width === 320) expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()).violations).toEqual([]);
-        if (viewport.width === 390) await page.screenshot({ path: 'docs/previews/compact-reveal.png' });
+        if (viewport.width === 390) await page.screenshot({ animations:'disabled', path: 'docs/previews/compact-reveal.png' });
         await page.getByRole('button', { name: 'Why this answer?' }).click();
         await expect(page.getByRole('dialog')).toBeVisible();
         await expect(page.getByRole('heading', { name: 'Sources', exact: true })).toBeVisible();
@@ -51,7 +51,7 @@ for (const viewport of [{ width: 320, height: 568 }, { width: 375, height: 667 }
     await expect(page.locator('.play-total')).toContainText('485');
     if (viewport.width === 320) expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()).violations).toEqual([]);
     await fits(page, ['#result-title', '.play-total', '.play-score-row', '.play-primary', '.play-reset', '.play-details-button']);
-    if (viewport.width === 390) await page.screenshot({ path: 'docs/previews/compact-results.png' });
+    if (viewport.width === 390) await page.screenshot({ animations:'disabled', path: 'docs/previews/compact-results.png' });
   });
 }
 
@@ -77,5 +77,5 @@ test('question and reference remain usable with a keyboard-sized viewport', asyn
   await page.getByRole('button', { name: 'Reveal reference' }).click();
   await expect(page.locator('.play-reference')).toBeVisible();
   await fits(page, ['#question-title', '.play-input', '.play-reference', '.play-primary']);
-  await page.screenshot({path:'docs/previews/compact-keyboard.png'});
+  await page.screenshot({animations:'disabled',path:'docs/previews/compact-keyboard.png'});
 });

@@ -11,7 +11,7 @@ describe('ratio scoring',()=>{
 describe('clock and daily dates',()=>{
  it('adds ten seconds without resetting deadline',()=>expect(referenceDeadline(25000,10000)).toBe(35000));
  it('caps at 35 remaining',()=>expect(referenceDeadline(40000,10000)).toBe(45000));
- it('uses UTC boundaries and reset offset',()=>{expect(challengeDate(new Date('2026-11-13T00:00:00Z'),0)).toBe('2026-11-13');expect(challengeDate(new Date('2026-11-13T03:59:59Z'),4)).toBe('2026-11-12');});
+ it('uses the shared calendar rather than the machine time zone',()=>{expect(challengeDate(new Date('2026-11-13T00:00:00Z'),'UTC')).toBe('2026-11-13');expect(challengeDate(new Date('2026-11-13T03:59:59Z'),'America/Los_Angeles')).toBe('2026-11-12');});
  it('tracks completion streaks and breaks missed days',()=>{expect(streak(['2026-11-10','2026-11-11','2026-11-12'],'2026-11-13')).toEqual({current:3,longest:3});expect(streak(['2026-11-10','2026-11-11'],'2026-11-13')).toEqual({current:0,longest:2});});
 });
 describe('editorial validation',()=>{
