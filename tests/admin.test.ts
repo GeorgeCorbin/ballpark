@@ -18,5 +18,25 @@ describe.sequential('authenticated content API',()=>{
  it('creates five approved source-backed questions',async()=>{for(let i=0;i<5;i++){const text=prefix+' question '+i;expect((await post({action:'save',question:{text,category:'Science',difficulty:'easy',unit:'units',target:'100',reference:'A source-backed reference.',explanation:'Test-only editorial fixture, not real game content.',fact:'',sources:[{url:'https://science.nasa.gov/earth/facts/',description:'Test fixture source URL, not a publication assertion.'}],verifiedAt:'2026-01-01',status:'approved',eligible:true}})).status).toBe(200);ids.push((await db.question.findFirstOrThrow({where:{text}})).id);}});
  it('rejects duplicate slots and schedules unique five',async()=>{expect((await post({action:'schedule',date,questionIds:Array(5).fill(ids[0])})).status).toBe(400);expect((await post({action:'schedule',date,questionIds:ids})).status).toBe(200);});
  it('rejects duplicate dates, nearby repetition, and edits to locked questions',async()=>{expect((await post({action:'schedule',date,questionIds:ids})).status).toBe(400);expect((await post({action:'schedule',date:'2039-01-02',questionIds:ids})).status).toBe(400);const q=await db.question.findUniqueOrThrow({where:{id:ids[0]}});expect((await post({action:'save',question:{...q,verifiedAt:'2026-01-01',low:'',high:''}})).status).toBe(400);});
+ it('allows draft edits but refuses to schedule unreviewed content',async()=>{
+  const text=prefix+' editable draft';
+  const draft={text,category:'Science',difficulty:'easy',unit:'units',target:'100',reference:'Needs source review.',explanation:'Unpublished editorial test fixture.',fact:'',sources:[],status:'draft',eligible:false};
+  expect((await post({action:'save',question:draft})).status).toBe(200);
+  const q=await db.question.findFirstOrThrow({where:{text}});ids.push(q.id);
+  expect((await post({action:'save',question:{...draft,id:q.id,target:'200'}})).status).toBe(200);
+  expect((await db.question.findUniqueOrThrow({where:{id:q.id}})).target).toBe('200');
+  const r=await post({action:'schedule',date:'2039-01-03',questionIds:[...ids.slice(0,4),q.id]});
+  expect(r.status).toBe(400);expect((await r.json()).error).toContain('verified and approved');
+ });
+ it('rejects past dates, out-of-order scheduling, and unknown operations',async()=>{
+  const questionIds=ids.slice(0,5);
+  const past=await post({action:'schedule',date:'2000-01-01',questionIds});expect((await past.json()).error).toContain('past');
+  const order=await post({action:'schedule',date:'2038-01-01',questionIds});expect((await order.json()).error).toContain('chronological');
+  const unknown=await post({action:'destroy'});expect(unknown.status).toBe(400);expect((await unknown.json()).error).toBe('Unknown action');
+ });
+ it('rejects non-string and oversized login passwords',async()=>{
+  expect((await post({action:'login',password:123})).status).toBe(401);
+  expect((await post({action:'login',password:'a'.repeat(301)})).status).toBe(401);
+ });
  it('invalidates access after logout',async()=>{expect((await post({action:'logout'})).status).toBe(200);expect((await GET()).status).toBe(401);});
 });

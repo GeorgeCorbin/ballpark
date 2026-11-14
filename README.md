@@ -20,6 +20,7 @@ Open http://localhost:3000. A PostgreSQL container works too, bound to localhost
 
 ```sh
 npm test                  # unit + real PostgreSQL integration tests
+npm run test:coverage     # enforce 80% per-file server coverage
 npx playwright test       # run against a running localhost:3000 app
 npm run build
 npm start
@@ -49,4 +50,4 @@ See [Lightsail deployment](docs/DEPLOYMENT.md) for migrations, seed behavior, HT
 
 The interface uses an old baseball scorebook theme: navy printing, red pencil, aged paper, spiral bindings, ruled inputs, and five diamond score cells. `components/ScorebookArt.tsx` and `public/baseball-pal.svg` are original flat vector illustrations. `app/scorebook.css` holds the theme separately from base layout styles. The handwriting font is self-hosted Caveat Bold (SIL Open Font License, bundled in `public/fonts/OFL-Caveat.txt`); no runtime font service is required. The focused game screens use `app/play.css` and adapt to the space above a mobile keyboard. See [gameplay layout notes](docs/GAMEPLAY-UX.md) and `docs/previews/compact-*.png` for the current question, reveal, and scorecard previews; the homepage illustrations remain under `docs/previews/baseball-*.png`.
 
-GitHub Actions validates migrations, seed data, 45 unit/integration tests, a production build, and browser tests against an isolated PostgreSQL service on pushes and pull requests.
+GitHub Actions validates migrations, seed data, unit/integration tests with an 80% per-file server coverage gate, a production build, and browser tests against an isolated PostgreSQL service on every branch push and pull request. See [test scope and commands](docs/TESTING.md).

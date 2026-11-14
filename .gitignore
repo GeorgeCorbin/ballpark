@@ -15,3 +15,5 @@ library-files/
 __pycache__/
 *.py[cod]
 .deploy-venv/
+
+coverage/
