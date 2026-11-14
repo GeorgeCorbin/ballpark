@@ -21,7 +21,7 @@ def command(ssh,cmd,input_text=None):
     if input_text is not None:stdin.write(input_text)
     stdin.channel.shutdown_write()
     # Merge installer output into stdout at the call site, stream to preserve progress.
-    for line in out:print(line,end='')
+    for line in out:print(line,end='',flush=True)
     error=err.read().decode()
     status=out.channel.recv_exit_status()
     if error:print(error,file=sys.stderr,end='')
@@ -43,7 +43,10 @@ def verify_public_game(ssh,ip):
         with client.open(origin,timeout=30) as response:
             if b'Ballpark' not in response.read():raise RuntimeError('Public homepage did not render')
         state=action('start')
-        if not state.get('available') or not state.get('game'):raise RuntimeError('No reviewed daily game available for live verification')
+        if not state.get('available'):
+            print('::warning::HTTPS and homepage are healthy; no reviewed challenge is scheduled today, so the full-game smoke test was skipped.',flush=True)
+            return
+        if not state.get('game'):raise RuntimeError('Available challenge did not create an official game')
         first=state['game']['rounds'][0]
         if first.get('answer') is not None:raise RuntimeError('An active round exposed its answer')
         if action('load')['game']['rounds'][0]['deadline']!=first['deadline']:raise RuntimeError('Reload changed the active deadline')
@@ -90,6 +93,7 @@ def main():
         ssh.get_host_keys().add(ip,key.get_name(),key)
     private=paramiko.RSAKey.from_private_key(io.StringIO(data['BALLPARK_SSH_PRIVATE_KEY']))
     ssh.connect(ip,username=access['username'],pkey=private,allow_agent=False,look_for_keys=False,timeout=15)
+    ssh.get_transport().set_keepalive(20)
     try:
         print('SSH connected with AWS-verified host keys.',flush=True)
         if os.environ.get('BALLPARK_OPERATION')=='inspect':
@@ -163,7 +167,10 @@ with tempfile.TemporaryDirectory() as d:
             command(ssh,'sudo flock -w 30 /var/lock/ballpark-deploy.lock python3 /tmp/ballpark-install.py 2>&1')
             command(ssh,'rm -f /tmp/ballpark-push.py /tmp/ballpark-install.py /tmp/ballpark-bootstrap.sh /tmp/ballpark.bundle')
         verify_public_game(ssh,target_host)
-        print('Deployed:',REPO,'→','https://'+ip)
+        print('Deployed:',REPO,'→','https://'+target_host)
+        if os.environ.get('GITHUB_STEP_SUMMARY'):
+            with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as summary:
+                summary.write('## Ballpark deployment\n\n- Live origin: https://'+target_host+'\n- SSH: authenticated using AWS-verified host keys and the execution role.\n- Custom-domain DNS: '+('ready' if domain_ready else 'pending registry propagation; IP origin retained')+'\n')
         print('Admin password is stored only in Doppler as BALLPARK_ADMIN_PASSWORD.')
     finally:ssh.close()
 

@@ -19,6 +19,7 @@ jobs:
     env:
       DOPPLER_TOKEN: ${{ secrets.DOPPLER_TOKEN }}
       BALLPARK_OPERATION: ${{ inputs.operation }}
+      PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@v5
         with:
