@@ -97,7 +97,7 @@ if p.exists():
  print('Recent certificate status:',flush=True)
  lines=p.read_text(errors='replace').splitlines()
  selected=[line for line in lines if any(word in line.lower() for word in ['random delay','error','warning','info:','challenge failed','renewal','certificate saved'])]
- print('\n'.join(selected[-35:]),flush=True)
+ print(chr(10).join(selected[-35:]),flush=True)
 else:print('No certificate log exists yet.',flush=True)
 """
             command(ssh,'sudo python3 -c '+shlex.quote(diagnostic)+' 2>&1')
