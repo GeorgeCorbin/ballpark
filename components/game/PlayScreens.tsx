@@ -1,0 +1,92 @@
+'use client';
+import { useRef } from 'react';
+import { ArrowRight, Clock3, Lightbulb, Share2, X } from 'lucide-react';
+import type { GameState } from '@/lib/game/service';
+import { emoji } from '@/lib/game/rules';
+
+type Available = Extract<GameState, { available: true }>;
+type PlayedGame = NonNullable<Available['game']>;
+type Round = NonNullable<PlayedGame['rounds']>[number];
+
+function exact(value: string) {
+  const [whole, fraction] = value.split('.');
+  return whole.replace(/\B(?=(\d{3})+(?!\d))/g, ',') + (fraction !== undefined ? `.${fraction}` : '');
+}
+function short(value: string) {
+  // Display only: scoring and the full explanation retain the exact decimal string.
+  if (Number(value) < 1_000_000) return exact(value);
+  return new Intl.NumberFormat('en', { notation: Number(value) < 1e15 ? 'compact' : 'scientific', maximumFractionDigits: 2 }).format(Number(value));
+}
+
+export function QuestionCard({ round, remaining, guess, busy, onGuess, onReference, onSubmit }: {
+  round: Round; remaining: number; guess: string; busy: boolean;
+  onGuess: (value: string) => void; onReference: () => void; onSubmit: () => void;
+}) {
+  return <section className="play-card play-question" aria-labelledby="question-title">
+    <div className="play-round">
+      <span>Question {round.position + 1} / 5</span>
+      <span className="play-diamonds" aria-hidden="true">{[0, 1, 2, 3, 4].map(i => <i key={i} className={i === round.position ? 'current' : i < round.position ? 'done' : ''} />)}</span>
+      <span className={`play-timer ${remaining <= 5 ? 'urgent' : ''}`} role="timer" aria-label={`${Math.ceil(remaining)} seconds remaining`}><Clock3 size={17} />{Math.ceil(remaining)}<small>s</small></span>
+    </div>
+    <div className="play-clock-track" aria-hidden="true"><div style={{ width: `${Math.min(100, remaining / (round.referenceUsed ? 35 : 25) * 100)}%` }} /></div>
+    <h1 id="question-title">{round.question.text}</h1>
+    <form className="play-guess-form" onSubmit={e => { e.preventDefault(); onSubmit(); }}>
+      <label className="sr-only" htmlFor="guess">Your educated guess</label>
+      <div className="play-input"><input id="guess" inputMode="decimal" autoComplete="off" placeholder="Your best guess…" value={exact(guess)} aria-describedby="guess-unit" onChange={e => {
+        const value = e.target.value.replaceAll(',', '');
+        if (/^\d*(\.\d*)?$/.test(value) && value.length <= 85) onGuess(value);
+      }} /><span id="guess-unit">{round.question.unit}</span></div>
+      {round.referenceUsed ? <div className="play-reference" role="status"><Lightbulb size={18} /><p>{round.reference}</p><small>−15 pts</small></div> :
+        <button type="button" className="play-reference-button" disabled={busy} onClick={onReference} aria-label="Reveal reference — minus 15 points, plus 10 seconds"><Lightbulb size={18} /><strong>Reference</strong><span>−15 pts / +10s</span></button>}
+      <button className="button primary play-primary" disabled={busy || !/^\d+(\.\d+)?$/.test(guess) || !/[1-9]/.test(guess)} type="submit">{busy ? 'Locking in…' : 'Lock in guess'}<ArrowRight size={19} /></button>
+    </form>
+  </section>;
+}
+
+export function AnswerReveal({ round, busy, onNext }: { round: Round; busy: boolean; onNext: () => void }) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const answer = round.answer!;
+  const range = answer.low && answer.high;
+  const discovery = (answer.fact || answer.explanation).split(/(?<=[.!?])\s/)[0];
+  const teaser = discovery.length > 180 ? discovery.slice(0, 177).replace(/\s+\S*$/, '') + '…' : discovery;
+  return <section className="play-card play-reveal" aria-labelledby="reveal-title">
+    <p className="play-kicker">Question {round.position + 1} / 5 · In the books</p>
+    <div className="play-reveal-heading"><h1 id="reveal-title">{(round.score ?? 0) >= 75 ? 'Nice swing.' : (round.score ?? 0) >= 40 ? 'In the neighborhood.' : 'Now you know.'}</h1><div className="reveal-score play-points">+{round.score}<span>points</span></div></div>
+    <div className="play-comparison">
+      <div><span>Your guess</span><strong aria-label={round.guess ? exact(round.guess) : 'No guess'}>{round.guess ? short(round.guess) : '—'}</strong></div>
+      <div><span>{range ? 'Accepted range' : 'The answer'}</span><strong aria-label={range ? `${exact(answer.low!)} to ${exact(answer.high!)}` : exact(answer.target)}>{range ? `${short(answer.low!)}–${short(answer.high!)}` : short(answer.target)}</strong></div>
+    </div>
+    <p className="play-unit">{round.question.unit}</p>
+    <p className="play-discovery">{teaser}</p>
+    {round.referenceUsed && <p className="play-deduction">{round.accuracy} accuracy − 15 reference = {round.score} points{(round.accuracy ?? 0) < 15 ? ' (minimum 0)' : ''}</p>}
+    <button className="play-details-button" onClick={() => dialog.current?.showModal()}>Why this answer?</button>
+    <button className="button primary play-primary" disabled={busy} onClick={onNext}>{round.position === 4 ? 'See my scorecard' : 'Next question'}<ArrowRight size={19} /></button>
+    <dialog ref={dialog} className="answer-dialog" aria-labelledby="answer-detail-title" onClick={e => { if (e.target === e.currentTarget) dialog.current?.close(); }}>
+      <div className="answer-dialog-heading"><span className="play-kicker">The scouting report</span><button aria-label="Close answer details" onClick={() => dialog.current?.close()}><X size={21} /></button></div>
+      <h2 id="answer-detail-title">{round.question.text}</h2>
+      <p><strong>Your guess:</strong> {round.guess ? exact(round.guess) : 'No valid guess'}</p>
+      <p><strong>{range ? 'Accepted range' : 'Reference answer'}:</strong> {range ? `${exact(answer.low!)}–${exact(answer.high!)}` : exact(answer.target)} {round.question.unit}</p>
+      {range && <p>Guesses inside this range receive full accuracy points. Outside it, scoring uses the nearest boundary. The selected reference value is {exact(answer.target)}.</p>}
+      {round.guess && <p>Your guess was {Math.max(Number(round.guess) / Number(answer.target), Number(answer.target) / Number(round.guess)).toFixed(2)}× from the selected reference value.</p>}
+      <p>{answer.explanation}</p>{answer.fact && <p>{answer.fact}</p>}
+      <p>Accuracy: {round.accuracy}/100{round.referenceUsed ? ' · Reference: −15 points' : ''}. Final score: {round.score} (minimum 0).</p>
+      <h3>Sources</h3>{(answer.sources as { url: string; description: string }[])?.map(s => <a key={s.url} href={s.url} target="_blank" rel="noreferrer">{s.description} ↗</a>)}
+    </dialog>
+  </section>;
+}
+
+export function ResultCard({ game, number, streak, reset, copied, onShare, onHome }: {
+  game: PlayedGame; number: number; streak: number; reset: string; copied: boolean; onShare: () => void; onHome: () => void;
+}) {
+  const references = game.rounds?.filter(r => r.referenceUsed).length ?? 0;
+  return <section className="play-card play-results" aria-labelledby="result-title">
+    <p className="play-kicker">Ballpark #{String(number).padStart(3, '0')} · Final score</p>
+    <h1 id="result-title">One for <em>the books.</em></h1>
+    <div className="total play-total">{game.total}<span>/ 500</span></div>
+    <div className="play-score-row" aria-label="Individual question scores">{game.rounds?.map((r, i) => <div key={i}><span aria-hidden="true">{emoji(r.score ?? 0)}</span><strong>{r.score}</strong><small>Q{i + 1}</small></div>)}</div>
+    <p className="play-result-meta">{references} {references === 1 ? 'reference' : 'references'} <span>·</span> {streak} day streak</p>
+    <button className="button primary play-primary" onClick={onShare}><Share2 size={18} />{copied ? 'Result shared!' : 'Share your scorecard'}</button>
+    <p className="play-reset">Next first pitch in <strong>{reset}</strong></p>
+    <button className="play-details-button" onClick={onHome}>Back to the clubhouse <ArrowRight size={15} /></button>
+  </section>;
+}

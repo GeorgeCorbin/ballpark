@@ -1,0 +1,54 @@
+/* A single scorebook page, sized to the usable screen (including the keyboard). */
+.play-shell{position:fixed;top:var(--play-top,0px);left:0;right:0;height:var(--play-height,100dvh);display:flex;flex-direction:column;overflow:hidden;padding:env(safe-area-inset-top) 16px env(safe-area-inset-bottom);background:var(--paper);border-top:4px solid var(--ink)}
+.play-header{width:100%;max-width:580px;flex:none;min-height:62px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:3px double var(--ink)}
+.play-brand{display:flex;align-items:center;gap:7px;font:bold italic 27px Georgia,serif;letter-spacing:-1.5px}.play-brand svg{width:25px;height:25px}
+.play-header>span{font:10px 'Courier New',monospace;letter-spacing:1px;color:var(--muted)}
+.play-header>button,.answer-dialog-heading button{border:0;background:none;display:grid;place-items:center;width:44px;height:44px;flex:none}
+.play-main{width:100%;max-width:580px;min-height:0;flex:1;display:flex;flex-direction:column;justify-content:center;padding:20px 0 24px;margin:0 auto}
+.play-main>.error{flex:none;font-size:12px;padding:8px;margin:0 0 8px;gap:8px}
+.play-card{background:#fbf4df;border:1px solid #a3a58f;box-shadow:3px 3px 0 #d4ccb4;position:relative;padding:24px;min-height:0;flex:0 1 auto;display:flex;flex-direction:column;width:100%;gap:18px}
+.play-card:before{content:'';position:absolute;top:-4px;left:18px;right:18px;height:8px;background:radial-gradient(ellipse,#263b4b 0 2px,transparent 2.5px) 0 0/24px 8px repeat-x;pointer-events:none}
+.play-round{display:flex;align-items:center;justify-content:space-between;gap:12px;font:11px 'Courier New',monospace;min-height:30px}
+.play-diamonds{display:flex;gap:9px}.play-diamonds i{display:block;width:9px;height:9px;border:1px solid #77816f;transform:rotate(45deg)}.play-diamonds .current{background:var(--orange);border-color:var(--orange)}.play-diamonds .done{background:var(--ink)}
+.play-timer{font:700 29px/1 var(--font-pencil),cursive;display:flex;align-items:center;gap:5px;min-width:61px;justify-content:flex-end;font-variant-numeric:tabular-nums}.play-timer small{font:11px 'Courier New',monospace}.play-timer.urgent{color:#a03428}
+.play-clock-track{height:3px;background:#dbd8c4;margin-top:-10px;flex:none}.play-clock-track>div{height:100%;background:var(--orange);transition:width .1s linear}
+.play-question h1{font:bold clamp(27px,4.5vw,37px)/1.18 Georgia,serif;letter-spacing:-1px;margin:8px 0 15px;text-wrap:pretty}
+.play-guess-form{display:flex;flex-direction:column;gap:14px;margin:0}
+.play-input{display:flex;align-items:center;gap:8px;border-bottom:2px solid var(--ink);min-height:62px;background:repeating-linear-gradient(0deg,transparent 0 28px,#52687a17 28px 29px)}
+.play-input input{width:100%;min-width:0;border:0;background:none;padding:6px 8px;font:700 38px/1.2 var(--font-pencil),cursive;color:var(--ink);outline-offset:-3px}.play-input input::placeholder{color:#656d61;font-size:30px}
+.play-input>span{flex:0 1 auto;max-width:40%;font:10px/1.4 'Courier New',monospace;text-align:right;padding-right:4px}
+.play-reference-button,.play-reference{min-height:54px;display:flex;align-items:center;gap:9px;padding:10px 12px;background:#eee7ce;border:1px dashed #8c927d;text-align:left;width:100%;margin:0;color:var(--ink)}
+.play-reference-button strong{font:15px Georgia,serif}.play-reference-button>span{font:10px 'Courier New',monospace;margin-left:auto;white-space:nowrap}.play-reference svg,.play-reference-button svg{flex:none}
+.play-reference{border-style:solid;border-left:3px solid var(--orange)}.play-reference p{margin:0;font:14px/1.35 Georgia,serif}.play-reference small{margin-left:auto;font:9px 'Courier New',monospace;white-space:nowrap;color:var(--muted)}
+.play-card .play-primary{width:100%;justify-content:space-between;min-height:54px;padding:14px 18px;flex:none;margin:0;font-size:11px;gap:12px}.play-primary:hover:not(:disabled){transform:none}
+.play-kicker{font:10px/1.4 'Courier New',monospace;letter-spacing:1px;text-transform:uppercase;margin:0;color:var(--muted)}
+.play-reveal,.play-results{text-align:center;gap:16px}.play-reveal-heading h1,.play-results h1{font:bold 32px/1.12 Georgia,serif;letter-spacing:-1px;margin:0;text-wrap:balance}
+.play-card .play-points{font:700 90px/.95 var(--font-pencil),cursive;margin:10px 0 0;color:var(--orange)}.play-points span{font:11px 'Courier New',monospace;margin-left:5px;color:var(--muted)}
+.play-comparison{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-block:1px solid #b5b79f;padding:15px 0}.play-comparison>div+div{border-left:1px solid #b5b79f}.play-comparison>div{padding:0 7px}.play-comparison span{font:10px 'Courier New',monospace;display:block;margin-bottom:5px}.play-comparison strong{font:700 36px/1.1 var(--font-pencil),cursive;overflow-wrap:anywhere;display:block}
+.play-unit{font:10px/1.4 'Courier New',monospace;margin:-10px 0 0;color:var(--muted)}
+.play-discovery{font:italic 19px/1.4 Georgia,serif;margin:2px 0;text-wrap:pretty}.play-deduction{font:10px/1.5 'Courier New',monospace;margin:0;color:var(--muted)}
+.play-details-button{background:none;border:0;text-decoration:underline;text-underline-offset:4px;font-size:12px;min-height:44px;padding:8px;display:flex;align-items:center;justify-content:center;gap:8px}
+.answer-dialog{max-width:520px;width:calc(100% - 32px);max-height:calc(100dvh - 48px);margin:auto;border:1px solid var(--ink);background:#fbf4df;color:var(--ink);padding:20px 24px;overflow:auto;overscroll-behavior:contain;box-shadow:5px 5px 0 #263b4b44}.answer-dialog::backdrop{background:#263b4bbd}.answer-dialog-heading{display:flex;justify-content:space-between;align-items:center;gap:10px}.answer-dialog h2{font:bold 25px/1.2 Georgia,serif;margin:12px 0 20px;letter-spacing:-.5px}.answer-dialog p{font-size:14px;line-height:1.65}.answer-dialog h3{font-size:14px;margin:20px 0 8px}.answer-dialog a{display:block;text-decoration:underline;font-size:13px;line-height:1.6;padding:8px 0;overflow-wrap:anywhere}
+.play-results h1 em{font:700 1.35em/.9 var(--font-pencil),cursive;color:var(--orange);font-style:normal;white-space:nowrap}
+.play-card .play-total{font:700 110px/1 var(--font-pencil),cursive;letter-spacing:-2px;padding:0;margin:0;align-self:center;color:var(--orange)}.play-total:after{display:none}.play-card .play-total>span{font:12px 'Courier New',monospace;margin-left:8px;color:var(--muted)}
+.play-score-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid #a3a58f}.play-score-row>div{display:flex;flex-direction:column;gap:6px;padding:12px 0}.play-score-row>div+div{border-left:1px solid #a3a58f}.play-score-row span{font-size:16px}.play-score-row strong{font:700 31px/1 var(--font-pencil),cursive}.play-score-row small{font:9px 'Courier New',monospace;color:var(--muted)}
+.play-result-meta{font:11px/1.5 'Courier New',monospace;margin:0}.play-result-meta>span{margin:0 7px}.play-reset{font:10px/1.5 'Courier New',monospace;margin:0;color:var(--muted)}.play-reset strong{color:var(--ink);white-space:nowrap}
+@media(max-height:740px),(max-width:400px){.play-main{padding:15px 0 18px}.play-header{min-height:54px}.play-card{padding:20px;gap:14px}.play-question h1{font-size:29px;margin:3px 0 8px}.play-guess-form{gap:12px}.play-input{min-height:57px}.play-reveal-heading h1,.play-results h1{font-size:28px}.play-card .play-points{font-size:77px}.play-discovery{font-size:17px}.play-card .play-total{font-size:96px}}
+@media(max-height:620px){.play-card{padding:16px;gap:10px}.play-header{min-height:48px}.play-question h1{font-size:26px;margin:2px 0 5px}.play-input{min-height:52px}.play-reference-button,.play-reference{min-height:48px;padding:8px 10px}.play-card .play-primary{min-height:48px;padding:10px 14px}.play-card .play-points{font-size:65px;margin:5px 0 0}.play-reveal-heading h1,.play-results h1{font-size:25px}.play-comparison{padding:10px 0}.play-comparison strong{font-size:30px}.play-discovery{font-size:16px}.play-unit{margin-top:-5px}.play-card .play-total{font-size:80px}.play-score-row>div{padding:8px 0;gap:4px}.play-main{padding:12px 0}.play-results{gap:10px}}
+/* Keyboard-sized viewports retain the question and both actions. */
+html[data-play-height=short] .play-shell{padding-top:0;padding-bottom:0}
+html[data-play-height=short] .play-header{min-height:36px}.play-header button:focus-visible{outline-offset:-3px}
+html[data-play-height=short] .play-header>button{height:34px}.play-header>button:focus-visible{outline-offset:-3px}
+html[data-play-height=short] .play-brand{font-size:22px}html[data-play-height=short] .play-brand svg{width:20px;height:20px}
+html[data-play-height=short] .play-main{padding:7px 0}
+html[data-play-height=short] .play-card{padding:10px 14px;gap:7px}
+html[data-play-height=short] .play-round{min-height:24px;font-size:10px}html[data-play-height=short] .play-timer{font-size:24px}
+html[data-play-height=short] .play-clock-track{margin-top:-3px;height:2px}
+html[data-play-height=short] .play-question h1{font-size:21px;line-height:1.15;margin:0}
+html[data-play-height=short] .play-guess-form{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+html[data-play-height=short] .play-input{grid-column:1/-1;min-height:44px}html[data-play-height=short] .play-input input{font-size:29px;padding:3px 6px}html[data-play-height=short] .play-input input::placeholder{font-size:25px}
+html[data-play-height=short] .play-reference-button,html[data-play-height=short] .play-reference{min-height:48px;gap:5px;padding:6px;font-size:11px}
+html[data-play-height=short] .play-reference-button{flex-wrap:wrap;justify-content:center;align-content:center;row-gap:3px}html[data-play-height=short] .play-reference-button strong{font-size:12px}html[data-play-height=short] .play-reference-button>span{width:100%;text-align:center;margin:0;font-size:9px}
+html[data-play-height=short] .play-reference p{font-size:11px}html[data-play-height=short] .play-reference small{display:none}html[data-play-height=short] .play-reference svg{width:14px}
+html[data-play-height=short] .play-card .play-primary{min-height:48px;font-size:10px;padding:8px;letter-spacing:.3px;gap:4px}
+@media(prefers-reduced-motion:reduce){.play-clock-track>div{transition:none}}

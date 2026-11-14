@@ -3,7 +3,7 @@ test('complete a daily game, restore progress, and display scorecard',async({pag
  await page.goto('/');await page.getByRole('button',{name:'Play today’s game'}).click();
  await expect(page.getByLabel('Your educated guess')).toBeVisible();
  await page.getByRole('button',{name:'Reveal reference'}).click();
- await expect(page.getByText('A little perspective')).toBeVisible();
+ await expect(page.locator('.play-reference')).toBeVisible();
  await page.getByLabel('Your educated guess').fill('500');await page.getByRole('button',{name:'Lock in guess'}).click();
  await expect(page.getByText('+85', {exact:false})).toBeVisible();await page.reload();await expect(page.getByRole('button',{name:'Next question'})).toBeVisible();
  for(const value of ['384400','1386000000','12756','4500000000']){await page.getByRole('button',{name:'Next question'}).click();await page.getByLabel('Your educated guess').fill(value);await page.getByRole('button',{name:'Lock in guess'}).click();}
