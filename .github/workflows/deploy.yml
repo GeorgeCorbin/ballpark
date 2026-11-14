@@ -1,6 +1,12 @@
 name: Deploy Ballpark to Lightsail
 on:
   workflow_dispatch:
+    inputs:
+      operation:
+        description: Deploy the release or verify the live game
+        type: choice
+        options: [deploy, verify]
+        default: deploy
 permissions:
   contents: read
 concurrency:
@@ -12,6 +18,7 @@ jobs:
     timeout-minutes: 35
     env:
       DOPPLER_TOKEN: ${{ secrets.DOPPLER_TOKEN }}
+      BALLPARK_OPERATION: ${{ inputs.operation }}
     steps:
       - uses: actions/checkout@v4
         with:

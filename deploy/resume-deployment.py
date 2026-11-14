@@ -1,7 +1,7 @@
 """Resume this deployment from a trusted computer with direct SSH connectivity.
 Requires DOPPLER_TOKEN; fetches all other credentials from ballpark/prd.
 """
-import base64,hashlib,io,json,os,pathlib,secrets,shutil,subprocess,sys,tempfile,urllib.request
+import base64,hashlib,http.cookiejar,io,json,os,pathlib,re,secrets,shlex,shutil,subprocess,sys,tempfile,urllib.request
 import boto3,paramiko
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 ROLE='arn:aws:iam::793545131910:role/AIAgentExecutionRole'
@@ -27,6 +27,43 @@ def command(ssh,cmd,input_text=None):
     if error:print(error,file=sys.stderr,end='')
     if status:raise RuntimeError('Remote step failed with exit code '+str(status))
 
+def verify_public_game(ssh,ip):
+    origin='https://'+ip
+    jar=http.cookiejar.CookieJar()
+    client=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+    def action(name,position=None,guess=None):
+        body={'action':name}
+        if position is not None:body['position']=position
+        if guess is not None:body['guess']=guess
+        request=urllib.request.Request(origin+'/api/game',data=json.dumps(body).encode(),headers={'Content-Type':'application/json','Origin':origin},method='POST')
+        with client.open(request,timeout=30) as response:return json.load(response)
+    try:
+        with client.open(origin+'/api/health',timeout=30) as response:
+            if json.load(response).get('status')!='ok':raise RuntimeError('Public HTTPS health failed')
+        with client.open(origin,timeout=30) as response:
+            if b'Ballpark' not in response.read():raise RuntimeError('Public homepage did not render')
+        state=action('start')
+        if not state.get('available') or not state.get('game'):raise RuntimeError('No reviewed daily game available for live verification')
+        first=state['game']['rounds'][0]
+        if first.get('answer') is not None:raise RuntimeError('An active round exposed its answer')
+        if action('load')['game']['rounds'][0]['deadline']!=first['deadline']:raise RuntimeError('Reload changed the active deadline')
+        hinted=action('reference',0)['game']['rounds'][0]
+        repeated=action('reference',0)['game']['rounds'][0]
+        if not hinted['referenceUsed'] or hinted['deadline']!=repeated['deadline']:raise RuntimeError('Reference use was not idempotent')
+        for position in range(5):
+            if position:action('next',position-1)
+            state=action('submit',position,'100')
+            if not state['game']['rounds'][-1].get('submittedAt'):raise RuntimeError('Guess did not produce a reveal')
+        result=state['game']
+        if not result['completed'] or len(result['rounds'])!=5 or not 0<=result['total']<=500:raise RuntimeError('Daily completion failed')
+        if action('load')['game']['total']!=result['total']:raise RuntimeError('Completed score was not persistent')
+        print('Verified public HTTPS, homepage, persistent cookies/deadlines, one-time references, answer protection, all five rounds, and final score.',flush=True)
+    finally:
+        player=next((c.value for c in jar if c.name=='bp_player'),None)
+        if player and re.fullmatch(r'[0-9a-f-]{36}',player):
+            cleanup="""process.loadEnvFile('/srv/ballpark/.env');const{PrismaClient}=require('/srv/ballpark/node_modules/@prisma/client');let input='';process.stdin.on('data',c=>input+=c);process.stdin.on('end',async()=>{const{id}=JSON.parse(input);if(!/^[0-9a-f-]{36}$/.test(id))throw Error('Invalid test identity');const db=new PrismaClient();try{await db.$transaction(async tx=>{const games=await tx.game.findMany({where:{playerId:id},select:{id:true}});await tx.round.deleteMany({where:{gameId:{in:games.map(g=>g.id)}}});await tx.game.deleteMany({where:{playerId:id}});await tx.event.deleteMany({where:{playerId:id}});await tx.player.deleteMany({where:{id}});await tx.rateLimit.deleteMany({where:{key:'game:'+id}});});console.log('Removed only the live smoke-test identity and its records.');}finally{await db.$disconnect();}});"""
+            command(ssh,'sudo -u ballpark /usr/local/bin/node -e '+shlex.quote(cleanup)+' 2>&1',json.dumps({'id':player}))
+
 def main():
     data=doppler();region=data['AWS_REGION']
     # Baseline credentials are used only for AssumeRole, never for Lightsail.
@@ -49,7 +86,10 @@ def main():
     private=paramiko.RSAKey.from_private_key(io.StringIO(data['BALLPARK_SSH_PRIVATE_KEY']))
     ssh.connect(ip,username=access['username'],pkey=private,allow_agent=False,look_for_keys=False,timeout=15)
     try:
-        print('SSH connected with AWS-verified host keys.')
+        print('SSH connected with AWS-verified host keys.',flush=True)
+        if os.environ.get('BALLPARK_OPERATION')=='verify':
+            verify_public_game(ssh,ip)
+            return
         with tempfile.TemporaryDirectory() as temp:
             bundle=pathlib.Path(temp)/'ballpark.bundle'
             if (ROOT/'.git').exists():
@@ -102,8 +142,7 @@ with tempfile.TemporaryDirectory() as d:
             sftp.chmod('/tmp/ballpark-runtime.json',0o600);sftp.close()
             command(ssh,'sudo python3 /tmp/ballpark-install.py 2>&1')
             command(ssh,'rm -f /tmp/ballpark-push.py /tmp/ballpark-install.py /tmp/ballpark-bootstrap.sh /tmp/ballpark.bundle')
-        with urllib.request.urlopen('https://'+ip+'/api/health',timeout=30) as response:
-            if json.load(response).get('status')!='ok':raise RuntimeError('Public HTTPS health check failed')
+        verify_public_game(ssh,ip)
         print('Deployed:',REPO,'→','https://'+ip)
         print('Admin password is stored only in Doppler as BALLPARK_ADMIN_PASSWORD.')
     finally:ssh.close()
