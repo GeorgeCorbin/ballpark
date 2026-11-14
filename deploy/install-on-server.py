@@ -68,13 +68,13 @@ Restart=on-failure
 [Install]
 WantedBy=multi-user.target
 ''')
-acme=root/'acme';acme.mkdir(exist_ok=True)
+acme=pathlib.Path('/var/www/ballpark-acme');acme.mkdir(parents=True,exist_ok=True);acme.chmod(0o755)
 site=pathlib.Path('/etc/nginx/sites-available/ballpark')
 http=f'''server {{
  listen 80;
  server_name {ip};
  client_max_body_size 128k;
- location /.well-known/acme-challenge/ {{ root /srv/ballpark/acme; }}
+ location /.well-known/acme-challenge/ {{ root /var/www/ballpark-acme; }}
  location / {{ return 301 https://$host$request_uri; }}
 }}
 '''
