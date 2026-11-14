@@ -74,7 +74,7 @@ with tempfile.TemporaryDirectory() as d:
  repo=pathlib.Path(d)/'repo';ask=pathlib.Path(d)/'askpass'
  ask.write_text('#!/usr/bin/env python3\\nimport os,sys\\nprint("x-access-token" if "Username" in sys.argv[1] else os.environ["BALLPARK_GIT_TOKEN"])\\n'.replace('\\\\n','\\n'))
  ask.chmod(0o700)
- subprocess.run(['git','clone','/tmp/ballpark.bundle',str(repo)],check=True)
+ subprocess.run(['git','clone','--branch','main','/tmp/ballpark.bundle',str(repo)],check=True)
  subprocess.run(['git','-C',str(repo),'remote','set-url','origin','https://github.com/GeorgeCorbin/ballpark.git'],check=True)
  env=dict(os.environ,BALLPARK_GIT_TOKEN=token,GIT_ASKPASS=str(ask),GIT_TERMINAL_PROMPT='0')
  subprocess.run(['git','-C',str(repo),'-c','credential.helper=','push','--set-upstream','origin','main'],env=env,check=True)

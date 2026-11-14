@@ -28,10 +28,15 @@ if not pathlib.Path('/var/lib/ballpark/bootstrap-ready').exists():
 if not pathlib.Path('/var/lib/ballpark/bootstrap-ready').exists():raise SystemExit('Bootstrap repair did not create its readiness marker')
 if not (root/'.git').exists():
     if any(root.iterdir()):raise SystemExit('Refusing to replace an unexpected nonempty application directory')
-    run(['sudo','-u','ballpark','git','clone','/tmp/ballpark.bundle',str(root)])
+    run(['sudo','-u','ballpark','git','clone','--branch','main','/tmp/ballpark.bundle',str(root)])
 else:
     run(['sudo','-u','ballpark','git','-C',str(root),'fetch','/tmp/ballpark.bundle','main'])
-    run(['sudo','-u','ballpark','git','-C',str(root),'merge','--ff-only','FETCH_HEAD'])
+    existing=subprocess.run(['sudo','-u','ballpark','git','-C',str(root),'show-ref','--verify','--quiet','refs/heads/main']).returncode==0
+    if existing:
+        run(['sudo','-u','ballpark','git','-C',str(root),'checkout','main'])
+        run(['sudo','-u','ballpark','git','-C',str(root),'merge','--ff-only','FETCH_HEAD'])
+    else:
+        run(['sudo','-u','ballpark','git','-C',str(root),'checkout','-b','main','FETCH_HEAD'])
 run(['sudo','-u','ballpark','git','-C',str(root),'remote','set-url','origin','https://github.com/GeorgeCorbin/ballpark.git'])
 # No password is placed in a process argument or printed SQL output.
 password=urllib.parse.unquote(urllib.parse.urlparse(env['DATABASE_URL']).password)
