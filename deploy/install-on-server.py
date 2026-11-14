@@ -85,7 +85,7 @@ http=f'''server {{
 '''
 https=f'''server {{
  listen 443 ssl;
- server_name {ip} ballparkit.xyz www.ballparkit.xyz;
+ server_name ballparkit.xyz;
  ssl_certificate /etc/letsencrypt/live/ballpark-ip/fullchain.pem;
  ssl_certificate_key /etc/letsencrypt/live/ballpark-ip/privkey.pem;
  ssl_protocols TLSv1.2 TLSv1.3;
@@ -120,7 +120,15 @@ else:raise SystemExit('Domain DNS has not propagated; existing HTTPS remains ava
 # Validate the challenge path against staging before requesting a trusted certificate.
 run([certbot,*cert,'--staging','--cert-name','ballpark-ip-staging'])
 run([certbot,*cert,'--cert-name','ballpark-ip'])
-site.write_text(http+https)
+redirect=f'''server {{
+ listen 443 ssl;
+ server_name {ip} www.ballparkit.xyz;
+ ssl_certificate /etc/letsencrypt/live/ballpark-ip/fullchain.pem;
+ ssl_certificate_key /etc/letsencrypt/live/ballpark-ip/privkey.pem;
+ return 301 https://ballparkit.xyz$request_uri;
+}}
+'''
+site.write_text(http+https+redirect)
 run(['nginx','-t']);run(['systemctl','reload','nginx'])
 pathlib.Path('/etc/systemd/system/ballpark-certbot-renew.service').write_text('''[Unit]
 Description=Renew Ballpark IP certificate
