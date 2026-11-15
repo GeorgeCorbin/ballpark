@@ -34,3 +34,5 @@ This is server and business-logic coverage, not a claim of whole-application or 
 Mocks isolate browser APIs, Next's request cookie store, and one deliberate database-outage test. Database transaction and scheduling tests use PostgreSQL rather than mocked Prisma outcomes. Fixtures are explicitly unpublished test content and are cleaned up after each suite.
 
 Line counts are coarse in this repository's compact source files. The separate per-file branch gate helps catch missing decision paths; a high percentage is not proof of correctness or an excuse to add tests with no useful assertions.
+
+Release-gate tests (`python -m unittest discover -s tests -p release_test.py`) ensure only a successful main push from this repository can auto-deploy, its exact tested SHA is selected, newer main commits suppress older releases, and maintenance operations cannot be selected by an automatic event. CI runs these alongside analytics reconciliation tests. The deployment workflow rechecks current main immediately before production changes.
