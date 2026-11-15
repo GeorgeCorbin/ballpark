@@ -49,14 +49,14 @@ for (const native of [true, false]) {
       () => (window as unknown as { sharedResult: string }).sharedResult,
     );
     expect(text).toMatch(
-      /^BALLPARK IT #\d+\n500 \/ 500\n🎯🎯🎯🎯🎯\nReferences: 0\/5\n/,
+      /^ballparkit\.xyz · [A-Z][a-z]+ \d{1,2}\n100🎯 100🎯 100🎯 100🎯 100🎯\nFinal score: 500$/,
     );
-    expect(text).toContain(new URL(page.url()).origin+'/?ref=scorecard');
+    // Schemeless link, so Messages shows a plain link rather than a preview card.
+    expect(text).not.toMatch(/https?:/);
     // No spoilers: neither the questions nor any multi-digit answer may appear.
-    // Ignore the parts already asserted above (number, score and link).
+    // Ignore the parts already asserted above (date and scores).
     const rest = text
-      .replace(/^BALLPARK IT #\d+\n500 \/ 500\n/, "")
-      .replace(new URL(page.url()).origin, "");
+      .replace(/^ballparkit\.xyz · [A-Z][a-z]+ \d{1,2}\n.*\nFinal score: 500/, "");
     for (const q of questions) {
       expect(text).not.toContain(q.text);
       if (q.target.length >= 3)
