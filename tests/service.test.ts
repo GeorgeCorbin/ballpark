@@ -8,7 +8,7 @@ import {challengeDate} from '../lib/game/calendar';
 import {isAdmin,passwordValid} from '../lib/security';
 const id=randomUUID();
 // Today's questions come from the automatically scheduled pool, so read the answers instead of hardcoding them.
-let questions:{target:string;explanation:string}[]=[];
+let questions:{target:string;explanation:string;answerDisplay:string;answerSource:string}[]=[];
 async function get(){const s=await gameAction(id,'load');if(!s.available||!s.game)throw Error('Seed today’s challenge first');return s;}
 beforeAll(async()=>{await gameAction(id,'load');const c=await db.challenge.findUniqueOrThrow({where:{date:challengeDate()},include:{slots:{orderBy:{position:'asc'},include:{question:true}}}});questions=c.slots.map(s=>s.question);});
 afterAll(async()=>{const gs=await db.game.findMany({where:{playerId:id}});await db.round.deleteMany({where:{gameId:{in:gs.map(g=>g.id)}}});await db.game.deleteMany({where:{playerId:id}});await db.event.deleteMany({where:{playerId:id}});await db.player.deleteMany({where:{id}});vi.unstubAllEnvs();await db.$disconnect();});
@@ -28,6 +28,8 @@ describe.sequential('transactional gameplay against PostgreSQL',()=>{
   await gameAction(id,'submit',exact,0);
   expect((await get()).game!.rounds![0]).toEqual(first);
   expect(first.answer?.target).toBe(exact);
+  expect(first.answer?.displayRange).toBe(questions[0].answerDisplay==='range');
+  expect(first.answer?.source).toBe(questions[0].answerSource||'Listed sources');
   expect(await db.event.count({where:{playerId:id,name:'question_completed'}})).toBe(1);
  });
  it('does not auto-advance; stale requests cannot alter next question',async()=>{expect((await get()).game!.rounds).toHaveLength(1);await gameAction(id,'next',undefined,0);await gameAction(id,'submit','50',0);expect((await get()).game!.rounds![1].submittedAt).toBeNull();});

@@ -47,6 +47,7 @@ test('first daily attribution is immutable, share referrals deduplicate, and exc
 
 test('enabled service excludes requests before gameplay events are projected',async()=>{
  vi.stubEnv('ANALYTICS_ENABLED','1');
+ vi.stubEnv('AUTO_SCHEDULE','off');
  const {gameAction}=await import('@/lib/game/service');
  const id=randomUUID();ids.push(id);
  await gameAction(id,'load',undefined,undefined,()=>new Date('2099-12-31T12:00:00Z'),{excluded:true,source:'direct'});

@@ -23,7 +23,9 @@
         { "url": "https://baseballhall.org/discover/the-game-stays-the-same-even-as-baseballs-change", "description": "Baseball Hall of Fame: rules set the ball's circumference at 9 to 9¼ inches (reference fact)." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Rawlings",
+      "answerDisplay": "value"
     },
     {
       "id": "q-pitcher-distance",
@@ -41,7 +43,9 @@
         { "url": "https://www.mlb.com/glossary/rules/field-dimensions", "description": "MLB glossary: pitcher's plate 60 feet 6 inches from the back point of home plate; 90-foot square infield; distance set in 1893, up from 55 feet 6 inches." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Major League Baseball",
+      "answerDisplay": "value"
     },
     {
       "id": "q-green-monster",
@@ -60,7 +64,9 @@
         { "url": "https://www.mlb.com/cut4/a-bizarre-bounce-off-the-green-monster-ladder-enabled-this-omar-infante-double/c-85152110", "description": "MLB.com: the wall is 310–315 feet from home plate and was built in 1912." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Boston Red Sox",
+      "answerDisplay": "value"
     },
     {
       "id": "q-ballpark-hot-dogs",
@@ -78,7 +84,9 @@
         { "url": "https://www.prnewswire.com/news-releases/major-league-baseball-fans-will-enjoy-more-than-19-million-hot-dogs-and-nearly-five-million-sausages-at-ballparks-in-2022-301520220.html", "description": "National Hot Dog and Sausage Council release: 19.1 million hot dogs and nearly five million sausages at MLB parks in 2022." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "National Hot Dog and Sausage Council",
+      "answerDisplay": "value"
     },
     {
       "id": "q-nathans-record",
@@ -94,7 +102,9 @@
         { "url": "https://www.espn.com/espn/story/_/id/49238604/winners-more-stats", "description": "ESPN 2026 contest stats: Chestnut's record is 76 (2021); Sudo's women's record is 51 (2024)." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "ESPN",
+      "answerDisplay": "value"
     },
     {
       "id": "q-wimbledon-balls",
@@ -113,7 +123,9 @@
         { "url": "https://www.latimes.com/sports/story/2022-07-07/wimbledon-tennis-balls", "description": "Los Angeles Times (2022): about 55,000 balls over two weeks; three balls per can; changes after 7 then every 9 games." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Wimbledon",
+      "answerDisplay": "value"
     },
     {
       "id": "q-stanley-cup",
@@ -131,7 +143,9 @@
         { "url": "https://hhof.com/xhtmlsilverware/silver_splashstanleycup.shtml", "description": "Hockey Hall of Fame: the Cup is a bowl, tiered bands, a collar and barrel bands; 35¼ inches tall, 34½ pounds." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Hockey Hall of Fame",
+      "answerDisplay": "value"
     },
     {
       "id": "q-bolt-speed",
@@ -150,7 +164,9 @@
         { "url": "https://www.mdpi.com/2306-5354/10/11/1254/xml", "description": "Bioengineering (2023) analysis of the 2009 world record: peak velocity 12.32 m/s." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Britannica",
+      "answerDisplay": "value"
     },
     {
       "id": "q-super-bowl-wings",
@@ -168,7 +184,9 @@
         { "url": "https://www.prnewswire.com/news-releases/americans-to-eat-1-48-billion-chicken-wings-for-super-bowl-lx-302673468.html", "description": "National Chicken Council 2026 Chicken Wing Report: 1.48 billion wings, about 10 million more than the previous year." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "National Chicken Council",
+      "answerDisplay": "value"
     },
     {
       "id": "q-cheetah-speed",
@@ -186,7 +204,9 @@
         { "url": "https://nationalzoo.si.edu/animals/cheetah", "description": "Smithsonian's National Zoo: top speed 60–70 mph for about 300 yards; 0–45 mph in 2.5 seconds." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Smithsonian’s National Zoo",
+      "answerDisplay": "range"
     },
     {
       "id": "q-elephant-pregnancy",
@@ -205,7 +225,9 @@
         { "url": "https://nationalzoo.si.edu/elephants", "description": "Smithsonian's National Zoo: Linh Mai born Feb. 2 after nearly two years of pregnancy." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Smithsonian’s National Zoo",
+      "answerDisplay": "range"
     },
     {
       "id": "q-octopus-hearts",
@@ -221,7 +243,9 @@
         { "url": "https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html", "description": "NOAA Ocean Service: octopuses have three hearts, two for the gills and one for the body." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "NOAA Ocean Service",
+      "answerDisplay": "value"
     },
     {
       "id": "q-ants-on-earth",
@@ -239,7 +263,9 @@
         { "url": "https://www.pnas.org/doi/10.1073/pnas.2201550119", "description": "Schultheiss et al., PNAS 2022: conservative estimate of 20 × 10^15 ants; biomass exceeds wild birds and mammals combined." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Schultheiss et al., PNAS (2022)",
+      "answerDisplay": "value"
     },
     {
       "id": "q-koala-sleep",
@@ -257,7 +283,9 @@
         { "url": "https://savethekoala.com/about-koalas/koalas-diet-digestion/", "description": "Australian Koala Foundation: koalas sleep 18–22 hours a day to conserve energy; slow metabolic rate." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Australian Koala Foundation",
+      "answerDisplay": "range"
     },
     {
       "id": "q-giraffe-neck",
@@ -274,7 +302,9 @@
         { "url": "https://www.britannica.com/one-good-fact/how-are-the-necks-of-giraffes-and-mice-similar", "description": "Britannica: virtually all mammals, including giraffes, mice and whales, have seven cervical vertebrae." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Zoo Atlanta",
+      "answerDisplay": "value"
     },
     {
       "id": "q-blue-whale-heart",
@@ -291,7 +321,9 @@
         { "url": "https://www.worldwildlife.org/resources/explainers/meet-the-biggest-animal-in-the-world/", "description": "WWF: blue whales reach up to 98 feet long (reference fact)." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "NOAA Fisheries",
+      "answerDisplay": "value"
     },
     {
       "id": "q-dog-nose",
@@ -309,7 +341,9 @@
         { "url": "https://www.pbs.org/wgbh/nova/article/dog-smell-olfaction-nose/", "description": "PBS NOVA: up to 300 million olfactory receptors in dogs vs about 6 million in humans; smell brain region 40 times larger proportionally." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "PBS NOVA",
+      "answerDisplay": "value"
     },
     {
       "id": "q-honey-flowers",
@@ -326,7 +360,9 @@
         { "url": "https://www.pbs.org/wgbh/nova/bees/buzz.html", "description": "PBS NOVA: workers fly 55,000 miles and tap two million flowers per pound." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "National Honey Board",
+      "answerDisplay": "value"
     },
     {
       "id": "q-peanut-butter",
@@ -342,7 +378,9 @@
         { "url": "https://nationalpeanutboard.org/articles/fun-facts/", "description": "National Peanut Board fun facts: about 540 peanuts per 12-ounce jar." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "National Peanut Board",
+      "answerDisplay": "value"
     },
     {
       "id": "q-popcorn",
@@ -361,7 +399,9 @@
         { "url": "https://www.popcorn.org/Portals/0/Documents/TeachingTools/soc_studies1.pdf", "description": "Popcorn Board teaching material: 17 billion quarts of popped popcorn annually." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "U.S. Census Bureau and The Popcorn Board",
+      "answerDisplay": "range"
     },
     {
       "id": "q-hershey-kisses",
@@ -380,7 +420,9 @@
         { "url": "https://www.pennlive.com/politics/2024/03/hersheys-kiss-may-soon-be-more-than-just-a-kiss-it-could-be-the-official-state-candy.html", "description": "PennLive (2024): state candy proposal; Kisses around for more than 125 years; 70 million made daily." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Hersheyland",
+      "answerDisplay": "value"
     },
     {
       "id": "q-statue-of-liberty",
@@ -398,7 +440,9 @@
         { "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm", "description": "NPS Statue Statistics: ground to tip of torch 305'1\"; index finger 8'0\"." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value"
     },
     {
       "id": "q-empire-state-stairs",
@@ -414,7 +458,9 @@
         { "url": "https://www.esbnyc.com/about/facts-figures", "description": "Empire State Building facts: 1,860 stairs to the 102nd floor; 73 elevators; 410 days of construction." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Empire State Building",
+      "answerDisplay": "value"
     },
     {
       "id": "q-empire-state-lightning",
@@ -430,7 +476,9 @@
         { "url": "https://www.esbnyc.com/about/facts-figures", "description": "Empire State Building facts: 25 lightning strikes per year; own ZIP code 10118; opened 1931 as world's tallest." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Empire State Building",
+      "answerDisplay": "value"
     },
     {
       "id": "q-white-house-rooms",
@@ -446,7 +494,9 @@
         { "url": "https://www.whitehouse.gov/about-the-white-house/the-white-house/", "description": "WhiteHouse.gov: 132 rooms, 35 bathrooms, 6 levels; 412 doors, 147 windows, 28 fireplaces." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "The White House",
+      "answerDisplay": "value"
     },
     {
       "id": "q-white-house-paint",
@@ -462,7 +512,9 @@
         { "url": "https://www.whitehouse.gov/about-the-white-house/the-white-house/", "description": "WhiteHouse.gov: 570 gallons of paint for the outside; Theodore Roosevelt gave the official name in 1901." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "The White House",
+      "answerDisplay": "value"
     },
     {
       "id": "q-rushmore-head",
@@ -478,7 +530,9 @@
         { "url": "https://home.nps.gov/moru/learn/kidsyouth/how-big-are-the-heads.htm", "description": "NPS Mount Rushmore: Washington's head 60 feet, nose 21 feet, eyes about 11 feet wide." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value"
     },
     {
       "id": "q-eiffel-steps",
@@ -495,7 +549,9 @@
         { "url": "https://www.toureiffel.paris/en/news/events/eiffel-towers-vertical-back-2016", "description": "Official Eiffel Tower site: La Verticale race up the 1,665 steps." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Eiffel Tower",
+      "answerDisplay": "value"
     },
     {
       "id": "q-gateway-arch",
@@ -512,7 +568,9 @@
         { "url": "https://home.nps.gov/jeff/planyourvisit/arch-height.htm", "description": "NPS: over twice as tall as the Statue of Liberty; nation's tallest monument." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value"
     },
     {
       "id": "q-golden-gate-towers",
@@ -529,7 +587,9 @@
         { "url": "https://www.goldengate.org/exhibits/bridge-towers/", "description": "Golden Gate Bridge District: set records for longest span and tallest towers when completed in 1937." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Golden Gate Bridge District",
+      "answerDisplay": "value"
     },
     {
       "id": "q-liberty-bell",
@@ -546,7 +606,9 @@
         { "url": "https://www.nps.gov/places/000/liberty-bell-center.htm", "description": "NPS Liberty Bell Center: the bell hung in Independence Hall in the 18th and early 19th centuries." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value"
     },
     {
       "id": "q-mona-lisa",
@@ -564,7 +626,9 @@
         { "url": "https://boutique.louvre.fr/en/product/12331-clear-file-da-vinci-mona-lisa.html", "description": "Louvre: Mona Lisa, oil on poplar wood, H. 77 cm, W. 53 cm." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Louvre",
+      "answerDisplay": "value"
     },
     {
       "id": "q-mars-year",
@@ -580,7 +644,9 @@
         { "url": "https://science.nasa.gov/mars/facts/", "description": "NASA Mars facts: year of 687 Earth days; 1.5 AU from the Sun; day of 24.6 hours vs Earth's 23.9." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value"
     },
     {
       "id": "q-earths-in-sun",
@@ -596,7 +662,9 @@
         { "url": "https://science.nasa.gov/sun/facts/", "description": "NASA Sun facts: 1.3 million Earths to fill its volume; diameter about 865,000 miles; 99.8% of the solar system's mass." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value"
     },
     {
       "id": "q-iss-orbits",
@@ -615,7 +683,9 @@
         { "url": "https://www.nasa.gov/station", "description": "NASA: the station orbits 250 miles up at 17,500 miles per hour." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value"
     },
     {
       "id": "q-olympus-mons",
@@ -633,7 +703,9 @@
         { "url": "https://science.nasa.gov/mars/facts/", "description": "NASA Mars facts: Olympus Mons over 25 miles tall, base as large as Arizona; Everest 29,029 feet." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value"
     },
     {
       "id": "q-tallest-tree",
@@ -653,7 +725,9 @@
         { "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm", "description": "NPS: Statue of Liberty ground to torch 305 feet (reference fact)." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value"
     },
     {
       "id": "q-old-faithful",
@@ -671,7 +745,9 @@
         { "url": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm", "description": "NPS Yellowstone: median interval 102 ± 10 minutes (Jan 2025); height averages 130 feet; eruptions last 1½–5 minutes." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Yellowstone National Park",
+      "answerDisplay": "value"
     },
     {
       "id": "q-lightning-heat",
@@ -691,7 +767,9 @@
         { "url": "https://science.nasa.gov/sun/facts/", "description": "NASA: the Sun's photosphere is about 10,000 °F (reference fact)." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "National Weather Service",
+      "answerDisplay": "value"
     },
     {
       "id": "q-deepest-ocean",
@@ -711,7 +789,9 @@
         { "url": "https://science.nasa.gov/mars/facts/", "description": "NASA: Mount Everest rises 29,029 feet (reference fact)." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "NOAA",
+      "answerDisplay": "value"
     },
     {
       "id": "q-heartbeats-day",
@@ -730,7 +810,9 @@
         { "url": "https://newsroom.heart.org/file?fid=59a7145e2cfac2546cae1995", "description": "American Heart Association: more than 2.5 billion beats in a 70-year lifetime." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "British Heart Foundation",
+      "answerDisplay": "value"
     },
     {
       "id": "q-hair-shedding",
@@ -748,7 +830,9 @@
         { "url": "https://www.aad.org/public/diseases/hair-loss/insider/shedding", "description": "American Academy of Dermatology: normal shedding of 50–100 hairs a day; excess shedding a few months after stressors." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "American Academy of Dermatology",
+      "answerDisplay": "range"
     },
     {
       "id": "q-dollar-folds",
@@ -765,7 +849,9 @@
         { "url": "https://www.uscurrency.gov/about-us/currency-facts/index.html", "description": "U.S. Currency Education Program: 4,000 double folds; notes are 75% cotton, 25% linen; each weighs about 1 gram." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Bureau of Engraving and Printing",
+      "answerDisplay": "value"
     },
     {
       "id": "q-dollar-lifespan",
@@ -783,7 +869,9 @@
         { "url": "https://www.federalreserve.gov/faqs/how-long-is-the-life-span-of-us-paper-money.htm", "description": "Federal Reserve FAQ: estimated note lifespans as of May 2025 ($1 note 7.2 years; $100 note about 24 years)." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Federal Reserve",
+      "answerDisplay": "value"
     },
     {
       "id": "q-home-water",
@@ -801,7 +889,9 @@
         { "url": "https://www.epa.gov/sites/default/files/2017-03/documents/ws-factsheet-outdoor-water-use-in-the-us.pdf", "description": "EPA WaterSense fact sheet: about 30 percent of family water use is outdoors, over half of it for lawns and gardens." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "EPA WaterSense",
+      "answerDisplay": "value"
     },
     {
       "id": "q-crayola-crayons",
@@ -821,7 +911,9 @@
         { "url": "https://www.crayola.com/about-us/sustainability", "description": "Crayola sustainability: renewable energy for US manufacturing covers over 3 billion crayons and 700 million markers a year (reference fact for markers)." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Crayola",
+      "answerDisplay": "value"
     },
     {
       "id": "q-slinky-wire",
@@ -838,7 +930,9 @@
         { "url": "https://www.heinzhistorycenter.org/blog/collection-spotlight-the-slinky-a-spring-a-spring-a-marvelous-thing/", "description": "Heinz History Center: James, a naval engineer, designed the coiling machine by 1944." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "The Strong National Museum of Play",
+      "answerDisplay": "value"
     },
     {
       "id": "q-oscar-weight",
@@ -856,7 +950,9 @@
         { "url": "https://www.oscars.org/oscars/statuette", "description": "Academy of Motion Picture Arts and Sciences: 13½ inches tall, 8½ pounds; five spokes for five original branches." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Academy of Motion Picture Arts and Sciences",
+      "answerDisplay": "value"
     },
     {
       "id": "q-times-square-ball",
@@ -875,7 +971,9 @@
         { "url": "https://www.timessquarenyc.org/news-and-press-releases/new-years-eve-ball-tested-before-official-times-square-celebration", "description": "Times Square Alliance: earlier Ball weighed 11,875 pounds." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Times Square Alliance",
+      "answerDisplay": "value"
     },
     {
       "id": "q-rockefeller-star",
@@ -891,7 +989,9 @@
         { "url": "https://www.rockefellercenter.com/magazine/arts-culture/rockefeller-center-christmas-tree", "description": "Rockefeller Center: 50,000+ LED lights; Swarovski star about 900 pounds, 70 spikes, 3 million crystals, designed by Daniel Libeskind in 2018." }
       ],
       "verifiedAt": "2026-11-14",
-      "status": "approved"
+      "status": "approved",
+      "answerSource": "Rockefeller Center",
+      "answerDisplay": "value"
     }
   ]
 }

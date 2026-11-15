@@ -49,6 +49,9 @@ async function main() {
       const existing = await tx.question.findUnique({ where: { id }, include: { _count: { select: { slots: true } } } });
       if (!existing) { await tx.question.create({ data: { id, ...data } }); created++; continue; }
       if (!existing._count.slots) { await tx.question.update({ where: { id }, data }); updated++; continue; }
+      // Presentation can improve on scheduled questions without changing their
+      // target, scoring bounds, or any recorded result.
+      await tx.question.update({where:{id},data:{answerDisplay:data.answerDisplay,answerSource:data.answerSource}});
       const changed = contentFields.some(k => JSON.stringify(existing[k] ?? null) !== JSON.stringify(data[k] ?? null));
       if (changed) { console.warn(`Skipped ${id}: it has been scheduled, so its content is locked. Give the revision a new id.`); locked++; }
     }

@@ -15,7 +15,7 @@ function exact(value: string) {
 function short(value: string) {
   // Display only: scoring and the full explanation retain the exact decimal string.
   if (Number(value) < 1_000_000) return exact(value);
-  return new Intl.NumberFormat('en', { notation: Number(value) < 1e15 ? 'compact' : 'scientific', maximumFractionDigits: 2 }).format(Number(value));
+  return new Intl.NumberFormat('en', { notation: Number(value) < 1e15 ? 'compact' : 'scientific', maximumFractionDigits: 2 }).format(Number(value)).replace(/([KMBT])$/, suffix => ({K:' thousand',M:' million',B:' billion',T:' trillion'}[suffix]!));
 }
 
 export function QuestionCard({ round, remaining, guess, busy, onGuess, onReference, onSubmit }: {
@@ -46,7 +46,8 @@ export function QuestionCard({ round, remaining, guess, busy, onGuess, onReferen
 export function AnswerReveal({ round, busy, onNext }: { round: Round; busy: boolean; onNext: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const answer = round.answer!;
-  const range = answer.low && answer.high;
+  const range = answer.displayRange && answer.low && answer.high;
+  const scoringRange = answer.low && answer.high;
   const discovery = (answer.fact || answer.explanation).split(/(?<=[.!?])\s/)[0];
   const teaser = discovery.length > 180 ? discovery.slice(0, 177).replace(/\s+\S*$/, '') + '…' : discovery;
   return <section className="play-card play-reveal" aria-labelledby="reveal-title">
@@ -54,9 +55,10 @@ export function AnswerReveal({ round, busy, onNext }: { round: Round; busy: bool
     <div className="play-reveal-heading"><h1 id="reveal-title">{(round.score ?? 0) >= 75 ? 'Nice swing.' : (round.score ?? 0) >= 40 ? 'In the neighborhood.' : 'Now you know.'}</h1><div className="reveal-score play-points">+{round.score}<span>points</span></div></div>
     <div className="play-comparison">
       <div><span>Your guess</span><strong aria-label={round.guess ? exact(round.guess) : 'No guess'}>{round.guess ? short(round.guess) : '—'}</strong></div>
-      <div><span>{range ? 'Accepted range' : 'The answer'}</span><strong aria-label={range ? `${exact(answer.low!)} to ${exact(answer.high!)}` : exact(answer.target)}>{range ? `${short(answer.low!)}–${short(answer.high!)}` : short(answer.target)}</strong></div>
+      <div><span>Answer</span><strong aria-label={range ? `${exact(answer.low!)} to ${exact(answer.high!)}` : exact(answer.target)}>{range ? `${short(answer.low!)}–${short(answer.high!)}` : short(answer.target)}</strong></div>
     </div>
     <p className="play-unit">{round.question.unit}</p>
+    <p className="play-answer-source">from {answer.source}</p>
     <p className="play-discovery">{teaser}</p>
     {round.referenceUsed && <p className="play-deduction">{round.accuracy} accuracy − 15 reference = {round.score} points{(round.accuracy ?? 0) < 15 ? ' (minimum 0)' : ''}</p>}
     <button className="play-details-button" onClick={() => dialog.current?.showModal()}>Why this answer?</button>
@@ -65,9 +67,10 @@ export function AnswerReveal({ round, busy, onNext }: { round: Round; busy: bool
       <div className="answer-dialog-heading"><span className="play-kicker">The scouting report</span><button aria-label="Close answer details" onClick={() => dialog.current?.close()}><X size={21} /></button></div>
       <h2 id="answer-detail-title">{round.question.text}</h2>
       <p><strong>Your guess:</strong> {round.guess ? exact(round.guess) : 'No valid guess'}</p>
-      <p><strong>{range ? 'Accepted range' : 'Reference answer'}:</strong> {range ? `${exact(answer.low!)}–${exact(answer.high!)}` : exact(answer.target)} {round.question.unit}</p>
-      {range && <p>Guesses inside this range receive full accuracy points. Outside it, scoring uses the nearest boundary. The selected reference value is {exact(answer.target)}.</p>}
-      {round.guess && <p>Your guess was {Math.max(Number(round.guess) / Number(answer.target), Number(answer.target) / Number(round.guess)).toFixed(2)}× from the selected reference value.</p>}
+      <p><strong>Answer:</strong> {range ? `${exact(answer.low!)}–${exact(answer.high!)}` : exact(answer.target)} {round.question.unit}</p>
+      <p className="answer-detail-source">from {answer.source}</p>
+      {scoringRange && <p className="answer-scoring-note">For scoring, guesses from {exact(answer.low!)} to {exact(answer.high!)} {round.question.unit} receive full accuracy points. Outside that tolerance, scoring uses the nearest boundary.</p>}
+      {round.guess && <p>Your guess was {Math.max(Number(round.guess) / Number(answer.target), Number(answer.target) / Number(round.guess)).toFixed(2)}× from the reference value of {exact(answer.target)} {round.question.unit}.</p>}
       <p>{answer.explanation}</p>{answer.fact && <p>{answer.fact}</p>}
       <p>Accuracy: {round.accuracy}/100{round.referenceUsed ? ' · Reference: −15 points' : ''}. Final score: {round.score} (minimum 0).</p>
       <h3>Sources</h3>{(answer.sources as { url: string; description: string }[])?.map(s => <a key={s.url} href={s.url} target="_blank" rel="noreferrer">{s.description} ↗</a>)}
