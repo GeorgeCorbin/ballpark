@@ -41,21 +41,25 @@ async function main() {
   const file = load();
   const today = challengeDate();
   let created = 0, updated = 0, locked = 0, deleted = 0, withdrawn = 0;
-  for (const { id, ...q } of file.questions) {
-    const data = { ...q, low: q.low || null, high: q.high || null, verifiedAt: q.verifiedAt ? new Date(q.verifiedAt) : null };
-    const existing = await db.question.findUnique({ where: { id }, include: { _count: { select: { slots: true } } } });
-    if (!existing) { await db.question.create({ data: { id, ...data } }); created++; continue; }
-    if (!existing._count.slots) { await db.question.update({ where: { id }, data }); updated++; continue; }
-    const changed = contentFields.some(k => JSON.stringify(existing[k] ?? null) !== JSON.stringify(data[k] ?? null));
-    if (changed) { console.warn(`Skipped ${id}: it has been scheduled, so its content is locked. Give the revision a new id.`); locked++; }
-  }
-  for (const id of file.retired) {
-    const q = await db.question.findUnique({ where: { id }, include: { slots: { include: { challenge: { select: { date: true } } } } } });
-    if (!q) continue;
-    if (!q.slots.length && q.status === 'draft') { await db.question.delete({ where: { id } }); deleted++; continue; }
-    if (q.slots.some(s => s.challenge.date >= today)) { console.warn(`Kept ${id} in rotation: it is scheduled for today or later.`); continue; }
-    if (q.eligible) { await db.question.update({ where: { id }, data: { eligible: false } }); withdrawn++; }
-  }
+  await db.$transaction(async tx => {
+    // Share the scheduling lock so a lineup cannot observe a partial bank update.
+    await tx.$executeRaw`SELECT pg_advisory_xact_lock(987654)`;
+    for (const { id, ...q } of file.questions) {
+      const data = { ...q, low: q.low || null, high: q.high || null, verifiedAt: q.verifiedAt ? new Date(q.verifiedAt) : null };
+      const existing = await tx.question.findUnique({ where: { id }, include: { _count: { select: { slots: true } } } });
+      if (!existing) { await tx.question.create({ data: { id, ...data } }); created++; continue; }
+      if (!existing._count.slots) { await tx.question.update({ where: { id }, data }); updated++; continue; }
+      const changed = contentFields.some(k => JSON.stringify(existing[k] ?? null) !== JSON.stringify(data[k] ?? null));
+      if (changed) { console.warn(`Skipped ${id}: it has been scheduled, so its content is locked. Give the revision a new id.`); locked++; }
+    }
+    for (const id of file.retired) {
+      const q = await tx.question.findUnique({ where: { id }, include: { slots: { include: { challenge: { select: { date: true } } } } } });
+      if (!q) continue;
+      if (!q.slots.length && q.status === 'draft') { await tx.question.delete({ where: { id } }); deleted++; continue; }
+      if (q.slots.some(s => s.challenge.date >= today)) { console.warn(`Kept ${id} in rotation: it is scheduled for today or later.`); continue; }
+      if (q.eligible) { await tx.question.update({ where: { id }, data: { eligible: false } }); withdrawn++; }
+    }
+  }, {timeout: 15000});
   console.log(`Question bank: ${file.questions.length} in file; ${created} created, ${updated} updated, ${locked} locked; retired ${deleted} deleted, ${withdrawn} withdrawn.`);
   if (!autoScheduleEnabled()) return console.log('AUTO_SCHEDULE=off: today\'s challenge was not scheduled automatically.');
   const challenge = await db.$transaction(tx => ensureChallenge(tx, today));
