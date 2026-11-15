@@ -51,7 +51,7 @@ for (const native of [true, false]) {
     expect(text).toMatch(
       /^BALLPARK IT #\d+\n500 \/ 500\n🎯🎯🎯🎯🎯\nReferences: 0\/5\n/,
     );
-    expect(text).toContain(new URL(page.url()).origin);
+    expect(text).toContain(new URL(page.url()).origin+'/?ref=scorecard');
     // No spoilers: neither the questions nor any multi-digit answer may appear.
     // Ignore the parts already asserted above (number, score and link).
     const rest = text

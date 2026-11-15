@@ -1,13 +1,15 @@
+import { recordVisit, type AnalyticsContext } from '../analytics/collection';
 import { db } from '../db';
 import { RULES,challengeDate,nextReset,score,numeric,referenceDeadline,streak } from './rules';
 import { resetTimeZone, resetLabel } from './calendar';
 import { autoScheduleEnabled, ensureChallenge } from './schedule';
 import type { Prisma } from '@prisma/client';
-export async function gameAction(playerId:string,action:string,guess?:string,position?:number,clock=()=>new Date()){
+export async function gameAction(playerId:string,action:string,guess?:string,position?:number,clock=()=>new Date(),analytics:AnalyticsContext={}){
  return db.$transaction(async tx=>{
  await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${playerId}))`;
  const now=clock();const date=challengeDate(now);
  await tx.player.upsert({where:{id:playerId},create:{id:playerId},update:{}});
+ if(process.env.ANALYTICS_ENABLED==='1')await recordVisit(tx,playerId,date,now,analytics);
  const load=()=>tx.challenge.findUnique({where:{date},include:{slots:{orderBy:{position:'asc'},include:{question:true}}}});
  let challenge=await load();
  // An unscheduled day is filled from the approved pool, so the game never goes dark.

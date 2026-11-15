@@ -29,7 +29,7 @@ def command(ssh,cmd,input_text=None):
     if error:print(error,file=sys.stderr,end='')
     if status:raise RuntimeError('Remote step failed with exit code '+str(status))
 
-def verify_public_game(ssh,ip):
+def verify_public_game(ssh,ip,test_secret=""):
     origin='https://'+ip
     jar=http.cookiejar.CookieJar()
     client=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
@@ -37,7 +37,7 @@ def verify_public_game(ssh,ip):
         body={'action':name}
         if position is not None:body['position']=position
         if guess is not None:body['guess']=guess
-        request=urllib.request.Request(origin+'/api/game',data=json.dumps(body).encode(),headers={'Content-Type':'application/json','Origin':origin},method='POST')
+        request=urllib.request.Request(origin+'/api/game',data=json.dumps(body).encode(),headers={'Content-Type':'application/json','Origin':origin,'X-Ballpark-Test':test_secret},method='POST')
         with client.open(request,timeout=30) as response:return json.load(response)
     try:
         with client.open(origin+'/api/health',timeout=30) as response:
@@ -104,11 +104,22 @@ def main():
     ssh.get_transport().set_keepalive(20)
     try:
         print('SSH connected with AWS-verified host keys.',flush=True)
+        if os.environ.get('BALLPARK_OPERATION')=='analytics':
+            from analytics import install
+            install(ssh,data,doppler,command,ROOT)
+            return
         if os.environ.get('BALLPARK_OPERATION')=='inspect':
             diagnostic="""import pathlib,subprocess
 commands=[['free','-m'],['df','-h','/'],['ps','-eo','comm,rss','--sort=-rss'],['systemctl','is-active','nginx','postgresql','pm2-ballpark'],['curl','--silent','--show-error','--max-time','10','http://127.0.0.1:3001/api/health'],['openssl','x509','-in','/etc/letsencrypt/live/ballpark-ip/fullchain.pem','-noout','-dates','-issuer','-ext','subjectAltName']]
 for args in commands:
  print('Inspect:',args[0],flush=True);subprocess.run(args,check=False)
+analytics=pathlib.Path('/var/lib/ballpark-analytics/status.json')
+if analytics.exists():
+ print('Analytics last successful reconciliation:',analytics.read_text(),flush=True)
+ subprocess.run(['systemctl','is-active','ballpark-analytics-sync.timer'],check=False)
+ subprocess.run(['systemctl','is-enabled','ballpark-analytics-sync.timer'],check=False)
+ subprocess.run(['systemctl','show','ballpark-analytics-sync.service','--property=Result','--property=ExecMainStatus'],check=False)
+ subprocess.run(['docker','stats','--no-stream','--format','{{.Name}}: {{.MemUsage}}'],check=False)
 p=pathlib.Path('/var/log/letsencrypt/letsencrypt.log')
 if p.exists():
  print('Recent certificate status:',flush=True)
@@ -120,7 +131,7 @@ else:print('No certificate log exists yet.',flush=True)
             command(ssh,'sudo python3 -c '+shlex.quote(diagnostic)+' 2>&1')
             return
         if os.environ.get('BALLPARK_OPERATION')=='verify':
-            verify_public_game(ssh,target_host)
+            verify_public_game(ssh,target_host,data.get("ANALYTICS_TEST_SECRET",""))
             return
         with tempfile.TemporaryDirectory() as temp:
             bundle=pathlib.Path(temp)/'ballpark.bundle'
@@ -168,14 +179,16 @@ with tempfile.TemporaryDirectory() as d:
             updates['RESET_TIME_ZONE']=data.get('RESET_TIME_ZONE') or 'America/Los_Angeles'
             doppler('POST',updates);data.update(updates)
             appenv={k:data[k] for k in ['DATABASE_URL','APP_URL','SESSION_SECRET','ADMIN_PASSWORD_HASH']}
-            appenv.update(RESET_TIME_ZONE=data['RESET_TIME_ZONE'],NEXT_PUBLIC_GA_ID=data.get('NEXT_PUBLIC_GA_ID',''),PORT='3001')
+            appenv.update(RESET_TIME_ZONE=data['RESET_TIME_ZONE'],NEXT_PUBLIC_GA_ID='' if data.get('ANALYTICS_ENABLED')=='1' else data.get('NEXT_PUBLIC_GA_ID',''),PORT='3001',ANALYTICS_ENABLED=data.get('ANALYTICS_ENABLED','0'),ANALYTICS_TEST_SECRET=data.get('ANALYTICS_TEST_SECRET',''))
             with sftp.open('/tmp/ballpark-runtime.json','w') as f:
                 f.chmod(0o600)
                 f.write(json.dumps({'ip':ip,'env':appenv}))
             sftp.chmod('/tmp/ballpark-runtime.json',0o600);sftp.close()
             command(ssh,'sudo flock -w 30 /var/lock/ballpark-deploy.lock python3 /tmp/ballpark-install.py 2>&1')
             command(ssh,'rm -f /tmp/ballpark-push.py /tmp/ballpark-install.py /tmp/ballpark-bootstrap.sh /tmp/ballpark.bundle')
-        verify_public_game(ssh,target_host)
+        verify_public_game(ssh,target_host,data.get("ANALYTICS_TEST_SECRET",""))
+        if data.get('ANALYTICS_ENABLED')=='1':
+            command(ssh,'sudo systemctl start ballpark-analytics-sync.service ballpark-analytics-sync.timer')
         print('Deployed:',REPO,'→','https://'+target_host)
         if os.environ.get('GITHUB_STEP_SUMMARY'):
             with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as summary:

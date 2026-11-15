@@ -43,6 +43,7 @@ model Slot {
   @@unique([challengeId,questionId])
 }
 model Player {
+  analyticsExcluded Boolean @default(false)
   id String @id
   createdAt DateTime @default(now())
   games Game[]
@@ -73,6 +74,7 @@ model Round {
   @@unique([gameId,position])
 }
 model Event {
+  @@index([createdAt])
   id String @id @default(cuid())
   name String
   playerId String
@@ -84,4 +86,15 @@ model RateLimit {
   key String @id
   count Int
   until DateTime
+}
+
+model AnalyticsVisit {
+  playerId String
+  date String
+  source String
+  returning Boolean @default(false)
+  shareReferral Boolean @default(false)
+  createdAt DateTime @default(now())
+  @@id([playerId,date])
+  @@index([createdAt])
 }
