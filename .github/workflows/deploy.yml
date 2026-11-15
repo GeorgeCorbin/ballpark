@@ -1,12 +1,20 @@
 name: Deploy Ballpark to Lightsail
 on:
+  workflow_run:
+    workflows: [Validate Ballpark]
+    branches: [main]
+    types: [completed]
   workflow_dispatch:
     inputs:
       operation:
         description: Deploy the release or verify the live game
         type: choice
-        options: [deploy, verify, inspect, analytics]
+        options: [deploy, verify, inspect, analytics, reset-test-data, rollback]
         default: deploy
+      reset_confirmation:
+        description: For reset-test-data only, type RESET-BALLPARK-TEST-DATA
+        type: string
+        required: false
       analytics_bootstrap:
         description: Optional encrypted tunnel credential envelope (never plaintext secrets)
         type: string
@@ -18,23 +26,50 @@ concurrency:
   cancel-in-progress: false
 jobs:
   deploy:
+    # workflow_run can carry privileged credentials: never trust PRs/forks.
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'push' && github.event.workflow_run.head_branch == 'main' &&
+       github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     env:
       DOPPLER_TOKEN: ${{ secrets.DOPPLER_TOKEN }}
+      BALLPARK_RESET_CONFIRMATION: ${{ inputs.reset_confirmation }}
       ANALYTICS_BOOTSTRAP: ${{ inputs.analytics_bootstrap }}
-      BALLPARK_OPERATION: ${{ inputs.operation }}
+      BALLPARK_OPERATION: ${{ github.event_name == 'workflow_run' && 'deploy' || inputs.operation }}
       PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@v5
         with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
           fetch-depth: 0
           persist-credentials: false
+      - name: Select tested release and skip superseded commits
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 deploy/release.py
+      - name: Pin the deployment bundle to the tested commit
+        if: steps.release.outputs.proceed == 'true'
+        env:
+          RELEASE_SHA: ${{ steps.release.outputs.sha }}
+        run: git branch --force main "$RELEASE_SHA"
       - uses: actions/setup-python@v6
+        if: steps.release.outputs.proceed == 'true'
         with:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: deploy/requirements.txt
       - run: pip install -r deploy/requirements.txt
+        if: steps.release.outputs.proceed == 'true'
+      - name: Recheck main before changing production
+        if: steps.release.outputs.proceed == 'true'
+        id: current
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 deploy/release.py
       - name: Deploy using Doppler and the sandbox execution role
+        if: steps.current.outputs.proceed == 'true'
         run: python deploy/resume-deployment.py --skip-github-push

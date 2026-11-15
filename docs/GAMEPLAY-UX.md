@@ -25,3 +25,11 @@ The homepage keeps “A new lineup. Every single day.” above its countdown; th
 ## Homepage welcome
 
 The headline underline draws in on arrival. The existing flat baseball mascot gives two little hops, the pencil tilts, and the drawn stars gently pop when the scorebook kit first enters the viewport. An IntersectionObserver triggers this once per mount so the mobile illustration does not finish moving before the player scrolls to it. All movement finishes within two seconds, leaves the layout in its original position, and is removed under reduced motion. Nothing loops, blocks the Play button, or makes sounds.
+
+## Answer and source presentation
+
+Reveals say “Answer” and display the reported target, or a range only when the source itself gives one. The source publisher appears below the value and its prominent unit, including on the detail dialog. For example, the National Chicken Council's projection appears as “1.48 billion wings”; Smithsonian's National Zoo's elephant pregnancy range appears as “18–22 months.” An editorial scoring tolerance does not become the headline answer. Tolerances remain explicit in the optional scoring explanation.
+
+Editors choose `answerDisplay` (`value` or `range`) and `answerSource` independently from target/scoring bounds. Range presentation requires both boundaries. Seeding updates these two presentation fields for already scheduled questions while preserving their scoring data and recorded results. Full number magnitudes use readable words such as “billion.” Input units retain the original plain side label and thin divider, with solid ink and a modest font increase. The input fills the remaining row; labels keep their natural width and wrap between words. A persistent CSS class keeps identical styling on the detached turning sheet, whose accessibility IDs are removed.
+
+The answer details dialog groups the guess, answer, and source with explicit eight-pixel gaps. Explanation and scoring paragraphs use positive margins and consistent line height. Distance ratios use thousands separators. Browser checks verify paragraph geometry, dialog dismissal, unbroken short units, and matching unit typography before and during page turns on desktop and narrow phones.

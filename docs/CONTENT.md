@@ -7,7 +7,7 @@ See the [question writing guide](QUESTION-GUIDE.md) for question types, categori
 1. Questions live in `content/questions.json`. Each has a stable `id` (lowercase letters, digits, hyphens), text, category, difficulty (`easy`, `medium`, `hard`), unit, target, optional `low`/`high` accepted range, reference, explanation, fact, sources, `verifiedAt` and `status`.
 2. `npm run db:seed` (run on every deploy) validates the file with the same rules as the admin studio and syncs it:
    - New ids are created. Unscheduled questions are updated to match the file.
-   - Scheduled questions are locked because scores depend on them. The seed warns and skips edits. To revise one, retire the old id and add the new version under a new id.
+   - Scheduled questions are locked because scores depend on them. The `answerSource` publisher and `answerDisplay` presentation fields may still be updated without changing scoring. The seed warns and skips edits. To revise one, retire the old id and add the new version under a new id.
    - Ids under `retired` are deleted if they were never scheduled and are still drafts. Otherwise they leave the rotation but stay in the database, so past results still display.
    - Questions created in `/admin` (ids not in the file) are left alone.
    - `status: "approved"` questions in the file are published automatically; drafts and `review` items are not.
@@ -33,3 +33,5 @@ Research the exact interpretation first. Use credible primary sources (official 
 The 50 current questions were checked against the listed sources on 2026-11-14. Some answers change over time: contest records, annual production figures, the Old Faithful interval, the Times Square Ball and the Federal Reserve's bill lifespans. Re-verify those before reusing them a year or more later. When a figure changes, retire the question and add a corrected one under a new id.
 
 The original 30 seed questions (5 approved space and earth-science questions and 25 placeholder drafts) are retired: the approved ones leaned on unit conversions and specialist science, and the drafts never had verified answers. The good draft ideas (ants on Earth, flowers per pound of honey, the tallest tree) were rewritten into the new bank with sources.
+
+Answer presentation: use `answerDisplay: "value"` for a single reported figure even if scoring has a tolerance interval. Use `"range"` only for a defensible source-reported range, and provide a short `answerSource` publisher name for the reveal byline. The displayed answer range and scoring tolerance are distinct concepts; never label an editorial tolerance as a fact reported by the source.

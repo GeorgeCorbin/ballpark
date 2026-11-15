@@ -1,0 +1,1 @@
+ALTER TABLE "Question" ADD COLUMN "answerDisplay" TEXT NOT NULL DEFAULT 'value', ADD COLUMN "answerSource" TEXT NOT NULL DEFAULT '';

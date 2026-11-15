@@ -102,8 +102,24 @@ def main():
     private=paramiko.RSAKey.from_private_key(io.StringIO(data['BALLPARK_SSH_PRIVATE_KEY']))
     ssh.connect(ip,username=access['username'],pkey=private,allow_agent=False,look_for_keys=False,timeout=15)
     ssh.get_transport().set_keepalive(20)
+    recovery_ready=False
     try:
         print('SSH connected with AWS-verified host keys.',flush=True)
+        if os.environ.get('BALLPARK_OPERATION')=='rollback':
+            command(ssh,'sudo flock -w 30 /var/lock/ballpark-deploy.lock python3 /opt/ballpark-recovery/recovery.py rollback 2>&1')
+            verify_public_game(ssh,target_host,data.get('ANALYTICS_TEST_SECRET',''))
+            return
+        if os.environ.get('BALLPARK_OPERATION')=='reset-test-data':
+            if os.environ.get('BALLPARK_RESET_CONFIRMATION')!='RESET-BALLPARK-TEST-DATA':
+                raise RuntimeError('Explicit reset confirmation is required')
+            sftp=ssh.open_sftp()
+            sftp.put(str(ROOT/'deploy/reset-test-data.py'),'/tmp/ballpark-reset-test-data.py')
+            sftp.close()
+            command(ssh,'sudo flock -w 30 /var/lock/ballpark-deploy.lock python3 /tmp/ballpark-reset-test-data.py 2>&1')
+            verify_public_game(ssh,target_host,data.get('ANALYTICS_TEST_SECRET',''))
+            command(ssh,'sudo systemctl start ballpark-analytics-sync.service')
+            command(ssh,'rm -f /tmp/ballpark-reset-test-data.py')
+            return
         if os.environ.get('BALLPARK_OPERATION')=='analytics':
             from analytics import install
             install(ssh,data,doppler,command,ROOT)
@@ -133,6 +149,17 @@ else:print('No certificate log exists yet.',flush=True)
         if os.environ.get('BALLPARK_OPERATION')=='verify':
             verify_public_game(ssh,target_host,data.get("ANALYTICS_TEST_SECRET",""))
             return
+        if not data.get('BALLPARK_BACKUP_KEY'):
+            key=secrets.token_hex(32);doppler('POST',{'BALLPARK_BACKUP_KEY':key});data['BALLPARK_BACKUP_KEY']=key
+        recovery_sftp=ssh.open_sftp()
+        recovery_sftp.put(str(ROOT/'deploy/recovery.py'),'/tmp/ballpark-recovery.py')
+        recovery_sftp.close()
+        command(ssh,'sudo python3 /tmp/ballpark-recovery.py setup 2>&1',json.dumps({'backup_key':data['BALLPARK_BACKUP_KEY']}))
+        command(ssh,'sudo systemctl start ballpark-backup.service')
+        command(ssh,'sudo flock -w 300 /var/lock/ballpark-backup.lock python3 /opt/ballpark-recovery/recovery.py backup deploy 2>&1')
+        command(ssh,'sudo flock -w 300 /var/lock/ballpark-backup.lock python3 /opt/ballpark-recovery/recovery.py verify-restore 2>&1')
+        command(ssh,'sudo flock -w 30 /var/lock/ballpark-deploy.lock python3 /opt/ballpark-recovery/recovery.py prepare 2>&1')
+        recovery_ready=True
         with tempfile.TemporaryDirectory() as temp:
             bundle=pathlib.Path(temp)/'ballpark.bundle'
             if (ROOT/'.git').exists():
@@ -194,6 +221,16 @@ with tempfile.TemporaryDirectory() as d:
             with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as summary:
                 summary.write('## Ballpark deployment\n\n- Live origin: https://'+target_host+'\n- SSH: authenticated using AWS-verified host keys and the execution role.\n- Custom-domain DNS: '+('ready' if domain_ready else 'pending registry propagation; IP origin retained')+'\n')
         print('Admin password is stored only in Doppler as BALLPARK_ADMIN_PASSWORD.')
+    except Exception:
+        if recovery_ready:
+            print('::warning::Deployment failed; restoring the verified previous runtime. Database migrations are preserved.',flush=True)
+            try:
+                command(ssh,'sudo flock -w 30 /var/lock/ballpark-deploy.lock python3 /opt/ballpark-recovery/recovery.py rollback 2>&1')
+                verify_public_game(ssh,target_host,data.get('ANALYTICS_TEST_SECRET',''))
+                print('Previous release passed live gameplay verification. This deployment remains failed.',flush=True)
+            except Exception:
+                print('::error::Automatic rollback could not be verified. Use the manual rollback operation and inspect server logs.',flush=True)
+        raise
     finally:ssh.close()
 
 if __name__=='__main__':main()

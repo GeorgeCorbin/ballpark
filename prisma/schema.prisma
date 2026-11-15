@@ -12,6 +12,8 @@ model Question {
   difficulty String @default("medium")
   unit String
   target String
+  answerDisplay String @default("value")
+  answerSource String @default("")
   low String?
   high String?
   reference String

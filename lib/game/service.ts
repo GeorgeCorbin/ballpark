@@ -37,7 +37,7 @@ export async function gameAction(playerId:string,action:string,guess?:string,pos
  }else if(action==='next'&&matching&&round.position<RULES.questions-1){await tx.round.create({data:{gameId:game.id,position:round.position+1,deadline:new Date(+now+RULES.seconds*1000)}});await event('question_started',{position:round.position+1});}
  game=await tx.game.findUniqueOrThrow({where:{id:game.id},include:{rounds:{orderBy:{position:'asc'}}}});
  }
- const rounds=game?.rounds.map(r=>{const q=challenge.slots[r.position].question;return {position:r.position,deadline:r.deadline,referenceUsed:r.referenceUsed,reference:r.referenceUsed?q.reference:null,guess:r.guess,score:r.score,accuracy:r.accuracy,submittedAt:r.submittedAt,question:{text:q.text,category:q.category,unit:q.unit},answer:r.submittedAt?{target:q.target,low:q.low,high:q.high,explanation:q.explanation,fact:q.fact,sources:q.sources}:null};});
+ const rounds=game?.rounds.map(r=>{const q=challenge.slots[r.position].question;return {position:r.position,deadline:r.deadline,referenceUsed:r.referenceUsed,reference:r.referenceUsed?q.reference:null,guess:r.guess,score:r.score,accuracy:r.accuracy,submittedAt:r.submittedAt,question:{text:q.text,category:q.category,unit:q.unit},answer:r.submittedAt?{target:q.target,low:q.low,high:q.high,displayRange:q.answerDisplay==='range',source:q.answerSource||'Listed sources',explanation:q.explanation,fact:q.fact,sources:q.sources}:null};});
  return {...base,available:true as const,challenge:{id:challenge.id,number:challenge.number,date},game:game?{completed:!!game.completedAt,total:game.total,rounds}:null};
  },{timeout:15000});
 }

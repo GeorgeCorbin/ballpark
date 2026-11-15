@@ -96,3 +96,9 @@ describe("schedule validation", () => {
     ).toBe(false);
   });
 });
+
+it('requires actual boundaries for a source-reported answer range',()=>{
+ expect(questionSchema.safeParse({...question,answerDisplay:'range'}).success).toBe(false);
+ expect(questionSchema.parse({...question,answerDisplay:'range',low:'50',high:'70',answerSource:'Example Institute'})).toMatchObject({answerDisplay:'range',answerSource:'Example Institute'});
+ expect(questionSchema.parse({...question,low:'50',high:'70'}).answerDisplay).toBe('value');
+});

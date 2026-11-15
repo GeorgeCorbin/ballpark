@@ -56,6 +56,11 @@ for command in [['npm','ci'],['npm','run','db:migrate'],['npm','run','db:seed'],
     run(['sudo','-u','ballpark','env','HOME=/var/lib/ballpark',*command],cwd=root)
 run(['npm','install','--global','--prefix','/usr/local','pm2'])
 pm2=['sudo','-u','ballpark','env','HOME=/var/lib/ballpark','PM2_HOME=/var/lib/ballpark/.pm2','BALLPARK_DIR=/srv/ballpark','PORT=3001','/usr/local/bin/pm2']
+# After recovery PM2 may serve an immutable snapshot. Recreate the named app
+# explicitly when changing cwd; PM2 reload alone can retain the old directory.
+apps=json.loads(subprocess.check_output([*pm2,'jlist']))
+if any(app.get('name')=='ballpark' and app.get('pm2_env',{}).get('pm_cwd')!=str(root) for app in apps):
+    run([*pm2,'delete','ballpark'])
 run([*pm2,'startOrReload','deploy/ecosystem.config.cjs','--update-env'],cwd=root)
 run([*pm2,'save'])
 pathlib.Path('/etc/systemd/system/pm2-ballpark.service').write_text('''[Unit]
