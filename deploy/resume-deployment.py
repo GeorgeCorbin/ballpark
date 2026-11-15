@@ -104,6 +104,17 @@ def main():
     ssh.get_transport().set_keepalive(20)
     try:
         print('SSH connected with AWS-verified host keys.',flush=True)
+        if os.environ.get('BALLPARK_OPERATION')=='reset-test-data':
+            if os.environ.get('BALLPARK_RESET_CONFIRMATION')!='RESET-BALLPARK-TEST-DATA':
+                raise RuntimeError('Explicit reset confirmation is required')
+            sftp=ssh.open_sftp()
+            sftp.put(str(ROOT/'deploy/reset-test-data.py'),'/tmp/ballpark-reset-test-data.py')
+            sftp.close()
+            command(ssh,'sudo flock -w 30 /var/lock/ballpark-deploy.lock python3 /tmp/ballpark-reset-test-data.py 2>&1')
+            verify_public_game(ssh,target_host,data.get('ANALYTICS_TEST_SECRET',''))
+            command(ssh,'sudo systemctl start ballpark-analytics-sync.service')
+            command(ssh,'rm -f /tmp/ballpark-reset-test-data.py')
+            return
         if os.environ.get('BALLPARK_OPERATION')=='analytics':
             from analytics import install
             install(ssh,data,doppler,command,ROOT)
