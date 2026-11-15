@@ -9,7 +9,7 @@ on:
       operation:
         description: Deploy the release or verify the live game
         type: choice
-        options: [deploy, verify, inspect, analytics, reset-test-data]
+        options: [deploy, verify, inspect, analytics, reset-test-data, rollback]
         default: deploy
       reset_confirmation:
         description: For reset-test-data only, type RESET-BALLPARK-TEST-DATA

@@ -11,7 +11,7 @@ def release_plan(event_name,event,repository,ref,sha,main_sha):
         target=run.get('head_sha','');operation='deploy'
     elif event_name=='workflow_dispatch' and ref=='refs/heads/main':
         target=sha;operation=event.get('inputs',{}).get('operation','deploy')
-        if operation not in {'deploy','verify','inspect','analytics','reset-test-data'}:
+        if operation not in {'deploy','verify','inspect','analytics','reset-test-data','rollback'}:
             return {'proceed':False,'reason':'Unknown maintenance operation.'}
     else:
         return {'proceed':False,'reason':'This event is not a production release trigger.'}

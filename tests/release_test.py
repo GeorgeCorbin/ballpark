@@ -24,7 +24,7 @@ class ReleaseTests(unittest.TestCase):
   for sha in ['main','x'*40,'a'*39,'a'*40+'\nevil']:
    e=event();e['workflow_run']['head_sha']=sha;self.assertFalse(self.plan(e)['proceed'])
  def test_manual_maintenance_is_explicit_and_main_only(self):
-  for operation in ['deploy','verify','inspect','analytics','reset-test-data']:
+  for operation in ['deploy','verify','inspect','analytics','reset-test-data','rollback']:
    p=release.release_plan('workflow_dispatch',{'inputs':{'operation':operation}},REPO,'refs/heads/main',SHA,SHA)
    self.assertTrue(p['proceed']);self.assertEqual(p['operation'],operation)
   self.assertFalse(release.release_plan('workflow_dispatch',{},REPO,'refs/heads/feature',SHA,SHA)['proceed'])

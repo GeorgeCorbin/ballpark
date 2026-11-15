@@ -57,6 +57,7 @@ jobs:
           pip install 'psycopg[binary]==3.3.9'
           python -m unittest discover -s tests -p analytics_sync_test.py
           python -m unittest discover -s tests -p release_test.py
+          python -m unittest discover -s tests -p recovery_test.py
         env:
           ANALYTICS_TEST_DATABASE_URL: ${{ env.DATABASE_URL }}
       - run: npm run build
