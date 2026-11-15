@@ -106,7 +106,7 @@ def main():
         print('SSH connected with AWS-verified host keys.',flush=True)
         if os.environ.get('BALLPARK_OPERATION')=='inspect':
             diagnostic="""import pathlib,subprocess
-commands=[['systemctl','is-active','nginx','postgresql','pm2-ballpark'],['curl','--silent','--show-error','--max-time','10','http://127.0.0.1:3001/api/health'],['openssl','x509','-in','/etc/letsencrypt/live/ballpark-ip/fullchain.pem','-noout','-dates','-issuer','-ext','subjectAltName']]
+commands=[['free','-m'],['df','-h','/'],['ps','-eo','comm,rss','--sort=-rss'],['systemctl','is-active','nginx','postgresql','pm2-ballpark'],['curl','--silent','--show-error','--max-time','10','http://127.0.0.1:3001/api/health'],['openssl','x509','-in','/etc/letsencrypt/live/ballpark-ip/fullchain.pem','-noout','-dates','-issuer','-ext','subjectAltName']]
 for args in commands:
  print('Inspect:',args[0],flush=True);subprocess.run(args,check=False)
 p=pathlib.Path('/var/log/letsencrypt/letsencrypt.log')
