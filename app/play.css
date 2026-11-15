@@ -48,7 +48,7 @@
 .play-card:before{top:-10px;left:18px;right:18px;height:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 22'%3E%3Ccircle cx='18' cy='17' r='2.8' fill='%23263b4b'/%3E%3Cpath d='M9 15V6a4.5 4.5 0 0 1 9 0v11' fill='none' stroke='%23263b4b' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") 0 0/28px 22px repeat-x;z-index:3}
 .play-question{isolation:isolate;background-image:repeating-linear-gradient(0deg,transparent 0 27px,#52687a0b 27px 28px)}
 .play-question:after{content:'';position:absolute;top:12px;bottom:12px;left:11px;border-left:1px solid #a63e3233;pointer-events:none;z-index:1}
-.play-question>:not(.play-page-motion){position:relative;z-index:2}
+.play-question>*{position:relative;z-index:2}
 .play-round{padding-bottom:5px;border-bottom:3px double var(--ink);gap:9px}
 .play-at-bat{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font:9px 'Courier New',monospace}
 .play-at-bat b{font:700 29px/1 var(--font-pencil),cursive;color:var(--orange);transform:rotate(-5deg)}
@@ -72,19 +72,36 @@
 .play-reference p{font-style:italic}
 .play-question .play-primary{box-shadow:inset 0 0 0 3px var(--orange),inset 0 0 0 4px #fff4d657,2px 2px 0 #263b4b22}
 
-/* A ruled sheet lifts around the spiral binding. The ink stays on the usable
-   new page above it; the turning leaf and its cast shadow never catch taps. */
-.play-page-motion{position:absolute;inset:1px;z-index:0;overflow:hidden;contain:paint;pointer-events:none;perspective:950px}
-.play-page-turn{position:absolute;inset:0;pointer-events:none;transform-origin:center top;background:repeating-linear-gradient(0deg,transparent 0 27px,#52687a26 27px 28px),linear-gradient(100deg,#e4d7b6,#fff9e8 45%,#ded0ab);border-bottom:1px solid #a49671;box-shadow:0 16px 18px #263b4b45;animation:scorebook-page-turn 950ms cubic-bezier(.35,.05,.25,1) both;backface-visibility:visible}
-.play-page-turn:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#93815c55,transparent 22%,#fffbed88 78%);border-radius:0 0 50% 8%;box-shadow:inset 0 -9px 12px #93815c44}
+/* The old page lifts off the spiral binding, in front of the new page. The new
+   page is already live underneath; the leaf is inert and never catches taps. */
+.play-main{position:relative}
+.play-page{display:contents}
+.play-page-motion{position:absolute;inset:0;z-index:5;clip-path:inset(0 -100vw -200vh -100vw);pointer-events:none;perspective:1600px;perspective-origin:50% 0}
+.play-page-cast,.play-page-turn{position:absolute;pointer-events:none}
+.play-page-cast{background:linear-gradient(180deg,#263b4b38,#263b4b10 60%,#263b4b00);animation:scorebook-page-cast 900ms ease-out both}
+.play-page-turn{transform-origin:50% 0;transform-style:preserve-3d;animation:scorebook-page-turn 900ms cubic-bezier(.45,.05,.3,1) both;will-change:transform}
+/* Faces swap at 90deg: the card's own transformed children ignore backface-visibility. */
+.play-page-front,.play-page-back{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.play-page-front{display:flex;animation:scorebook-page-front 900ms step-end both}
+.play-page-front>.play-card{flex:1;box-shadow:none}
+.play-page-front:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#fff9e800,#263b4b40);animation:scorebook-page-shade 900ms cubic-bezier(.45,.05,.3,1) both}
+.play-page-back{transform:rotateX(180deg);background:repeating-linear-gradient(0deg,transparent 0 27px,#52687a1c 27px 28px),linear-gradient(0deg,#e6dbbd,#f7efd8);border:1px solid #a3a58f;box-shadow:inset 0 -14px 18px #93815c33;animation:scorebook-page-back 900ms step-end both}
 @keyframes scorebook-page-turn{
-  0%{opacity:1;transform:rotateX(0deg);border-radius:0}
-  35%{opacity:1;transform:rotateX(28deg);border-radius:0 0 35% 8%}
-  75%{opacity:1;transform:rotateX(72deg);border-radius:0 0 12% 3%}
-  100%{opacity:0;transform:rotateX(170deg);border-radius:0}
+  0%{transform:translateY(var(--page-from,0px)) rotateX(0deg);opacity:1}
+  16%{transform:translateY(0) rotateX(10deg);opacity:1}
+  50%{transform:translateY(0) rotateX(90deg);opacity:1}
+  85%{transform:translateY(0) rotateX(160deg);opacity:1}
+  100%{transform:translateY(0) rotateX(178deg);opacity:0}
 }
+@keyframes scorebook-page-front{0%{visibility:visible}50%{visibility:hidden}}
+@keyframes scorebook-page-back{0%{visibility:hidden}50%{visibility:visible}}
+@keyframes scorebook-page-shade{0%{opacity:0}50%{opacity:1}}
+@keyframes scorebook-page-cast{0%{opacity:0}20%{opacity:1}100%{opacity:0}}
+/* The new page settles in under the leaf so nothing flashes around the old sheet. */
+.play-page-under>.play-card{animation:scorebook-page-under 900ms ease-out both}
+@keyframes scorebook-page-under{0%{opacity:0}12%{opacity:0}30%{opacity:1}}
 @media(max-height:620px){.play-input{min-height:57px;padding-top:12px}.play-input input{font-size:34px}.play-input input::placeholder{font-size:28px}.play-at-bat b{font-size:26px}}
-@media(prefers-reduced-motion:reduce){.play-page-turn{display:none;animation:none}}
+@media(prefers-reduced-motion:reduce){.play-page-motion{display:none}.play-page-motion *,.play-page-front:after,.play-page-under>.play-card{animation:none}}
 @media(max-width:359px){.play-brand{font-size:24px}.play-brand svg{width:22px;height:22px}.play-header{gap:8px}}
 
 /* Mobile uses one keyboard-ready layout from first paint. Height changes only
@@ -94,7 +111,7 @@
   .play-header{min-height:44px;height:44px;gap:8px}
   .play-brand{font-size:25px}.play-brand svg{width:23px;height:23px}
   .play-header>span{font-size:9px}.play-header>button{height:44px}
-  .play-main:has(.play-question){justify-content:flex-start;padding:18px 0 8px;flex:none}
+  .play-main:has(>.play-page>.play-question){justify-content:flex-start;padding:18px 0 8px;flex:none}
   .play-question{padding:12px 14px;gap:8px;flex:none}
   .play-question .play-round{min-height:30px;padding-bottom:4px}
   .play-question .play-at-bat{font-size:8px;gap:4px}
@@ -117,7 +134,7 @@
   .play-question .play-primary{min-height:72px;padding:8px;font-size:10px;letter-spacing:.3px;gap:4px}
 }
 @media(max-width:359px){
-  .play-main:has(.play-question){padding-top:14px}
+  .play-main:has(>.play-page>.play-question){padding-top:14px}
   .play-question{padding:10px 14px}
   .play-question h1{font-size:20px;min-height:92px}
   .play-question .play-reference-button,.play-question .play-reference,.play-question .play-primary{min-height:64px}

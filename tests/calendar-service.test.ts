@@ -9,6 +9,11 @@ const days = ["2027-03-13", "2027-03-14", "2027-03-15"];
 beforeAll(async () => {
   vi.stubEnv("RESET_TIME_ZONE", "America/Los_Angeles");
   const max = await db.challenge.aggregate({ _max: { number: true } });
+  const pool = await db.question.findMany({
+    where: { status: "approved", eligible: true },
+    orderBy: { id: "asc" },
+    take: 5,
+  });
   for (const [index, date] of days.entries()) {
     const c = await db.challenge.create({
       data: {
@@ -17,7 +22,7 @@ beforeAll(async () => {
         slots: {
           create: Array.from({ length: 5 }, (_, position) => ({
             position,
-            questionId: `verified-${position + 1}`,
+            questionId: pool[position].id,
           })),
         },
       },
@@ -101,7 +106,8 @@ it("switches exactly at Pacific midnight after the spring DST change without reo
     await db.game.count({ where: { playerId, challengeId: challengeIds[2] } }),
   ).toBe(1);
 });
-it("returns the new reset and a controlled unavailable state when the next date is unscheduled", async () => {
+it("returns the new reset and a controlled unavailable state when the next date is unscheduled and auto-scheduling is off", async () => {
+  vi.stubEnv("AUTO_SCHEDULE", "off");
   const state = await gameAction(
     playerId,
     "load",

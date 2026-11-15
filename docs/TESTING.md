@@ -1,6 +1,6 @@
 # Automated tests and coverage
 
-Run tests only against a dedicated PostgreSQL test database with today's reviewed seed challenge. Never point test commands at production. Set `DATABASE_URL` and `APP_URL=http://localhost:3000`, migrate, and seed before running:
+Run tests only against a dedicated PostgreSQL test database with the seeded question bank. Today's challenge is scheduled automatically, so tests read its answers from the database instead of hardcoding them. Never point test commands at production. Set `DATABASE_URL` and `APP_URL=http://localhost:3000`, migrate, and seed before running:
 
 ```sh
 npm run db:migrate
@@ -21,7 +21,8 @@ This is server and business-logic coverage, not a claim of whole-application or 
 ## What the tests protect
 
 - Decimal-safe ratio scoring, ranges and penalty floors; Pacific midnight boundaries, 23/25-hour DST days, leap/year boundaries, configurable IANA zones, 25-hour countdowns, and streaks.
-- Real PostgreSQL challenge selection and one-result enforcement across Pacific midnight, including the spring DST change; controlled unscheduled days.
+- Real PostgreSQL challenge selection and one-result enforcement across Pacific midnight, including the spring DST change; controlled unscheduled days when auto-scheduling is off.
+- Automatic scheduling: least-recently-used, category-spread, easy-to-hard selection; the seven-day repeat window; idempotent creation; a too-small pool; and filling an unscheduled day on a player's first request.
 - Real PostgreSQL concurrency for official games, reference claims, duplicate submissions and rate limiting; saved drafts and authoritative deadline expiry.
 - Request schemas, hostile origins, forged scores, active-answer privacy, invalid JSON, and safe outage responses.
 - Persistent anonymous cookies, secure production options, tampered/expired admin sessions, secret rotation and scrypt passwords.

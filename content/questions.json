@@ -1,0 +1,897 @@
+{
+  "retired": [
+    "verified-1", "verified-2", "verified-3", "verified-4", "verified-5",
+    "candidate-1", "candidate-2", "candidate-3", "candidate-4", "candidate-5",
+    "candidate-6", "candidate-7", "candidate-8", "candidate-9", "candidate-10",
+    "candidate-11", "candidate-12", "candidate-13", "candidate-14", "candidate-15",
+    "candidate-16", "candidate-17", "candidate-18", "candidate-19", "candidate-20",
+    "candidate-21", "candidate-22", "candidate-23", "candidate-24", "candidate-25"
+  ],
+  "questions": [
+    {
+      "id": "q-mlb-stitches",
+      "text": "How many double stitches hold an official MLB baseball together?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "double stitches",
+      "target": "108",
+      "reference": "A regulation baseball is about 9 inches around.",
+      "explanation": "Rawlings, which supplies Major League Baseball, lists 108 double stitches on its MLB ball. That works out to 216 single stitches.",
+      "fact": "Rawlings' cheaper recreational ball gets by with only 88 double stitches.",
+      "sources": [
+        { "url": "https://www.rawlings.com/product/OLB3.html", "description": "Rawlings product page comparing stitch counts: 88×2 on the recreational ball vs 108×2 on its MLB ball." },
+        { "url": "https://baseballhall.org/discover/the-game-stays-the-same-even-as-baseballs-change", "description": "Baseball Hall of Fame: rules set the ball's circumference at 9 to 9¼ inches (reference fact)." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-pitcher-distance",
+      "text": "How many feet is it from the pitcher's rubber to home plate?",
+      "category": "Sports",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "60.5",
+      "low": "60",
+      "high": "61",
+      "reference": "The bases on an MLB diamond are 90 feet apart.",
+      "explanation": "MLB rules place the pitcher's plate 60 feet, 6 inches from the back point of home plate. We accept 60 to 61 feet.",
+      "fact": "Pitchers were moved back to 60 feet, 6 inches in 1893. Before that it was 55½ feet.",
+      "sources": [
+        { "url": "https://www.mlb.com/glossary/rules/field-dimensions", "description": "MLB glossary: pitcher's plate 60 feet 6 inches from the back point of home plate; 90-foot square infield; distance set in 1893, up from 55 feet 6 inches." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-green-monster",
+      "text": "How many feet tall is Fenway Park's Green Monster wall?",
+      "category": "Sports",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "37",
+      "low": "37",
+      "high": "38",
+      "reference": "A basketball rim is 10 feet off the floor.",
+      "explanation": "The Red Sox list the left-field wall at 37 feet, 2 inches high. We accept 37 to 38 feet.",
+      "fact": "The wall sits only about 310 feet from home plate.",
+      "sources": [
+        { "url": "https://www.mlb.com/redsox/ballpark/tours", "description": "Red Sox Fenway Park tours page: the Green Monster stands 37 feet 2 inches high." },
+        { "url": "https://www.mlb.com/cut4/a-bizarre-bounce-off-the-green-monster-ladder-enabled-this-omar-infante-double/c-85152110", "description": "MLB.com: the wall is 310–315 feet from home plate and was built in 1912." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-ballpark-hot-dogs",
+      "text": "How many hot dogs do fans eat at MLB ballparks in a season?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "hot dogs",
+      "target": "19100000",
+      "low": "18000000",
+      "high": "21000000",
+      "reference": "A regular MLB season has 2,430 games.",
+      "explanation": "The National Hot Dog and Sausage Council estimated 19.1 million hot dogs at MLB games in 2022, close to 8,000 per game. It's an industry estimate, so we accept 18 to 21 million.",
+      "fact": "Fans eat nearly five million sausages on top of that.",
+      "sources": [
+        { "url": "https://www.prnewswire.com/news-releases/major-league-baseball-fans-will-enjoy-more-than-19-million-hot-dogs-and-nearly-five-million-sausages-at-ballparks-in-2022-301520220.html", "description": "National Hot Dog and Sausage Council release: 19.1 million hot dogs and nearly five million sausages at MLB parks in 2022." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-nathans-record",
+      "text": "What's the record for hot dogs eaten in 10 minutes at Nathan's contest?",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "hot dogs",
+      "target": "76",
+      "reference": "The contest is held every Fourth of July on Coney Island.",
+      "explanation": "Joey Chestnut set the men's world record of 76 hot dogs and buns in 2021. It still stood after the 2026 contest.",
+      "fact": "Miki Sudo holds the women's record: 51, set in 2024.",
+      "sources": [
+        { "url": "https://www.espn.com/espn/story/_/id/49238604/winners-more-stats", "description": "ESPN 2026 contest stats: Chestnut's record is 76 (2021); Sudo's women's record is 51 (2024)." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-wimbledon-balls",
+      "text": "About how many tennis balls get used during Wimbledon?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "tennis balls",
+      "target": "55000",
+      "low": "54000",
+      "high": "56000",
+      "reference": "Each can of tennis balls holds three.",
+      "explanation": "Wimbledon has reported about 54,250 balls per tournament, and more recent coverage puts it near 55,000, practice courts included. We accept 54,000 to 56,000.",
+      "fact": "Balls are swapped after the first 7 games, then every 9 games.",
+      "sources": [
+        { "url": "https://www.wimbledon.com/en_GB/news/articles/2015-07-01/a_day_in_the_life_a_championship_ball.html", "description": "Wimbledon.com: 54,250 balls are used every Championships." },
+        { "url": "https://www.latimes.com/sports/story/2022-07-07/wimbledon-tennis-balls", "description": "Los Angeles Times (2022): about 55,000 balls over two weeks; three balls per can; changes after 7 then every 9 games." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-stanley-cup",
+      "text": "How many pounds does the Stanley Cup weigh?",
+      "category": "Sports",
+      "difficulty": "easy",
+      "unit": "pounds",
+      "target": "34.5",
+      "low": "34",
+      "high": "35",
+      "reference": "A full gallon of milk weighs a little over 8 pounds.",
+      "explanation": "The Hockey Hall of Fame lists the Cup at 34½ pounds and 35¼ inches tall. We accept 34 to 35 pounds.",
+      "fact": "Today's Cup is a bowl and collar on stacked bands engraved with winners' names.",
+      "sources": [
+        { "url": "https://hhof.com/xhtmlsilverware/silver_splashstanleycup.shtml", "description": "Hockey Hall of Fame: the Cup is a bowl, tiered bands, a collar and barrel bands; 35¼ inches tall, 34½ pounds." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-bolt-speed",
+      "text": "What top speed, in mph, has Usain Bolt reached in a 100 m race?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "mph",
+      "target": "27.5",
+      "low": "27",
+      "high": "28",
+      "reference": "Many neighborhood speed limits are 25 mph.",
+      "explanation": "Lasers clocked Bolt at 27.33 mph during a 2011 race. A study of his 9.58-second world record found a peak of 12.32 m/s, about 27.6 mph. We accept 27 to 28 mph.",
+      "fact": "His 9.58-second 100 m world record dates from 2009.",
+      "sources": [
+        { "url": "https://www.britannica.com/story/how-fast-is-the-worlds-fastest-human", "description": "Britannica: laser measurement in 2011 found a top speed of 43.99 km/h (27.33 mph); 9.58 s world record in 2009." },
+        { "url": "https://www.mdpi.com/2306-5354/10/11/1254/xml", "description": "Bioengineering (2023) analysis of the 2009 world record: peak velocity 12.32 m/s." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-super-bowl-wings",
+      "text": "How many chicken wings do Americans eat on Super Bowl weekend?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "wings",
+      "target": "1480000000",
+      "low": "1400000000",
+      "high": "1500000000",
+      "reference": "About 340 million people live in the United States.",
+      "explanation": "The National Chicken Council projected 1.48 billion wings for Super Bowl LX in 2026. It's a projection, so we accept 1.4 to 1.5 billion.",
+      "fact": "That was about 10 million more wings than the year before.",
+      "sources": [
+        { "url": "https://www.prnewswire.com/news-releases/americans-to-eat-1-48-billion-chicken-wings-for-super-bowl-lx-302673468.html", "description": "National Chicken Council 2026 Chicken Wing Report: 1.48 billion wings, about 10 million more than the previous year." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-cheetah-speed",
+      "text": "How fast, in mph, can a cheetah sprint?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "mph",
+      "target": "65",
+      "low": "60",
+      "high": "70",
+      "reference": "The fastest human sprinters top out under 30 mph.",
+      "explanation": "Smithsonian's National Zoo puts a cheetah's top speed at 60 to 70 mph, held for only about 300 yards.",
+      "fact": "A cheetah can go from 0 to 45 mph in about 2.5 seconds.",
+      "sources": [
+        { "url": "https://nationalzoo.si.edu/animals/cheetah", "description": "Smithsonian's National Zoo: top speed 60–70 mph for about 300 yards; 0–45 mph in 2.5 seconds." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-elephant-pregnancy",
+      "text": "How many months is an Asian elephant pregnant?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "months",
+      "target": "21",
+      "low": "18",
+      "high": "22",
+      "reference": "A human pregnancy lasts about 9 months.",
+      "explanation": "Smithsonian's National Zoo says Asian elephant pregnancies last 18 to 22 months on average.",
+      "fact": "The Zoo's calf Linh Mai arrived in 2026 after nearly two years of pregnancy.",
+      "sources": [
+        { "url": "https://nationalzoo.si.edu/news/asian-elephant-pregnant-smithsonians-national-zoo-and-conservation-biology-institute", "description": "Smithsonian's National Zoo: Asian elephant pregnancies last 18 to 22 months on average." },
+        { "url": "https://nationalzoo.si.edu/elephants", "description": "Smithsonian's National Zoo: Linh Mai born Feb. 2 after nearly two years of pregnancy." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-octopus-hearts",
+      "text": "How many hearts does an octopus have?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "hearts",
+      "target": "3",
+      "reference": "An octopus has eight arms.",
+      "explanation": "NOAA explains that octopuses have three hearts: two pump blood through the gills and one sends it to the rest of the body.",
+      "fact": "Two of the three hearts do nothing but push blood through the gills.",
+      "sources": [
+        { "url": "https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html", "description": "NOAA Ocean Service: octopuses have three hearts, two for the gills and one for the body." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-ants-on-earth",
+      "text": "Roughly how many quadrillion ants live on Earth?",
+      "category": "Animals",
+      "difficulty": "hard",
+      "unit": "quadrillion ants",
+      "target": "20",
+      "low": "15",
+      "high": "25",
+      "reference": "A quadrillion is a thousand trillion.",
+      "explanation": "A 2022 study in PNAS conservatively estimated 20 quadrillion ants on Earth. It's an estimate, so we accept 15 to 25 quadrillion.",
+      "fact": "Together, ants outweigh all wild birds and wild mammals combined.",
+      "sources": [
+        { "url": "https://www.pnas.org/doi/10.1073/pnas.2201550119", "description": "Schultheiss et al., PNAS 2022: conservative estimate of 20 × 10^15 ants; biomass exceeds wild birds and mammals combined." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-koala-sleep",
+      "text": "How many hours a day does a koala sleep?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "hours",
+      "target": "20",
+      "low": "18",
+      "high": "22",
+      "reference": "Koalas live almost entirely on eucalyptus leaves.",
+      "explanation": "The Australian Koala Foundation says koalas sleep 18 to 22 hours a day to save energy on their low-energy diet.",
+      "fact": "Their slow metabolism helps them get by on tough eucalyptus leaves.",
+      "sources": [
+        { "url": "https://savethekoala.com/about-koalas/koalas-diet-digestion/", "description": "Australian Koala Foundation: koalas sleep 18–22 hours a day to conserve energy; slow metabolic rate." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-giraffe-neck",
+      "text": "How many bones are in a giraffe's neck?",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "neck bones",
+      "target": "7",
+      "reference": "Giraffes are the tallest animals on Earth.",
+      "explanation": "Giraffes have seven neck vertebrae, the same number as people. Each one is just much, much longer.",
+      "fact": "Almost every mammal, from mice to whales, has seven neck bones.",
+      "sources": [
+        { "url": "https://zooatlanta.org/animal/giraffe/", "description": "Zoo Atlanta: giraffes have seven neck vertebrae, the same as humans." },
+        { "url": "https://www.britannica.com/one-good-fact/how-are-the-necks-of-giraffes-and-mice-similar", "description": "Britannica: virtually all mammals, including giraffes, mice and whales, have seven cervical vertebrae." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-blue-whale-heart",
+      "text": "How many pounds does a blue whale's heart weigh?",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "400",
+      "reference": "A blue whale can grow to nearly 100 feet long.",
+      "explanation": "NOAA Fisheries says a blue whale's heart weighs about 400 pounds, as much as a studio piano.",
+      "fact": "Each heartbeat pumps about 60 gallons of blood.",
+      "sources": [
+        { "url": "https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale", "description": "NOAA Fisheries: heart weighs about 400 pounds; about 60 gallons pumped per beat." },
+        { "url": "https://www.worldwildlife.org/resources/explainers/meet-the-biggest-animal-in-the-world/", "description": "WWF: blue whales reach up to 98 feet long (reference fact)." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-dog-nose",
+      "text": "How many smell receptors can a dog have in its nose?",
+      "category": "Animals",
+      "difficulty": "hard",
+      "unit": "receptors",
+      "target": "300000000",
+      "low": "200000000",
+      "high": "300000000",
+      "reference": "People have about 6 million smell receptors.",
+      "explanation": "PBS NOVA reports dogs carry up to 300 million olfactory receptors. The count varies by breed, so we accept 200 to 300 million.",
+      "fact": "The smell center of a dog's brain is, proportionally, about 40 times bigger than ours.",
+      "sources": [
+        { "url": "https://www.pbs.org/wgbh/nova/article/dog-smell-olfaction-nose/", "description": "PBS NOVA: up to 300 million olfactory receptors in dogs vs about 6 million in humans; smell brain region 40 times larger proportionally." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-honey-flowers",
+      "text": "How many flowers do bees visit to make one pound of honey?",
+      "category": "Animals",
+      "difficulty": "hard",
+      "unit": "flowers",
+      "target": "2000000",
+      "reference": "A busy hive can hold tens of thousands of bees.",
+      "explanation": "The National Honey Board says honey bees tap about two million flowers to make one pound of honey.",
+      "fact": "The bees fly roughly 55,000 miles to collect that much nectar.",
+      "sources": [
+        { "url": "https://honey.com/newsroom/presskit/honey-trivia", "description": "National Honey Board trivia: two million flowers per pound of honey." },
+        { "url": "https://www.pbs.org/wgbh/nova/bees/buzz.html", "description": "PBS NOVA: workers fly 55,000 miles and tap two million flowers per pound." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-peanut-butter",
+      "text": "How many peanuts go into a 12-ounce jar of peanut butter?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "peanuts",
+      "target": "540",
+      "reference": "There are about 28 grams in an ounce.",
+      "explanation": "The National Peanut Board says it takes about 540 peanuts to make a 12-ounce jar.",
+      "fact": "That's about 45 peanuts in every ounce.",
+      "sources": [
+        { "url": "https://nationalpeanutboard.org/articles/fun-facts/", "description": "National Peanut Board fun facts: about 540 peanuts per 12-ounce jar." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-popcorn",
+      "text": "How many quarts of popcorn do Americans eat each year?",
+      "category": "Food",
+      "difficulty": "hard",
+      "unit": "quarts",
+      "target": "15000000000",
+      "low": "14000000000",
+      "high": "17000000000",
+      "reference": "A quart is a quarter of a gallon.",
+      "explanation": "The Census Bureau cites about 14 billion quarts a year, and Popcorn Board materials say 17 billion. We accept 14 to 17 billion.",
+      "fact": "January 19 is National Popcorn Day.",
+      "sources": [
+        { "url": "https://www.census.gov/newsroom/stories/popcorn-day.html", "description": "U.S. Census Bureau National Popcorn Day story: Americans consume some 14 billion quarts." },
+        { "url": "https://www.popcorn.org/Portals/0/Documents/TeachingTools/soc_studies1.pdf", "description": "Popcorn Board teaching material: 17 billion quarts of popped popcorn annually." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-hershey-kisses",
+      "text": "How many Hershey's Kisses are made every day?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "Kisses",
+      "target": "80000000",
+      "low": "70000000",
+      "high": "85000000",
+      "reference": "Hershey's Kisses have been around for over 100 years.",
+      "explanation": "Hershey says it makes more than 80 million Kisses every day. Older figures said 70 million, so we accept 70 to 85 million.",
+      "fact": "Pennsylvania lawmakers have proposed making the Kiss the official state candy.",
+      "sources": [
+        { "url": "https://www.hersheyland.com/content/hersheyland/en-us/home/our-brands/kisses.html", "description": "Hersheyland: more than 80 million Kisses made every day." },
+        { "url": "https://www.pennlive.com/politics/2024/03/hersheys-kiss-may-soon-be-more-than-just-a-kiss-it-could-be-the-official-state-candy.html", "description": "PennLive (2024): state candy proposal; Kisses around for more than 125 years; 70 million made daily." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-statue-of-liberty",
+      "text": "How many feet tall is the Statue of Liberty, ground to torch?",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "305",
+      "low": "300",
+      "high": "310",
+      "reference": "One story of a building is roughly 10 feet tall.",
+      "explanation": "The National Park Service measures 305 feet, 1 inch from the ground to the tip of the torch, pedestal included. We accept 300 to 310 feet.",
+      "fact": "Lady Liberty's index finger alone is 8 feet long.",
+      "sources": [
+        { "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm", "description": "NPS Statue Statistics: ground to tip of torch 305'1\"; index finger 8'0\"." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-empire-state-stairs",
+      "text": "How many steps lead up to the Empire State Building's top deck?",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "unit": "steps",
+      "target": "1860",
+      "reference": "The building has 102 floors and 73 elevators.",
+      "explanation": "The Empire State Building counts 1,860 steps from street level to the 102nd-floor observation deck.",
+      "fact": "The whole building went up in just 410 days.",
+      "sources": [
+        { "url": "https://www.esbnyc.com/about/facts-figures", "description": "Empire State Building facts: 1,860 stairs to the 102nd floor; 73 elevators; 410 days of construction." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-empire-state-lightning",
+      "text": "About how many times a year does lightning hit the Empire State Building?",
+      "category": "Nature",
+      "difficulty": "easy",
+      "unit": "strikes",
+      "target": "25",
+      "reference": "The building opened in 1931 as the world's tallest.",
+      "explanation": "The Empire State Building says it's struck by lightning about 25 times a year.",
+      "fact": "The building even has its own ZIP code: 10118.",
+      "sources": [
+        { "url": "https://www.esbnyc.com/about/facts-figures", "description": "Empire State Building facts: 25 lightning strikes per year; own ZIP code 10118; opened 1931 as world's tallest." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-white-house-rooms",
+      "text": "How many rooms are in the White House residence?",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "unit": "rooms",
+      "target": "132",
+      "reference": "The residence has 35 bathrooms.",
+      "explanation": "The White House says the residence has 132 rooms on six levels.",
+      "fact": "It also has 412 doors, 147 windows and 28 fireplaces.",
+      "sources": [
+        { "url": "https://www.whitehouse.gov/about-the-white-house/the-white-house/", "description": "WhiteHouse.gov: 132 rooms, 35 bathrooms, 6 levels; 412 doors, 147 windows, 28 fireplaces." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-white-house-paint",
+      "text": "How many gallons of paint cover the outside of the White House?",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "unit": "gallons",
+      "target": "570",
+      "reference": "A gallon of paint covers about 350 to 400 square feet.",
+      "explanation": "The White House says it takes 570 gallons of paint to cover its outside surface.",
+      "fact": "Theodore Roosevelt made \"White House\" the official name in 1901.",
+      "sources": [
+        { "url": "https://www.whitehouse.gov/about-the-white-house/the-white-house/", "description": "WhiteHouse.gov: 570 gallons of paint for the outside; Theodore Roosevelt gave the official name in 1901." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-rushmore-head",
+      "text": "How many feet tall is George Washington's head on Mount Rushmore?",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "60",
+      "reference": "His nose alone is 21 feet long.",
+      "explanation": "The National Park Service says Washington's head is 60 feet tall. Lincoln's is slightly taller and Roosevelt's slightly smaller.",
+      "fact": "Each eye on the mountain is about 11 feet wide.",
+      "sources": [
+        { "url": "https://home.nps.gov/moru/learn/kidsyouth/how-big-are-the-heads.htm", "description": "NPS Mount Rushmore: Washington's head 60 feet, nose 21 feet, eyes about 11 feet wide." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-eiffel-steps",
+      "text": "How many steps go from the ground to the top of the Eiffel Tower?",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "unit": "steps",
+      "target": "1665",
+      "reference": "Visitors may climb 674 steps, as far as the second floor.",
+      "explanation": "The Eiffel Tower has 1,665 steps from the ground to the top. The stairs above the second floor are closed to the public.",
+      "fact": "Runners race up all 1,665 steps in an event called La Verticale.",
+      "sources": [
+        { "url": "https://www.toureiffel.paris/en/news/visit/take-stairs-and-discover-eiffel-tower-new-way", "description": "Official Eiffel Tower site: 1,665 steps in total; 674 public steps to the second floor." },
+        { "url": "https://www.toureiffel.paris/en/news/events/eiffel-towers-vertical-back-2016", "description": "Official Eiffel Tower site: La Verticale race up the 1,665 steps." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-gateway-arch",
+      "text": "How many feet tall is the Gateway Arch in St. Louis?",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "630",
+      "reference": "It's more than twice as tall as the Statue of Liberty.",
+      "explanation": "The National Park Service says the Arch is 630 feet tall and also 630 feet wide at its base.",
+      "fact": "It's the tallest monument in the United States.",
+      "sources": [
+        { "url": "https://www.nps.gov/articles/gateway-arch-national-park-and-lewis-and-clark.htm", "description": "NPS: the Arch is 630 feet tall and 630 feet leg to leg." },
+        { "url": "https://home.nps.gov/jeff/planyourvisit/arch-height.htm", "description": "NPS: over twice as tall as the Statue of Liberty; nation's tallest monument." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-golden-gate-towers",
+      "text": "How many feet above the water do the Golden Gate Bridge towers rise?",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "746",
+      "reference": "The whole bridge is 1.7 miles long.",
+      "explanation": "The Golden Gate Bridge District lists each tower at 746 feet above the water and 500 feet above the roadway.",
+      "fact": "When it opened in 1937, it had the tallest bridge towers in the world.",
+      "sources": [
+        { "url": "https://www.goldengate.org/exhibits/facts-and-figures-about-the-bridge/", "description": "Golden Gate Bridge District: towers 746 ft above water, 500 ft above roadway; total length 1.7 miles." },
+        { "url": "https://www.goldengate.org/exhibits/bridge-towers/", "description": "Golden Gate Bridge District: set records for longest span and tallest towers when completed in 1937." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-liberty-bell",
+      "text": "How many pounds does the Liberty Bell weigh?",
+      "category": "History",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "2080",
+      "reference": "The bell was ordered from a London foundry in 1751.",
+      "explanation": "The National Park Service lists the Liberty Bell at 2,080 pounds.",
+      "fact": "It hung in the tower of Independence Hall during the 1700s.",
+      "sources": [
+        { "url": "https://www.nps.gov/articles/000/bell-and-clock-facts.htm", "description": "NPS Bells and Clocks of Independence Hall: Liberty Bell weight 2,080 lbs." },
+        { "url": "https://www.nps.gov/places/000/liberty-bell-center.htm", "description": "NPS Liberty Bell Center: the bell hung in Independence Hall in the 18th and early 19th centuries." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-mona-lisa",
+      "text": "How many inches tall is the Mona Lisa?",
+      "category": "History",
+      "difficulty": "medium",
+      "unit": "inches",
+      "target": "30",
+      "low": "29",
+      "high": "31",
+      "reference": "A sheet of US letter paper is 11 inches tall.",
+      "explanation": "The Louvre lists the Mona Lisa at 77 by 53 centimeters, about 30 by 21 inches. We accept 29 to 31 inches.",
+      "fact": "It's painted in oil on a poplar wood panel, not on canvas.",
+      "sources": [
+        { "url": "https://boutique.louvre.fr/en/product/12331-clear-file-da-vinci-mona-lisa.html", "description": "Louvre: Mona Lisa, oil on poplar wood, H. 77 cm, W. 53 cm." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-mars-year",
+      "text": "How many Earth days does one year on Mars last?",
+      "category": "Space",
+      "difficulty": "easy",
+      "unit": "Earth days",
+      "target": "687",
+      "reference": "Mars is about 1.5 times farther from the Sun than Earth.",
+      "explanation": "NASA says a Martian year lasts 687 Earth days.",
+      "fact": "A day on Mars is only about 40 minutes longer than a day on Earth.",
+      "sources": [
+        { "url": "https://science.nasa.gov/mars/facts/", "description": "NASA Mars facts: year of 687 Earth days; 1.5 AU from the Sun; day of 24.6 hours vs Earth's 23.9." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-earths-in-sun",
+      "text": "How many Earths could fit inside the Sun?",
+      "category": "Space",
+      "difficulty": "medium",
+      "unit": "Earths",
+      "target": "1300000",
+      "reference": "The Sun is about 865,000 miles wide.",
+      "explanation": "NASA says it would take about 1.3 million Earths to fill the Sun's volume.",
+      "fact": "The Sun holds 99.8% of all the mass in our solar system.",
+      "sources": [
+        { "url": "https://science.nasa.gov/sun/facts/", "description": "NASA Sun facts: 1.3 million Earths to fill its volume; diameter about 865,000 miles; 99.8% of the solar system's mass." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-iss-orbits",
+      "text": "How many times does the Space Station circle Earth each day?",
+      "category": "Space",
+      "difficulty": "easy",
+      "unit": "orbits",
+      "target": "16",
+      "low": "15",
+      "high": "16",
+      "reference": "The station flies at about 17,500 mph.",
+      "explanation": "NASA says the International Space Station makes 16 orbits of Earth in 24 hours. The exact count is a little under 16, so we accept 15 or 16.",
+      "fact": "The crew sees 16 sunrises and 16 sunsets every day.",
+      "sources": [
+        { "url": "https://www.nasa.gov/feature/facts-and-figures", "description": "NASA ISS facts and figures: 16 orbits and 16 sunrises and sunsets in 24 hours." },
+        { "url": "https://www.nasa.gov/station", "description": "NASA: the station orbits 250 miles up at 17,500 miles per hour." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-olympus-mons",
+      "text": "How many miles tall is Olympus Mons, the biggest volcano on Mars?",
+      "category": "Space",
+      "difficulty": "hard",
+      "unit": "miles",
+      "target": "25",
+      "low": "25",
+      "high": "26",
+      "reference": "Mount Everest is about 5½ miles tall.",
+      "explanation": "NASA says Olympus Mons rises more than 25 miles from base to summit. We accept 25 to 26 miles.",
+      "fact": "Its base covers an area about as big as Arizona.",
+      "sources": [
+        { "url": "https://science.nasa.gov/mars/facts/", "description": "NASA Mars facts: Olympus Mons over 25 miles tall, base as large as Arizona; Everest 29,029 feet." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-tallest-tree",
+      "text": "How many feet tall is the world's tallest known tree?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "380",
+      "low": "370",
+      "high": "390",
+      "reference": "The Statue of Liberty is about 305 feet tall, torch included.",
+      "explanation": "Hyperion, a coast redwood in Redwood National Park, measures about 380 feet. Measurements shift as the tree grows, so we accept 370 to 390 feet.",
+      "fact": "Its exact location is kept secret to protect it.",
+      "sources": [
+        { "url": "https://www.nps.gov/places/000/cathedral-grove.htm", "description": "NPS: coast redwoods grow up to 380 feet, the tallest living things on Earth." },
+        { "url": "https://www.nps.gov/redw/planyourvisit/hyperion.htm", "description": "NPS Redwood National and State Parks page on Hyperion: off-trail and hazardous to visit." },
+        { "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm", "description": "NPS: Statue of Liberty ground to torch 305 feet (reference fact)." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-old-faithful",
+      "text": "On average, how many minutes pass between Old Faithful eruptions?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "minutes",
+      "target": "102",
+      "low": "92",
+      "high": "112",
+      "reference": "Each eruption lasts between 1½ and 5 minutes.",
+      "explanation": "Yellowstone reports a median interval of 102 minutes, give or take 10, as of January 2025. We accept 92 to 112 minutes.",
+      "fact": "Eruptions average about 130 feet high.",
+      "sources": [
+        { "url": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm", "description": "NPS Yellowstone: median interval 102 ± 10 minutes (Jan 2025); height averages 130 feet; eruptions last 1½–5 minutes." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-lightning-heat",
+      "text": "How hot, in °F, can the air inside a lightning bolt get?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "°F",
+      "target": "50000",
+      "low": "50000",
+      "high": "54000",
+      "reference": "The Sun's surface is about 10,000 °F.",
+      "explanation": "The National Weather Service says lightning can heat the air to 50,000 °F, five times hotter than the Sun's surface. NOAA cites up to 54,000 °F, so we accept either.",
+      "fact": "That sudden heat makes the air expand so fast it creates thunder.",
+      "sources": [
+        { "url": "https://www.weather.gov/safety/lightning-temperature", "description": "National Weather Service: lightning heats air to 50,000 °F, five times the Sun's surface." },
+        { "url": "https://www.noaa.gov/jetstream/lightning/sound-of-thunder", "description": "NOAA JetStream: lightning can be as hot as 54,000 °F; rapid heating causes thunder." },
+        { "url": "https://science.nasa.gov/sun/facts/", "description": "NASA: the Sun's photosphere is about 10,000 °F (reference fact)." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-deepest-ocean",
+      "text": "How many feet deep is the deepest point in the ocean?",
+      "category": "Nature",
+      "difficulty": "hard",
+      "unit": "feet",
+      "target": "35876",
+      "low": "35800",
+      "high": "36000",
+      "reference": "Mount Everest is about 29,000 feet tall.",
+      "explanation": "The Challenger Deep in the Mariana Trench is about 10,935 meters deep, roughly 35,876 feet. We accept 35,800 to 36,000 feet.",
+      "fact": "The average depth of the ocean is about 12,080 feet.",
+      "sources": [
+        { "url": "https://repository.library.noaa.gov/view/noaa/33477/noaa_33477_DS1.pdf", "description": "NOAA repository paper: deepest observed Challenger Deep depth 10,935 m ± 6 m." },
+        { "url": "https://oceanexplorer.noaa.gov/ocean-fact/ocean-depth/", "description": "NOAA Ocean Exploration: average ocean depth 12,080 feet." },
+        { "url": "https://science.nasa.gov/mars/facts/", "description": "NASA: Mount Everest rises 29,029 feet (reference fact)." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-heartbeats-day",
+      "text": "About how many times does your heart beat in one day?",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "unit": "beats",
+      "target": "100000",
+      "low": "90000",
+      "high": "110000",
+      "reference": "Your heart pumps about 5 liters of blood around your body.",
+      "explanation": "The British Heart Foundation says your heart beats around 100,000 times a day. Heart rates vary, so we accept 90,000 to 110,000.",
+      "fact": "Over 70 years, that adds up to more than 2.5 billion beats.",
+      "sources": [
+        { "url": "https://www.bhf.org.uk/informationsupport/how-a-healthy-heart-works", "description": "British Heart Foundation: around 100,000 beats a day, pumping about 5 litres of blood." },
+        { "url": "https://newsroom.heart.org/file?fid=59a7145e2cfac2546cae1995", "description": "American Heart Association: more than 2.5 billion beats in a 70-year lifetime." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-hair-shedding",
+      "text": "How many hairs does a person normally shed each day?",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "hairs",
+      "target": "75",
+      "low": "50",
+      "high": "100",
+      "reference": "Hair grows in cycles, and some of it is always resting.",
+      "explanation": "The American Academy of Dermatology says shedding 50 to 100 hairs a day is normal.",
+      "fact": "Shedding often spikes a few months after a stressful event.",
+      "sources": [
+        { "url": "https://www.aad.org/public/diseases/hair-loss/insider/shedding", "description": "American Academy of Dermatology: normal shedding of 50–100 hairs a day; excess shedding a few months after stressors." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-dollar-folds",
+      "text": "How many times can you fold a dollar bill before it tears?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "double folds",
+      "target": "4000",
+      "reference": "US bills are made of 75% cotton and 25% linen.",
+      "explanation": "The Bureau of Engraving and Printing says it takes about 4,000 double folds, forward then back, to tear a note.",
+      "fact": "Every bill weighs about 1 gram, whatever its value.",
+      "sources": [
+        { "url": "https://www.bep.gov/currency/faqs", "description": "Bureau of Engraving and Printing FAQ: about 4,000 double folds before a note tears." },
+        { "url": "https://www.uscurrency.gov/about-us/currency-facts/index.html", "description": "U.S. Currency Education Program: 4,000 double folds; notes are 75% cotton, 25% linen; each weighs about 1 gram." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-dollar-lifespan",
+      "text": "How many years does a $1 bill usually last in circulation?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "years",
+      "target": "7.2",
+      "low": "6.5",
+      "high": "7.5",
+      "reference": "A $100 bill lasts much longer than a $1 bill.",
+      "explanation": "The Federal Reserve estimated a $1 bill's lifespan at 7.2 years as of May 2025. Earlier estimates were lower, so we accept 6.5 to 7.5 years.",
+      "fact": "A $100 bill can stay in circulation for over 20 years.",
+      "sources": [
+        { "url": "https://www.federalreserve.gov/faqs/how-long-is-the-life-span-of-us-paper-money.htm", "description": "Federal Reserve FAQ: estimated note lifespans as of May 2025 ($1 note 7.2 years; $100 note about 24 years)." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-home-water",
+      "text": "How many gallons of water does the average American use at home daily?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "gallons",
+      "target": "82",
+      "reference": "A family of four uses about 10,000 gallons a month.",
+      "explanation": "The EPA's WaterSense program says each American uses an average of 82 gallons of water a day at home.",
+      "fact": "About 30% of a typical family's water goes to outdoor uses, mostly lawns and gardens.",
+      "sources": [
+        { "url": "https://www.epa.gov/watersense/about-watersense", "description": "EPA WaterSense: each American uses an average of 82 gallons a day at home." },
+        { "url": "https://www.epa.gov/watersense/understanding-your-water-bill", "description": "EPA WaterSense: a family of four uses around 10,000 gallons in 30 days (reference fact)." },
+        { "url": "https://www.epa.gov/sites/default/files/2017-03/documents/ws-factsheet-outdoor-water-use-in-the-us.pdf", "description": "EPA WaterSense fact sheet: about 30 percent of family water use is outdoors, over half of it for lawns and gardens." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-crayola-crayons",
+      "text": "How many crayons does Crayola make each year?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "crayons",
+      "target": "3000000000",
+      "low": "2800000000",
+      "high": "3000000000",
+      "reference": "Crayola also makes about 700 million markers a year.",
+      "explanation": "Crayola says it makes nearly 3 billion crayons a year, about 12 million a day. We accept 2.8 to 3 billion.",
+      "fact": "Laid end to end, a year of crayons would circle the globe six times.",
+      "sources": [
+        { "url": "https://www.crayola.com/FAQs/how-many-crayons-do-you-manufacture-per-year-FAQ", "description": "Crayola FAQ: nearly 3 billion crayons a year, an average of 12 million daily." },
+        { "url": "https://www.crayola.com/en-gb/faqs/how-many-crayola-products-do-you-make-per-year-faq", "description": "Crayola FAQ: a year's crayons would circle the globe 6 times." },
+        { "url": "https://www.crayola.com/about-us/sustainability", "description": "Crayola sustainability: renewable energy for US manufacturing covers over 3 billion crayons and 700 million markers a year (reference fact for markers)." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-slinky-wire",
+      "text": "How many feet of wire are coiled into an original metal Slinky?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "80",
+      "reference": "A naval engineer invented the Slinky in the 1940s.",
+      "explanation": "The National Toy Hall of Fame says Richard James built a machine to coil 80 feet of wire into a two-inch spiral.",
+      "fact": "The first Slinkys were made with a $500 loan.",
+      "sources": [
+        { "url": "https://www.museumofplay.org/toys/slinky/", "description": "The Strong National Toy Hall of Fame: 80 feet of wire coiled into a two-inch spiral; $500 borrowed to start." },
+        { "url": "https://www.heinzhistorycenter.org/blog/collection-spotlight-the-slinky-a-spring-a-spring-a-marvelous-thing/", "description": "Heinz History Center: James, a naval engineer, designed the coiling machine by 1944." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-oscar-weight",
+      "text": "How many pounds does an Oscar statuette weigh?",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "pounds",
+      "target": "8.5",
+      "low": "8",
+      "high": "9",
+      "reference": "The statuette stands 13½ inches tall.",
+      "explanation": "The Academy says Oscar weighs 8½ pounds. We accept 8 to 9 pounds.",
+      "fact": "The five spokes on Oscar's film reel stand for the Academy's five original branches.",
+      "sources": [
+        { "url": "https://www.oscars.org/oscars/statuette", "description": "Academy of Motion Picture Arts and Sciences: 13½ inches tall, 8½ pounds; five spokes for five original branches." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-times-square-ball",
+      "text": "How many pounds does the Times Square New Year's Eve Ball weigh?",
+      "category": "Pop Culture",
+      "difficulty": "hard",
+      "unit": "pounds",
+      "target": "12350",
+      "low": "12000",
+      "high": "12500",
+      "reference": "The Ball is 12½ feet across.",
+      "explanation": "Times Square's newest Constellation Ball weighs 12,350 pounds and carries 5,280 crystals. We accept 12,000 to 12,500 pounds.",
+      "fact": "The Ball it replaced weighed 11,875 pounds.",
+      "sources": [
+        { "url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball", "description": "Times Square Alliance: Constellation Ball 12.5 feet in diameter, 12,350 pounds, 5,280 crystals." },
+        { "url": "https://www.timessquarenyc.org/news-and-press-releases/new-years-eve-ball-tested-before-official-times-square-celebration", "description": "Times Square Alliance: earlier Ball weighed 11,875 pounds." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "q-rockefeller-star",
+      "text": "How many pounds does the star on the Rockefeller Center tree weigh?",
+      "category": "Pop Culture",
+      "difficulty": "hard",
+      "unit": "pounds",
+      "target": "900",
+      "reference": "The tree is lit with more than 50,000 LED lights.",
+      "explanation": "Rockefeller Center says the Swarovski star weighs about 900 pounds and has 70 spikes covered in 3 million crystals.",
+      "fact": "Architect Daniel Libeskind designed the star in 2018.",
+      "sources": [
+        { "url": "https://www.rockefellercenter.com/magazine/arts-culture/rockefeller-center-christmas-tree", "description": "Rockefeller Center: 50,000+ LED lights; Swarovski star about 900 pounds, 70 spikes, 3 million crystals, designed by Daniel Libeskind in 2018." }
+      ],
+      "verifiedAt": "2026-11-14",
+      "status": "approved"
+    }
+  ]
+}

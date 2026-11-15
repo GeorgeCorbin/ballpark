@@ -1,4 +1,4 @@
-import { test, expect } from "./fixtures";
+import { test, expect, todaysQuestions } from "./fixtures";
 for (const reduced of [false, true]) {
   test(`page turn keeps the next question usable${reduced ? " with reduced motion" : ""}`, async ({
     page,
@@ -11,6 +11,10 @@ for (const reduced of [false, true]) {
     await expect(page.locator(".play-page-turn")).toHaveCount(0);
     await page.getByLabel("Your educated guess").fill("500");
     await page.getByRole("button", { name: "Lock in guess" }).click();
+    // Locking in turns the question page over to reveal the answer.
+    await expect(page.locator(".play-page-turn")).toHaveCount(1);
+    await expect(page.locator(".play-page-turn .play-question")).toHaveCount(1);
+    await expect(page.locator(".play-page-turn")).toHaveCount(0, { timeout: 3000 });
     const started = page.waitForResponse(
       (r) =>
         r.url().endsWith("/api/game") &&
@@ -24,11 +28,14 @@ for (const reduced of [false, true]) {
     expect(
       await leaf.evaluate((el) => getComputedStyle(el).pointerEvents),
     ).toBe("none");
-    expect(
-      await page
-        .locator(".play-page-motion")
-        .evaluate((el) => getComputedStyle(el).overflow),
-    ).toBe("hidden");
+    // The leaf is the old answer page, drawn in front of the new question page.
+    await expect(leaf.locator(".play-reveal")).toHaveCount(1);
+    const layers = await page.evaluate(() => {
+      const z = (sel: string) => Number(getComputedStyle(document.querySelector(sel)!).zIndex) || 0;
+      return { motion: z(".play-page-motion"), page: z(".play-main > .play-page > .play-card") };
+    });
+    expect(layers.motion).toBeGreaterThan(layers.page);
+    expect(await leaf.evaluate(el => (el as HTMLElement).inert)).toBe(true);
     if (reduced) {
       expect(
         await leaf.evaluate((el) => getComputedStyle(el).animationName),
@@ -39,12 +46,12 @@ for (const reduced of [false, true]) {
         const animation = el.getAnimations()[0];
         const duration = Number(animation.effect!.getTiming().duration);
         animation.pause();
-        const frames = [0, 300, 600].map(time => {
+        const frames = [0, 200, 350].map(time => {
           animation.currentTime = time;
           const style = getComputedStyle(el);
           const box = el.getBoundingClientRect();
           const clip = el.parentElement!.getBoundingClientRect();
-          return { transform: style.transform, opacity: Number(style.opacity), shadow: style.boxShadow, visibleHeight: Math.min(box.bottom, clip.bottom) - Math.max(box.top, clip.top) };
+          return { transform: style.transform, opacity: Number(style.opacity), visibleHeight: Math.min(box.bottom, clip.bottom) - Math.max(box.top, clip.top) };
         });
         // Slow the real animation to prove controls work while the sheet moves.
         animation.currentTime = 0;
@@ -57,7 +64,6 @@ for (const reduced of [false, true]) {
       expect(new Set(frames.frames.map(frame => frame.transform)).size).toBe(3);
       for (const frame of frames.frames) {
         expect(frame.opacity).toBeGreaterThan(.5);
-        expect(frame.shadow).not.toBe('none');
         expect(frame.visibleHeight).toBeGreaterThan(30);
       }
     }
@@ -66,7 +72,7 @@ for (const reduced of [false, true]) {
     });
     await page
       .getByLabel("Your educated guess")
-      .fill("384400", { timeout: 3000 });
+      .fill((await todaysQuestions())[1].target, { timeout: 3000 });
     const submitted = page.waitForResponse(
       (r) =>
         r.url().endsWith("/api/game") &&

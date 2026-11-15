@@ -38,4 +38,5 @@ body{background-color:var(--paper);background-image:url("data:image/svg+xml,%3Cs
 @keyframes pencil-salute{0%,100%{translate:0 0;rotate:0deg}40%{translate:0 -8px;rotate:-5deg}70%{translate:0 -2px;rotate:2deg}}
 @keyframes chalk-sparkle{0%,100%{scale:1;opacity:1}40%{scale:1.25;opacity:.65}70%{scale:.95;opacity:1}}
 
-.hero{overflow-x:clip}
+/* Clip sideways overflow at the screen edge, not the hero box, so the badge diamond and mascot's hand stay whole. */
+.home-shell{overflow-x:clip}

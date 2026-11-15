@@ -1,4 +1,4 @@
-import { test, expect } from "./fixtures";
+import { test, expect, todaysQuestions } from "./fixtures";
 for (const native of [true, false]) {
   test(`shares a spoiler-free scorecard using ${native ? "native sharing" : "clipboard fallback"}`, async ({
     page,
@@ -23,13 +23,9 @@ for (const native of [true, false]) {
     );
     await page.goto("/");
     await page.getByRole("button", { name: "Play today’s game" }).click();
-    for (const [index, guess] of [
-      "500",
-      "384400",
-      "1386000000",
-      "12756",
-      "4500000000",
-    ].entries()) {
+    await expect(page.getByLabel("Your educated guess")).toBeVisible();
+    const questions = await todaysQuestions();
+    for (const [index, guess] of questions.map((q) => q.target).entries()) {
       await page.getByLabel("Your educated guess").fill(guess);
       await page.getByRole("button", { name: "Lock in guess" }).click();
       await page
@@ -56,8 +52,15 @@ for (const native of [true, false]) {
       /^BALLPARK IT #\d+\n500 \/ 500\n🎯🎯🎯🎯🎯\nReferences: 0\/5\n/,
     );
     expect(text).toContain(new URL(page.url()).origin+'/?ref=scorecard');
-    expect(text).not.toMatch(
-      /sunlight|Earth|Moon|1386000000|384400|4500000000/i,
-    );
+    // No spoilers: neither the questions nor any multi-digit answer may appear.
+    // Ignore the parts already asserted above (number, score and link).
+    const rest = text
+      .replace(/^BALLPARK IT #\d+\n500 \/ 500\n/, "")
+      .replace(new URL(page.url()).origin, "");
+    for (const q of questions) {
+      expect(text).not.toContain(q.text);
+      if (q.target.length >= 3)
+        expect(rest).not.toMatch(new RegExp(`\\b${q.target.replace(".", "\\.")}\\b`));
+    }
   });
 }
