@@ -47,7 +47,8 @@ run([str(root/'venv/bin/python'),'-c',setup],input=json.dumps({'url':url,'passwo
 request=urllib.request.Request('http://127.0.0.1:3002/api/auth/login',data=json.dumps({'username':'admin','password':c['BALLPARK_UMAMI_ADMIN_PASSWORD']}).encode(),headers={'Content-Type':'application/json'})
 with urllib.request.urlopen(request,timeout=10) as response:
     if response.status!=200:raise RuntimeError('Umami admin verification failed')
-shutil.copyfile('/tmp/ballpark-analytics-sync.py',root/'sync.py')
+shutil.copyfile('/tmp/ballpark-analytics-sync.py',root/'sync.py.new')
+os.replace(root/'sync.py.new',root/'sync.py')
 private(etc/'sync.json',json.dumps({'game_database_url':c['DATABASE_URL'],'umami_database_url':url,'website_id':c['BALLPARK_UMAMI_WEBSITE_ID'],'hash_secret':c['BALLPARK_ANALYTICS_HASH_SECRET'],'started_at':c['BALLPARK_ANALYTICS_STARTED_AT'],'time_zone':c['RESET_TIME_ZONE']}))
 pathlib.Path('/etc/systemd/system/ballpark-analytics-sync.service').write_text('''[Unit]
 Description=Project sanitized server-confirmed Ballpark events into Umami

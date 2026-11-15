@@ -38,7 +38,7 @@ def project(events,visits,games,secret,now,zone):
     for g in games:
         closed=dt.datetime.combine(dt.date.fromisoformat(g['date'])+dt.timedelta(days=1),dt.time.min,tzinfo=zone)
         if closed>now:continue
-        emit('abandon:'+g['id'],g['playerId'],closed,'round_abandoned',{'round':g['position']+1,'stage':'after_reveal' if g['submittedAt'] else 'answering'},source_by_day.get((g['playerId'],g['date']),'direct'))
+        emit('abandon:'+g['id'],g['playerId'],closed,'round_abandoned',{'round':g['position']+1,'stage':'after_reveal' if g['submittedAt'] else 'answering','question':g['question'][:500],'question_id':g['questionId'],'challenge_date':g['date'],'challenge_number':g['number']},source_by_day.get((g['playerId'],g['date']),'direct'))
     return result
 
 def sync(config, now=None):
@@ -46,7 +46,7 @@ def sync(config, now=None):
     with psycopg.connect(config['game_database_url'],row_factory=dict_row,options='-c statement_timeout=15000') as game:
         events=game.execute('SELECT e.* FROM "Event" e JOIN "Player" p ON p.id=e."playerId" WHERE NOT p."analyticsExcluded" AND e."createdAt">=%s LIMIT 200001',(cutoff,)).fetchall()
         visits=game.execute('SELECT v.* FROM "AnalyticsVisit" v JOIN "Player" p ON p.id=v."playerId" WHERE NOT p."analyticsExcluded" AND v."createdAt">=%s LIMIT 200001',(cutoff,)).fetchall()
-        games=game.execute('''SELECT g.id,g."playerId",c.date,r.position,r."submittedAt" FROM "Game" g JOIN "Player" p ON p.id=g."playerId" JOIN "Challenge" c ON c.id=g."challengeId" JOIN LATERAL (SELECT position,"submittedAt" FROM "Round" WHERE "gameId"=g.id ORDER BY position DESC LIMIT 1) r ON true WHERE NOT p."analyticsExcluded" AND g."completedAt" IS NULL AND g."startedAt">=%s AND c.date<%s LIMIT 200001''',(cutoff,now.astimezone(ZoneInfo(config['time_zone'])).date().isoformat())).fetchall()
+        games=game.execute('''SELECT g.id,g."playerId",c.date,c.number,r.position,r."submittedAt",q.id AS "questionId",q.text AS question FROM "Game" g JOIN "Player" p ON p.id=g."playerId" JOIN "Challenge" c ON c.id=g."challengeId" JOIN LATERAL (SELECT position,"submittedAt" FROM "Round" WHERE "gameId"=g.id ORDER BY position DESC LIMIT 1) r ON true JOIN "Slot" s ON s."challengeId"=c.id AND s.position=r.position JOIN "Question" q ON q.id=s."questionId" WHERE NOT p."analyticsExcluded" AND g."completedAt" IS NULL AND g."startedAt">=%s AND c.date<%s LIMIT 200001''',(cutoff,now.astimezone(ZoneInfo(config['time_zone'])).date().isoformat())).fetchall()
     if any(len(rows)>200000 for rows in [events,visits,games]):raise RuntimeError('Analytics capacity threshold reached; no rows changed')
     rows=project(events,visits,games,config['hash_secret'],now,ZoneInfo(config['time_zone']))
     site=config['website_id'];ids=[r['id'] for r in rows];sessions=list({r['session'] for r in rows})

@@ -17,12 +17,12 @@ class ProjectionTests(unittest.TestCase):
   self.assertNotIn('secret@example.com',str(rows));self.assertNotIn('private-player',str(rows));self.assertNotIn('guess',str(rows))
   self.assertEqual(rows,sync.project(events,[v],[],'key',now,ZoneInfo('America/Los_Angeles')))
  def test_abandonment_waits_for_pacific_midnight_and_distinguishes_reveal(self):
-  game=dict(id='g',playerId='p',date='2026-11-14',position=2,submittedAt=None)
+  game=dict(id='g',playerId='p',date='2026-11-14',position=2,submittedAt=None,question='How tall is a baseball bat?',questionId='q1',number=42)
   before=dt.datetime(2026,11,15,7,59,tzinfo=dt.timezone.utc)
   self.assertEqual(sync.project([],[],[game],'k',before,ZoneInfo('America/Los_Angeles')),[])
   after=dt.datetime(2026,11,15,8,tzinfo=dt.timezone.utc)
   r=sync.project([],[],[game],'k',after,ZoneInfo('America/Los_Angeles'))[0]
-  self.assertEqual(r['data']['stage'],'answering');self.assertEqual(r['data']['round'],3)
+  self.assertEqual(r['data']['stage'],'answering');self.assertEqual(r['data']['round'],3);self.assertEqual(r['data']['question'],'How tall is a baseball bat?');self.assertEqual(r['data']['challenge_date'],'2026-11-14');self.assertEqual(r['data']['challenge_number'],42)
   game['submittedAt']=before
   self.assertEqual(sync.project([],[],[game],'k',after,ZoneInfo('America/Los_Angeles'))[0]['data']['stage'],'after_reveal')
  def test_unknown_source_and_data_are_not_exported(self):
@@ -48,7 +48,9 @@ class SyncDatabaseTests(unittest.TestCase):
    db.execute('''CREATE TABLE "Player"(id text primary key,"analyticsExcluded" boolean not null default false);
 CREATE TABLE "Event"(id text primary key,"playerId" text,"createdAt" timestamp,"name" text,data jsonb);
 CREATE TABLE "AnalyticsVisit"("playerId" text,date text,source text,"returning" boolean,"shareReferral" boolean,"createdAt" timestamp);
-CREATE TABLE "Challenge"(id text,date text);
+CREATE TABLE "Challenge"(id text,date text,number integer);
+CREATE TABLE "Question"(id text,text text);
+CREATE TABLE "Slot"("challengeId" text,position integer,"questionId" text);
 CREATE TABLE "Game"(id text,"playerId" text,"challengeId" text,"startedAt" timestamp,"completedAt" timestamp);
 CREATE TABLE "Round"("gameId" text,position integer,"submittedAt" timestamp);
 CREATE TABLE session(session_id uuid primary key,website_id uuid,created_at timestamptz);
@@ -63,11 +65,16 @@ CREATE TABLE event_data(event_data_id uuid primary key,website_id uuid,website_e
    for player in ['human','bot']:
     db.execute('INSERT INTO "Event" VALUES(%s,%s,%s,%s,%s)',(player,player,self.now,'game_started','{}'))
     db.execute('INSERT INTO "AnalyticsVisit" VALUES(%s,%s,%s,false,false,%s)',(player,'2026-11-15','google',self.now))
-   db.execute('INSERT INTO "Challenge" VALUES(%s,%s),(%s,%s)',('closed','2026-11-14','open','2026-11-15'))
+   db.execute('INSERT INTO "Challenge" VALUES(%s,%s,42),(%s,%s,43)',('closed','2026-11-14','open','2026-11-15'))
    db.execute('INSERT INTO "Game" VALUES(%s,%s,%s,%s,NULL),(%s,%s,%s,%s,NULL)',('g1','human','closed',self.now,'g2','human','open',self.now))
+   db.execute('INSERT INTO "Question" VALUES(%s,%s)',('q1','How tall is a baseball bat?'))
+   db.execute('INSERT INTO "Slot" VALUES(%s,2,%s),(%s,0,%s)',('closed','q1','open','q1'))
    db.execute('INSERT INTO "Round" VALUES(%s,2,NULL),(%s,0,NULL)',('g1','g2'))
   first=sync.sync(self.c,self.now);second=sync.sync(self.c,self.now)
   self.assertEqual(first,second);self.assertEqual(first['events'],3)
+  with sync.psycopg.connect(self.url) as db:
+   self.assertEqual(db.execute("SELECT string_value FROM event_data WHERE data_key='question'").fetchone()[0],'How tall is a baseball bat?')
+   self.assertEqual(db.execute("SELECT number_value FROM event_data WHERE data_key='challenge_number'").fetchone()[0],42)
   with sync.psycopg.connect(self.url) as db:
    self.assertEqual(db.execute("SELECT count(*) FROM website_event WHERE event_name='round_abandoned'").fetchone()[0],1)
    self.assertEqual(db.execute('SELECT count(*) FROM event_data WHERE string_value=%s',('google',)).fetchone()[0],2)
