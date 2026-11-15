@@ -53,16 +53,22 @@ it("creates a persistent game, hides active answers, and reveals a server-calcul
   expect(start.headers.get("cache-control")).toBe("no-store");
   const state = await start.json();
   expect(state.game.rounds[0].answer).toBeNull();
+  const { target } = (
+    await db.slot.findFirstOrThrow({
+      where: { challengeId: state.challenge.id, position: 0 },
+      include: { question: true },
+    })
+  ).question;
   const guessed = await request({
     action: "submit",
-    guess: "500",
+    guess: target,
     position: 0,
     score: 999,
     referenceUsed: false,
   });
   const reveal = await guessed.json();
   expect(reveal.game.rounds[0].score).toBe(100);
-  expect(reveal.game.rounds[0].answer.target).toBe("500");
+  expect(reveal.game.rounds[0].answer.target).toBe(target);
   const duplicate = await (
     await request({ action: "submit", guess: "1", position: 0 })
   ).json();

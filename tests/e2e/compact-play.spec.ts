@@ -1,4 +1,4 @@
-import { test, expect } from './fixtures';
+import { test, expect, todaysQuestions } from './fixtures';
 import type { Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
@@ -32,10 +32,10 @@ for (const viewport of [{ width: 320, height: 568 }, { width: 375, height: 667 }
     expect(parseInt(await page.getByRole('timer').innerText())).toBeLessThanOrEqual(35);
     await fits(page, ['#question-title', '.play-input', '.play-reference', '.play-primary']);
     if (viewport.width === 390) await page.screenshot({ animations:'disabled', path: 'docs/previews/compact-reference.png' });
-    for (const [index, value] of ['500', '384400', '1386000000', '12756', '4500000000'].entries()) {
+    for (const [index, value] of (await todaysQuestions()).map(q => q.target).entries()) {
       await page.getByLabel('Your educated guess').fill(value);
       await page.getByRole('button', { name: 'Lock in guess' }).click();
-      await expect(page.locator('.play-reveal')).toBeVisible();
+      await expect(page.locator('#reveal-title')).toBeVisible();
       await fits(page, ['#reveal-title', '.play-points', '.play-comparison', '.play-discovery', '.play-primary']);
       if (index === 0) {
         if (viewport.width === 320) expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()).violations).toEqual([]);
@@ -66,7 +66,7 @@ for (const width of [320, 375]) test(`question and reference remain usable with 
   await page.getByRole('button', { name: 'Reveal reference' }).click();
   await expect(page.locator('.play-reference')).toBeVisible();
   await fits(page, ['#question-title', '.play-input', '.play-reference', '.play-primary']);
-  // Exercise the longest seeded question in the same constrained viewport.
+  // Exercise a later question of the day in the same constrained viewport.
   for (let i = 0; i < 2; i++) {
     await page.getByLabel('Your educated guess').fill('500');
     await page.getByRole('button', { name: 'Lock in guess' }).click();

@@ -1,12 +1,13 @@
-import {test,expect} from './fixtures';
+import {test,expect,todaysQuestions} from './fixtures';
 test('complete a daily game, restore progress, and display scorecard',async({page})=>{
  await page.goto('/');await page.getByRole('button',{name:'Play today’s game'}).click();
  await expect(page.getByLabel('Your educated guess')).toBeVisible();
+ const answers=(await todaysQuestions()).map(q=>q.target);
  await page.getByRole('button',{name:'Reveal reference'}).click();
  await expect(page.locator('.play-reference')).toBeVisible();
- await page.getByLabel('Your educated guess').fill('500');await page.getByRole('button',{name:'Lock in guess'}).click();
+ await page.getByLabel('Your educated guess').fill(answers[0]);await page.getByRole('button',{name:'Lock in guess'}).click();
  await expect(page.getByText('+85', {exact:false})).toBeVisible();await page.reload();await expect(page.getByRole('button',{name:'Next question'})).toBeVisible();
- for(const value of ['384400','1386000000','12756','4500000000']){await page.getByRole('button',{name:'Next question'}).click();await page.getByLabel('Your educated guess').fill(value);await page.getByRole('button',{name:'Lock in guess'}).click();}
+ for(const value of answers.slice(1)){await page.getByRole('button',{name:'Next question'}).click();await page.getByLabel('Your educated guess').fill(value);await page.getByRole('button',{name:'Lock in guess'}).click();}
  await page.getByRole('button',{name:'See my scorecard'}).click();await expect(page.locator('.total')).toContainText('485');
  await page.getByRole('button',{name:'Back to the clubhouse'}).click();await expect(page.getByRole('button',{name:'See today’s results'})).toBeVisible();
 });
@@ -15,11 +16,12 @@ test('desktop homepage',async({page})=>{await page.setViewportSize({width:1440,h
 test('timeout automatically submits the saved answer and refresh preserves a running deadline',async({page})=>{
  test.setTimeout(45000);
  await page.goto('/');await page.getByRole('button',{name:'Play today’s game'}).click();
- await page.getByLabel('Your educated guess').fill('500');
+ const [first]=await todaysQuestions();
+ await page.getByLabel('Your educated guess').fill(first.target);
  await page.waitForTimeout(500); // allow the deliberate draft-save debounce
- const first=await page.locator('[role="timer"]').innerText();
- await page.reload();await expect(page.getByLabel('Your educated guess')).toHaveValue('500');
- const restored=await page.locator('[role="timer"]').innerText();expect(parseInt(restored)).toBeLessThanOrEqual(parseInt(first));
+ const before=await page.locator('[role="timer"]').innerText();
+ await page.reload();await expect(page.getByLabel('Your educated guess')).toHaveValue(first.target.replace(/\B(?=(\d{3})+(?!\d))/g,','));
+ const restored=await page.locator('[role="timer"]').innerText();expect(parseInt(restored)).toBeLessThanOrEqual(parseInt(before));
  await expect(page.locator('.reveal-score')).toContainText('+100',{timeout:28000});
  await expect(page.getByRole('button',{name:'Next question'})).toBeVisible();
 });
