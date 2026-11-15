@@ -4,7 +4,7 @@ import { ArrowRight, ArrowUpRight, Clock3, Check, Flame, Trophy, X } from 'lucid
 import Brand from './Brand';
 import ScorebookArt, { BaseballMark } from './ScorebookArt';
 import type { GameState } from '@/lib/game/service';
-import { emoji } from '@/lib/game/rules';
+import { shareText } from '@/lib/game/share';
 import { QuestionCard, AnswerReveal, ResultCard } from './game/PlayScreens';
 import { PageFlip } from './game/PageFlip';
 import { usePlayViewport } from './game/usePlayViewport';
@@ -26,7 +26,7 @@ export default function Game({statistics=false}:{statistics?:boolean}){
  useEffect(()=>{if(!help)return;const handle=(e:KeyboardEvent)=>{if(e.key==='Escape')setHelp(false);if(e.key==='Tab'){const nodes=document.querySelectorAll<HTMLElement>('.modal button');const first=nodes[0],last=nodes[nodes.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus();}}};document.addEventListener('keydown',handle);return()=>document.removeEventListener('keydown',handle);},[help]);
  const reset=state?Math.max(0,Date.parse(state.nextReset)-now):0;const resetText=formatCountdown(reset);
  async function start(){const s=await call('start');if(s?.available){if(s.stats.games)analytics('returning_player');setPlaying(true);setShowResults(!!s.game?.completed);setGuess(s.game?.rounds?.at(-1)?.guess??'');}}
- async function share(){if(!game||!challenge)return;const text=`BALLPARK IT #${String(challenge.number).padStart(3,'0')}\n${game.total} / 500\n${game.rounds?.map(r=>emoji(r.score??0)).join('')}\nReferences: ${game.rounds?.filter(r=>r.referenceUsed).length}/5\nFive impossible questions. How close can you get?\n${location.origin}/?ref=scorecard`;try{if(navigator.share)await navigator.share({text});else await navigator.clipboard.writeText(text);setCopied(true);analytics('result_shared');await call('share');}catch(e){if((e as Error).name!=='AbortError')setError('Sharing unavailable. You can copy your result from the scorecard.');}}
+ async function share(){if(!game||!challenge)return;const text=shareText(challenge.date,game.total,game.rounds??[]);try{if(navigator.share)await navigator.share({text});else await navigator.clipboard.writeText(text);setCopied(true);analytics('result_shared');await call('share');}catch(e){if((e as Error).name!=='AbortError')setError('Sharing unavailable. You can copy your result from the scorecard.');}}
  const stats=state?.stats;
  const focused=playing&&!!game&&!statistics;
  usePlayViewport(focused);
