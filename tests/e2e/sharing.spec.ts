@@ -49,9 +49,9 @@ for (const native of [true, false]) {
       () => (window as unknown as { sharedResult: string }).sharedResult,
     );
     expect(text).toMatch(
-      /^ballparkit\.xyz · [A-Z][a-z]+ \d{1,2}\n\n100🎯 100🎯 100🎯 100🎯 100🎯\n\nFinal score: 500\n\nballparkit\.xyz$/,
+      /^ballparkit\.xyz · [A-Z][a-z]+ \d{1,2}\n\n100🎯 100🎯 100🎯 100🎯 100🎯\n\nFinal score: 500\n\nballparkit\.xyz\/\?ref=scorecard$/,
     );
-    // Bare domain only, so Messages shows the text rather than a link preview.
+    // Schemeless link, so Messages shows a plain link rather than a preview card.
     expect(text).not.toMatch(/https?:/);
     // No spoilers: neither the questions nor any multi-digit answer may appear.
     // Ignore the parts already asserted above (date and scores).
