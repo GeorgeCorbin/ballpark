@@ -1,9 +1,35 @@
-# Editorial checklist
+# Question bank and editorial checklist
 
-Research the exact interpretation first. Select credible primary sources; record the source description and verification date, not just a URL. Calculate unit conversions independently. Use sensible accepted ranges for uncertain estimates; the selected target must lie within the range. Explain where the uncertainty comes from. References must be quick, true, and helpful without providing the calculation directly. Check all reference facts too. Preview question and reveal, then approve and enable publication.
+See the [question writing guide](QUESTION-GUIDE.md) for question types, categories, good and bad examples, and a step-by-step workflow for adding questions.
 
-The five initial questions were checked against fetched NASA Sun, Earth, Moon and USGS water inventory pages on the implementation date (2026-11-13). The 490–510 second sunlight interval and water/age ranges are editorial tolerances around approximate source values, not quoted scientific confidence intervals. The 10 km cube reference is a direct volume calculation, while seconds/minute and millennium/year are definitions. Other references use the cited NASA Earth Facts. Seed verification dates record the source review on 2026-11-13; installing or re-running the seed does not claim a new source review.
+## How questions get into the game
 
-Remaining 25 candidates are explicitly drafts with no asserted target or source. Some container questions still need a specified model and compartment dimensions, packing method, and accessible source. Pizza/bee/rice examples may be too variable for defensible publication and should be replaced if good evidence cannot be found. Avoid near-duplicate questions even when they have distinct IDs; automatic checks detect exact IDs only.
+1. Questions live in `content/questions.json`. Each has a stable `id` (lowercase letters, digits, hyphens), text, category, difficulty (`easy`, `medium`, `hard`), unit, target, optional `low`/`high` accepted range, reference, explanation, fact, sources, `verifiedAt` and `status`.
+2. `npm run db:seed` (run on every deploy) validates the file with the same rules as the admin studio and syncs it:
+   - New ids are created. Unscheduled questions are updated to match the file.
+   - Scheduled questions are locked because scores depend on them. The seed warns and skips edits. To revise one, retire the old id and add the new version under a new id.
+   - Ids under `retired` are deleted if they were never scheduled and are still drafts. Otherwise they leave the rotation but stay in the database, so past results still display.
+   - Questions created in `/admin` (ids not in the file) are left alone.
+   - `status: "approved"` questions in the file are published automatically; drafts and `review` items are not.
+3. Each day, `lib/game/schedule.ts` fills any unscheduled date from the published pool. It picks never-used questions first, then the least recently used, one per category where possible, ordered easy to hard, and never reuses a question within seven days. Admin scheduling still works and takes precedence for any date it fills first.
 
-The initial five cannot sustain a daily publication calendar. Research and approve more questions before launch, then schedule five in chronological order. The admin prevents exact-question reuse within seven days. It does not substitute for human editorial review.
+At five questions a day, 50 questions cover 10 days before the first reuse. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
+
+## Writing questions (summary)
+
+The goal is light-hearted, logical and interesting. A player should be able to make a reasonable gut-feel guess without doing math.
+
+- Ask for one well-known number in the unit people already use (feet, pounds, minutes). Don't ask for conversions or multi-step calculations.
+- Prefer everyday, sports, food, animals, landmarks and pop culture over specialist science. Keep the category mix broad.
+- Keep question text under about 75 characters and references under about 65 so they fit a 320 px phone with the keyboard open.
+- The reference is a true, nearby fact that helps calibrate the guess without giving the answer away.
+- The explanation names the source and, if there's a range, says why.
+- The fact is a short extra delight on the reveal screen. It must also be sourced.
+
+## Verification
+
+Research the exact interpretation first. Use credible primary sources (official sites, government agencies, the organization that owns the fact). Record what each source says in its description, not just the URL. Every number in the reference, explanation and fact must be backed by a listed source. Use a sensible accepted range for estimates, and make sure the target lies inside it. Set `verifiedAt` to the date you checked the sources. It must not be in the future.
+
+The 50 current questions were checked against the listed sources on 2026-11-14. Some answers change over time: contest records, annual production figures, the Old Faithful interval, the Times Square Ball and the Federal Reserve's bill lifespans. Re-verify those before reusing them a year or more later. When a figure changes, retire the question and add a corrected one under a new id.
+
+The original 30 seed questions (5 approved space and earth-science questions and 25 placeholder drafts) are retired: the approved ones leaned on unit conversions and specialist science, and the drafts never had verified answers. The good draft ideas (ants on Earth, flowers per pound of honey, the tallest tree) were rewritten into the new bank with sources.
