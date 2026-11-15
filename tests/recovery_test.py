@@ -40,7 +40,7 @@ class RecoveryTests(unittest.TestCase):
    with patch.object(m,'RELEASES',root/'releases'),patch.object(m,'STATE',state),patch.object(m.shutil,'chown'),patch.object(m,'healthy'),patch.object(m,'run') as run:
     m.rollback()
     calls=run.call_args_list
-    self.assertIn('startOrReload',calls[0].args[0]);self.assertEqual(calls[1].args[0][-1],'save')
+    self.assertEqual(calls[0].args[0][-2:],['delete','ballpark']);self.assertIn('start',calls[1].args[0]);self.assertEqual(calls[2].args[0][-1],'save')
     config=json.loads((target/'recovery.config.json').read_text());self.assertEqual(config['apps'][0]['cwd'],str(target));self.assertEqual(config['apps'][0]['name'],'ballpark')
     self.assertNotIn('pg_restore',str(calls))
  def test_restore_drills_only_target_fresh_disposable_databases(self):

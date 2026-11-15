@@ -96,7 +96,9 @@ def rollback():
   shutil.copy2(nginx,'/etc/nginx/sites-available/ballpark');run(['nginx','-t']);run(['systemctl','reload','nginx'])
  config={'apps':[{'name':'ballpark','cwd':str(path),'script':'node_modules/next/dist/bin/next','args':'start -H 127.0.0.1 -p 3001','instances':1,'exec_mode':'fork','env':{'NODE_ENV':'production'},'time':True,'max_memory_restart':'450M','kill_timeout':10000,'merge_logs':True}]}
  config_path=path/'recovery.config.json';private(config_path,json.dumps(config));shutil.chown(config_path,user='ballpark',group='ballpark')
- run([*PM2,'startOrReload',str(config_path),'--update-env']);run([*PM2,'save'])
+ try:run([*PM2,'delete','ballpark'])
+ except subprocess.CalledProcessError:pass  # A failed installer may already have removed it.
+ run([*PM2,'start',str(config_path),'--update-env']);run([*PM2,'save'])
  for attempt in range(40):
   try:healthy('http://127.0.0.1:3001');print('Previous application runtime restored; database preserved.',flush=True);return
   except Exception:time.sleep(.5)
