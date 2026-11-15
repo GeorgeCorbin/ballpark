@@ -35,7 +35,7 @@ export function QuestionCard({ round, remaining, guess, busy, onGuess, onReferen
       <div className="play-input"><span className="play-input-caption" aria-hidden="true">YOUR GUESS</span><input id="guess" inputMode="decimal" autoComplete="off" placeholder="Pencil it in…" value={exact(guess)} aria-describedby="guess-unit" onChange={e => {
         const value = e.target.value.replaceAll(',', '');
         if (/^\d*(\.\d*)?$/.test(value) && value.length <= 85) onGuess(value);
-      }} /><span id="guess-unit">{round.question.unit}</span></div>
+      }} /><span id="guess-unit" className="play-input-unit">{round.question.unit}</span></div>
       {round.referenceUsed ? <div className="play-reference" role="status"><Lightbulb size={18} /><p>{round.reference}</p><small>−15 pts</small></div> :
         <button type="button" className="play-reference-button" disabled={busy} onClick={onReference} aria-label="Reveal reference — minus 15 points, plus 10 seconds"><Lightbulb size={18} /><strong>Reference</strong><span>−15 pts / +10s</span></button>}
       <button className="button primary play-primary" disabled={busy || !/^\d+(\.\d+)?$/.test(guess) || !/[1-9]/.test(guess)} type="submit">{busy ? 'Locking in…' : 'Lock in guess'}<ArrowRight size={19} /></button>
@@ -66,11 +66,11 @@ export function AnswerReveal({ round, busy, onNext }: { round: Round; busy: bool
     <dialog ref={dialog} className="answer-dialog" aria-labelledby="answer-detail-title" onClick={e => { if (e.target === e.currentTarget) dialog.current?.close(); }}>
       <div className="answer-dialog-heading"><span className="play-kicker">The scouting report</span><button aria-label="Close answer details" onClick={() => dialog.current?.close()}><X size={21} /></button></div>
       <h2 id="answer-detail-title">{round.question.text}</h2>
-      <p><strong>Your guess:</strong> {round.guess ? exact(round.guess) : 'No valid guess'}</p>
+      <div className="answer-detail-summary"><p><strong>Your guess:</strong> {round.guess ? exact(round.guess) : 'No valid guess'}</p>
       <p><strong>Answer:</strong> {range ? `${exact(answer.low!)}–${exact(answer.high!)}` : exact(answer.target)} {round.question.unit}</p>
-      <p className="answer-detail-source">from {answer.source}</p>
+      <p className="answer-detail-source">from {answer.source}</p></div>
       {scoringRange && <p className="answer-scoring-note">For scoring, guesses from {exact(answer.low!)} to {exact(answer.high!)} {round.question.unit} receive full accuracy points. Outside that tolerance, scoring uses the nearest boundary.</p>}
-      {round.guess && <p>Your guess was {Math.max(Number(round.guess) / Number(answer.target), Number(answer.target) / Number(round.guess)).toFixed(2)}× from the reference value of {exact(answer.target)} {round.question.unit}.</p>}
+      {round.guess && <p>Your guess was {Math.max(Number(round.guess) / Number(answer.target), Number(answer.target) / Number(round.guess)).toLocaleString('en', { maximumFractionDigits: 2 })}× from the reference value of {exact(answer.target)} {round.question.unit}.</p>}
       <p>{answer.explanation}</p>{answer.fact && <p>{answer.fact}</p>}
       <p>Accuracy: {round.accuracy}/100{round.referenceUsed ? ' · Reference: −15 points' : ''}. Final score: {round.score} (minimum 0).</p>
       <h3>Sources</h3>{(answer.sources as { url: string; description: string }[])?.map(s => <a key={s.url} href={s.url} target="_blank" rel="noreferrer">{s.description} ↗</a>)}
