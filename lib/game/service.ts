@@ -1,12 +1,14 @@
+import { recordVisit, type AnalyticsContext } from '../analytics/collection';
 import { db } from '../db';
 import { RULES,challengeDate,nextReset,score,numeric,referenceDeadline,streak } from './rules';
 import { resetTimeZone, resetLabel } from './calendar';
 import type { Prisma } from '@prisma/client';
-export async function gameAction(playerId:string,action:string,guess?:string,position?:number,clock=()=>new Date()){
+export async function gameAction(playerId:string,action:string,guess?:string,position?:number,clock=()=>new Date(),analytics:AnalyticsContext={}){
  return db.$transaction(async tx=>{
  await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${playerId}))`;
  const now=clock();const date=challengeDate(now);
  await tx.player.upsert({where:{id:playerId},create:{id:playerId},update:{}});
+ if(process.env.ANALYTICS_ENABLED==='1')await recordVisit(tx,playerId,date,now,analytics);
  const challenge=await tx.challenge.findUnique({where:{date},include:{slots:{orderBy:{position:'asc'},include:{question:true}}}});
  const history=await tx.game.findMany({where:{playerId,completedAt:{not:null}},include:{challenge:true,rounds:true},orderBy:{completedAt:'desc'}});
  const stats={games:history.length,best:Math.max(0,...history.map(g=>g.total)),average:history.length?Math.round(history.reduce((s,g)=>s+g.total,0)/history.length):0,references:history.reduce((s,g)=>s+g.rounds.filter(r=>r.referenceUsed).length,0),accuracy:history.length?Math.round(history.flatMap(g=>g.rounds).reduce((s,r)=>s+(r.accuracy??0),0)/(history.length*5)):0,...streak(history.map(g=>g.challenge.date),date),history:history.map(g=>({date:g.challenge.date,number:g.challenge.number,total:g.total}))};

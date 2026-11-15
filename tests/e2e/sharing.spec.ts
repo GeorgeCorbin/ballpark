@@ -55,7 +55,7 @@ for (const native of [true, false]) {
     expect(text).toMatch(
       /^BALLPARK IT #\d+\n500 \/ 500\n🎯🎯🎯🎯🎯\nReferences: 0\/5\n/,
     );
-    expect(text).toContain(new URL(page.url()).origin);
+    expect(text).toContain(new URL(page.url()).origin+'/?ref=scorecard');
     expect(text).not.toMatch(
       /sunlight|Earth|Moon|1386000000|384400|4500000000/i,
     );

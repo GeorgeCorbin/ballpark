@@ -5,8 +5,12 @@ on:
       operation:
         description: Deploy the release or verify the live game
         type: choice
-        options: [deploy, verify, inspect]
+        options: [deploy, verify, inspect, analytics]
         default: deploy
+      analytics_bootstrap:
+        description: Optional encrypted tunnel credential envelope (never plaintext secrets)
+        type: string
+        required: false
 permissions:
   contents: read
 concurrency:
@@ -18,6 +22,7 @@ jobs:
     timeout-minutes: 35
     env:
       DOPPLER_TOKEN: ${{ secrets.DOPPLER_TOKEN }}
+      ANALYTICS_BOOTSTRAP: ${{ inputs.analytics_bootstrap }}
       BALLPARK_OPERATION: ${{ inputs.operation }}
       PYTHONUNBUFFERED: '1'
     steps:
