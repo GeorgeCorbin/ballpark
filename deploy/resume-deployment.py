@@ -113,6 +113,13 @@ def main():
 commands=[['free','-m'],['df','-h','/'],['ps','-eo','comm,rss','--sort=-rss'],['systemctl','is-active','nginx','postgresql','pm2-ballpark'],['curl','--silent','--show-error','--max-time','10','http://127.0.0.1:3001/api/health'],['openssl','x509','-in','/etc/letsencrypt/live/ballpark-ip/fullchain.pem','-noout','-dates','-issuer','-ext','subjectAltName']]
 for args in commands:
  print('Inspect:',args[0],flush=True);subprocess.run(args,check=False)
+analytics=pathlib.Path('/var/lib/ballpark-analytics/status.json')
+if analytics.exists():
+ print('Analytics last successful reconciliation:',analytics.read_text(),flush=True)
+ subprocess.run(['systemctl','is-active','ballpark-analytics-sync.timer'],check=False)
+ subprocess.run(['systemctl','is-enabled','ballpark-analytics-sync.timer'],check=False)
+ subprocess.run(['systemctl','show','ballpark-analytics-sync.service','--property=Result','--property=ExecMainStatus'],check=False)
+ subprocess.run(['docker','stats','--no-stream','--format','{{.Name}}: {{.MemUsage}}'],check=False)
 p=pathlib.Path('/var/log/letsencrypt/letsencrypt.log')
 if p.exists():
  print('Recent certificate status:',flush=True)

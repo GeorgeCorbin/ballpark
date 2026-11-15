@@ -31,7 +31,7 @@ Select the **Ballpark It · server-confirmed** website in Umami. Set its display
 | `returning_player` | Once per visiting browser/day when an earlier visit or game exists. Uses the existing essential game cookie, not fingerprinting. It does not identify the same human across devices. |
 | Completion rate | Compare starts and completions for closed challenges. Today's cohort is unfinished; totals over arbitrary time windows may include completions of games started earlier. |
 
-Tracking begins at `BALLPARK_ANALYTICS_STARTED_AT`; no historical source attribution is invented or backfilled. Automated clients identified by user agent, `navigator.webdriver`, a signed-secret test header, and authenticated admin sessions are excluded. DNT/GPC opt-outs are sticky for the browser identity and are removed from the next projection. Anonymous bot detection and client-reported source/share metadata cannot be perfect. Essential scores remain in the game database even when optional analytics is excluded.
+Tracking begins at `BALLPARK_ANALYTICS_STARTED_AT`; no historical source attribution is invented or backfilled. The first day is a partial observation window: games started before launch may complete after launch. Automated clients identified by user agent, `navigator.webdriver`, a signed-secret test header, and authenticated admin sessions are excluded. DNT/GPC opt-outs are sticky for the browser identity and are removed from the next projection. Anonymous bot detection and client-reported source/share metadata cannot be perfect. Essential scores remain in the game database even when optional analytics is excluded.
 
 ## Operations
 
@@ -46,3 +46,7 @@ Tracking begins at `BALLPARK_ANALYTICS_STARTED_AT`; no historical source attribu
 ## Validation
 
 CI tests source sanitization, admin/bot/privacy exclusions, immutable attribution, referral deduplication, daily returns, live API integration, and server coverage. Python tests use a disposable PostgreSQL database to verify repeat syncs, exclusion reconciliation, closed-round abandonment and removal of related event data. Browser tests cover both share APIs and the generic referral URL. No synthetic counts are kept in production analytics.
+
+## Launch verification
+
+Initial analytics installation and app rollout succeeded on 2026-11-14 Pacific time. The live five-question smoke test passed and removed its excluded test identity. Authenticated Cloudflare service-token requests reached Umami's heartbeat and login page with HTTP 200; the temporary verification token and policy were then deleted. Final Access inspection confirmed exactly one allow policy for the owner email and required JWT validation at the tunnel connector. Logged-out requests redirect to Cloudflare Access. The owner's interactive email-PIN login must be performed by the owner, not automated by an agent.
