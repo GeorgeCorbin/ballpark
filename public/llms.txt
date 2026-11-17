@@ -3,7 +3,7 @@
 > Ballpark It is a free daily estimation game. Every day, everyone gets the same five surprising questions (a Fermi question asks you to estimate a real-world quantity from intuition). Players type one numeric guess per question, scored up to 100 points each (500 total) by how close the guess is. No account or download is needed. It runs in a web browser.
 
 Key facts:
-- Format: 5 questions per day, 25 seconds each, optional reference hint for 15 points
+- Format: 5 questions per day, 35 seconds each, optional reference hint for 15 points
 - Scoring: accuracy is 100 x min(guess/answer, answer/guess); twice or half the answer earns 50 points
 - Cost: free, no account needed
 - Topics: sports, food, animals, landmarks, nature, space, pop culture, everyday life

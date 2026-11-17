@@ -92,7 +92,7 @@ it("switches exactly at Pacific midnight after the spring DST change without reo
   expect(after.game?.completed).toBe(false);
   expect(after.game?.rounds?.[0].answer).toBeNull();
   expect(after.game?.rounds?.[0].deadline.toISOString()).toBe(
-    "2027-03-15T07:00:25.000Z",
+    "2027-03-15T07:00:35.000Z",
   );
   expect(after.stats.current).toBe(2);
   await gameAction(

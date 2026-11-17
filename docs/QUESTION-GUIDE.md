@@ -4,7 +4,7 @@ This guide is for anyone adding questions to Ballpark It. It covers what a good 
 
 ## The goal
 
-Ballpark It is a quick daily game: five guesses, 25 seconds each. A player should finish feeling a bit smarter and a little surprised, not tested.
+Ballpark It is a quick daily game: five guesses, 35 seconds each. A player should finish feeling a bit smarter and a little surprised, not tested.
 
 A good question is:
 
@@ -21,7 +21,7 @@ Before adding a question, answer yes to all of these:
 
 1. Could a curious 12-year-old understand the question in one read?
 2. Can a player picture the thing being measured?
-3. Can they make a guess in under 25 seconds without a calculator?
+3. Can they make a guess in under 35 seconds without a calculator?
 4. Is the answer a single, well-defined number from a source you can cite?
 5. Will the reveal make someone say "huh!" or "no way"?
 6. Does it still make sense to someone outside the US? (US units are fine; US-only trivia should be rare.)

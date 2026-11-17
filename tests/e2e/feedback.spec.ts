@@ -6,7 +6,7 @@ const ids=['q-elephant-pregnancy','q-super-bowl-wings','q-iss-orbits','q-hair-sh
 const questions=ids.map(id=>bank.questions.find(q=>q.id===id)!);
 const guesses=['13','1200000000','15','60','310'];
 function answerFor(i:number){const q=questions[i];return {target:q.target,low:q.low??null,high:q.high??null,displayRange:q.answerDisplay==='range',source:q.answerSource,explanation:q.explanation,fact:q.fact,sources:q.sources};}
-function roundFor(i:number,seconds=25){const q=questions[i];return {position:i,deadline:new Date(Date.now()+seconds*1000).toISOString(),referenceUsed:false,reference:null as string|null,guess:null as string|null,score:null as number|null,accuracy:null as number|null,submittedAt:null as string|null,question:{text:q.text,category:q.category,unit:q.unit},answer:null as ReturnType<typeof answerFor>|null};}
+function roundFor(i:number,seconds=35){const q=questions[i];return {position:i,deadline:new Date(Date.now()+seconds*1000).toISOString(),referenceUsed:false,reference:null as string|null,guess:null as string|null,score:null as number|null,accuracy:null as number|null,submittedAt:null as string|null,question:{text:q.text,category:q.category,unit:q.unit},answer:null as ReturnType<typeof answerFor>|null};}
 for(const width of [320,390])test(`feedback improvements and review at ${width}px`,async({page})=>{
  const game={completed:false,total:0,rounds:[] as ReturnType<typeof roundFor>[]};let started=false;
  await page.setViewportSize({width,height:width===320?568:844});

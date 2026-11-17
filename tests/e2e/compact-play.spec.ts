@@ -24,12 +24,14 @@ for (const viewport of [{ width: 320, height: 568 }, { width: 375, height: 667 }
     await page.goto('/');
     await page.getByRole('button', { name: 'Play today’s game' }).click();
     await expect(page.getByLabel('Your educated guess')).toBeVisible();
-    expect(parseInt(await page.getByRole('timer').innerText())).toBeLessThanOrEqual(25);
+    expect(parseInt(await page.getByRole('timer').innerText())).toBeLessThanOrEqual(35);
+    expect(parseInt(await page.getByRole('timer').innerText())).toBeGreaterThan(25);
     await fits(page, ['.play-header', '#question-title', '.play-timer', '.play-input', '.play-reference-button', '.play-primary']);
     if (viewport.width === 390) await page.screenshot({ animations:'disabled', path: 'docs/previews/compact-question.png' });
     await page.getByRole('button', { name: 'Reveal reference' }).click();
     await expect(page.locator('.play-reference')).toBeVisible();
-    expect(parseInt(await page.getByRole('timer').innerText())).toBeLessThanOrEqual(35);
+    expect(parseInt(await page.getByRole('timer').innerText())).toBeLessThanOrEqual(45);
+    expect(parseInt(await page.getByRole('timer').innerText())).toBeGreaterThan(35);
     await fits(page, ['#question-title', '.play-input', '.play-reference', '.play-primary']);
     if (viewport.width === 390) await page.screenshot({ animations:'disabled', path: 'docs/previews/compact-reference.png' });
     for (const [index, value] of (await todaysQuestions()).map(q => q.target).entries()) {

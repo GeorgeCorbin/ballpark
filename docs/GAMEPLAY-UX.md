@@ -2,6 +2,8 @@
 
 Questions, answer reveals, and the final scorecard use a single screen. The homepage and personal statistics retain their normal page layout.
 
+Each new question starts with 35 seconds. A reference adds 10 seconds to its existing deadline, capped at 45 seconds remaining. Existing active deadlines are preserved across updates and refreshes. The server, displayed countdown, progress bar and public rules use the same centralized settings; the urgent clock cue starts at eight seconds.
+
 - During play, a small brand bar replaces the site navigation and footer. The question screen contains the question number, progress diamonds, countdown, numeric guess with units, reference, and submit action. The scoring and server deadlines are unchanged.
 - Reveals show points, the guess and answer, and one short discovery. “Why this answer?” opens a keyboard-accessible native dialog containing the full question, exact numbers, explanation, uncertainty, scoring breakdown, and sources. This optional dialog can scroll.
 - Large values use compact notation on reveals; their accessible labels and the detail dialog retain the complete decimal strings. Input and server scoring do not use abbreviated or rounded values.
