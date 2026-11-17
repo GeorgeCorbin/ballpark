@@ -1,0 +1,23 @@
+.suggestion-trigger{border:0;background:none;padding:0;color:inherit;font:inherit;min-height:44px;cursor:pointer;white-space:nowrap}
+.suggestion-trigger:hover{text-decoration:underline;text-underline-offset:3px}
+.suggestion-inline{text-decoration:underline;text-underline-offset:3px;white-space:normal}
+.suggestion-contact{margin:18px 0;line-height:1.8}
+.suggestion-dialog{width:calc(100% - 32px);max-width:490px;max-height:calc(100dvh - 32px);margin:auto;padding:20px 24px 24px;border:1px solid var(--ink);background:#fbf4df;color:var(--ink);text-align:left;font:14px/1.5 Arial,sans-serif;overflow:auto;overscroll-behavior:contain;box-shadow:4px 4px 0 #263b4b44}
+.suggestion-dialog::backdrop{background:#263b4bbd}
+.suggestion-heading{display:flex;align-items:center;justify-content:space-between;border-bottom:3px double var(--ink);gap:12px;margin-bottom:14px;position:sticky;top:0;z-index:1;background:#fbf4df}
+.suggestion-heading .eyebrow{margin:0;color:#465346}
+.suggestion-heading button{display:grid;place-items:center;background:none;border:0;width:44px;height:44px;padding:0;flex:none}
+.suggestion-dialog h2{font:bold 29px/1.15 Georgia,serif;margin:0 0 8px;letter-spacing:-.6px}
+.suggestion-dialog .suggestion-intro{font:italic 15px/1.5 Georgia,serif;margin:0 0 14px}
+.suggestion-dialog fieldset{display:flex;flex-direction:column;gap:6px;border:0;padding:0;margin:0;min-width:0}
+.suggestion-dialog label{font:700 12px/1.4 'Courier New',monospace;margin-top:4px}
+.suggestion-dialog label span{font-weight:400;color:#465346}
+.suggestion-dialog input,.suggestion-dialog textarea{width:100%;min-height:44px;margin:0 0 6px;padding:10px 12px;border:1px solid #929e91;background:#fff9e8;color:var(--ink);font:16px/1.4 Arial,sans-serif;border-radius:0}
+.suggestion-dialog textarea{resize:vertical;min-height:84px}
+.suggestion-dialog input:focus-visible,.suggestion-dialog textarea:focus-visible{outline:2px solid var(--orange);outline-offset:1px}
+.suggestion-dialog .button{width:100%;min-height:48px;justify-content:space-between;margin-top:14px;padding:14px 16px;font-size:11px}
+.suggestion-error{color:#842d25;font-size:13px;line-height:1.5;margin:6px 0}
+.suggestion-error a{text-decoration:underline;overflow-wrap:anywhere}
+.suggestion-success>svg{color:var(--orange);margin:4px 0 14px}
+.suggestion-success p{margin:12px 0 22px}
+@media(max-width:359px){.suggestion-dialog{padding:16px}.suggestion-dialog h2{font-size:26px}}

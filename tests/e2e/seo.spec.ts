@@ -33,15 +33,15 @@ test('public pages have distinct canonicals and valid structured data in their i
  }
 });
 
-test('question-suggestion link stays reachable in the narrow mobile footer',async({page})=>{
+test('question-suggestion modal stays reachable in the narrow mobile footer',async({page})=>{
  await page.setViewportSize({width:320,height:568});
  // This layout check needs no official game or anonymous player in the database.
  await page.route('**/api/game',route=>route.fulfill({json:{available:false,date:'2026-11-17',serverNow:new Date().toISOString(),nextReset:new Date(Date.now()+86400000).toISOString()}}));
  await page.goto('/');
- const suggestion=page.getByRole('link',{name:'Suggest a question'});
+ const suggestion=page.getByRole('button',{name:'Suggest a question'});
  await suggestion.scrollIntoViewIfNeeded();await expect(suggestion).toBeInViewport();
- const link=new URL((await suggestion.getAttribute('href'))!);
- expect(link.protocol).toBe('mailto:');expect(link.pathname).toBe('info@ballparkit.xyz');
- expect(link.searchParams.get('subject')).toBe('Question suggestion');
+ await suggestion.click();await expect(page.getByRole('dialog',{name:'Got a good question?'})).toBeVisible();
+ await expect(page.getByLabel('Your question')).toBeFocused();
+ await page.keyboard.press('Escape');await expect(suggestion).toBeFocused();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
