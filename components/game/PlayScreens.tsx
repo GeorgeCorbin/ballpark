@@ -1,5 +1,5 @@
 'use client';
-import { useRef } from 'react';
+import { useLayoutEffect, useRef } from 'react';
 import { ArrowRight, Lightbulb, Share2, X } from 'lucide-react';
 import type { GameState } from '@/lib/game/service';
 import { emoji } from '@/lib/game/rules';
@@ -22,6 +22,8 @@ export function QuestionCard({ round, remaining, guess, busy, onGuess, onReferen
   round: Round; remaining: number; guess: string; busy: boolean;
   onGuess: (value: string) => void; onReference: () => void; onSubmit: () => void;
 }) {
+  const input = useRef<HTMLInputElement>(null);
+  useLayoutEffect(() => { input.current?.focus({ preventScroll: true }); }, [round.position]);
   return <section className="play-card play-question" aria-labelledby="question-title">
     <div className="play-round">
       <span className="play-at-bat" aria-label={`Question ${round.position + 1} of 5`}><span>AT BAT</span><b>{String(round.position + 1).padStart(2, '0')}</b><span>/ 05</span></span>
@@ -32,7 +34,7 @@ export function QuestionCard({ round, remaining, guess, busy, onGuess, onReferen
     <h1 id="question-title">{round.question.text}</h1>
     <form className="play-guess-form" onSubmit={e => { e.preventDefault(); onSubmit(); }}>
       <label className="sr-only" htmlFor="guess">Your educated guess</label>
-      <div className="play-input"><span className="play-input-caption" aria-hidden="true">YOUR GUESS</span><input id="guess" inputMode="decimal" autoComplete="off" placeholder="Pencil it in…" value={exact(guess)} aria-describedby="guess-unit" onChange={e => {
+      <div className="play-input"><span className="play-input-caption" aria-hidden="true">YOUR GUESS</span><input ref={input} id="guess" inputMode="decimal" autoComplete="off" placeholder="Pencil it in…" value={exact(guess)} aria-describedby="guess-unit" onChange={e => {
         const value = e.target.value.replaceAll(',', '');
         if (/^\d*(\.\d*)?$/.test(value) && value.length <= 85) onGuess(value);
       }} /><span id="guess-unit" className="play-input-unit">{round.question.unit}</span></div>
@@ -81,6 +83,8 @@ export function AnswerReveal({ round, busy, onNext }: { round: Round; busy: bool
 export function ResultCard({ game, number, streak, reset, copied, onShare, onHome }: {
   game: PlayedGame; number: number; streak: number; reset: string; copied: boolean; onShare: () => void; onHome: () => void;
 }) {
+  const review = useRef<HTMLDialogElement>(null);
+  const canReview = game.completed && game.rounds?.length === 5 && game.rounds.every(r => r.answer);
   const references = game.rounds?.filter(r => r.referenceUsed).length ?? 0;
   return <section className="play-card play-results" aria-labelledby="result-title">
     <p className="play-kicker">Ballpark It #{String(number).padStart(3, '0')} · Final score</p>
@@ -90,6 +94,26 @@ export function ResultCard({ game, number, streak, reset, copied, onShare, onHom
     <p className="play-result-meta">{references} {references === 1 ? 'reference' : 'references'} <span>·</span> {streak} day streak</p>
     <button className="button primary play-primary" onClick={onShare}><Share2 size={18} />{copied ? 'Result shared!' : 'Share your scorecard'}</button>
     <p className="play-reset">Next first pitch in <strong>{reset}</strong></p>
-    <button className="play-details-button" onClick={onHome}>Back to the clubhouse <ArrowRight size={15} /></button>
+    <div className="play-result-actions">
+      {canReview && <button className="play-details-button" onClick={() => review.current?.showModal()}>Review your guesses</button>}
+      <button className="play-details-button" aria-label="Back to the clubhouse" onClick={onHome}>Clubhouse <ArrowRight size={15} /></button>
+    </div>
+    {canReview && <dialog ref={review} className="answer-dialog scorebook-review" aria-labelledby="review-title" onClick={e => { if (e.target === e.currentTarget) review.current?.close(); }}>
+      <div className="review-heading"><div><p className="play-kicker">Ballpark It #{String(number).padStart(3, '0')} · {game.total} / 500</p><h2 id="review-title">Your game, in the books.</h2></div><button aria-label="Close scorebook review" onClick={() => review.current?.close()}><X size={21}/></button></div>
+      <p className="review-intro">All five guesses. Plenty to talk about.</p>
+      {game.rounds!.map((r,i) => {
+        const a = r.answer!;
+        const source = (a.sources as {url:string;description:string}[])[0];
+        return <article className="review-round" key={i} aria-labelledby={`review-question-${i}`}>
+          <div className="review-round-heading"><span>AT BAT {String(i+1).padStart(2,'0')}</span><strong>{r.score} / 100</strong></div>
+          <h3 id={`review-question-${i}`}>{r.question.text}</h3>
+          <dl className="review-comparison"><div><dt>Your guess</dt><dd>{r.guess ? exact(r.guess) : 'No guess'}<small>{r.question.unit}</small></dd></div><div><dt>Answer</dt><dd>{a.displayRange && a.low && a.high ? `${exact(a.low)}–${exact(a.high)}` : exact(a.target)}<small>{r.question.unit}</small></dd></div></dl>
+          <p className="review-source">from {source ? <a href={source.url} target="_blank" rel="noreferrer">{a.source} ↗</a> : a.source}</p>
+          {r.referenceUsed && <p className="review-reference">Reference used · −15 points</p>}
+          <details><summary>Why this answer?</summary><p>{a.explanation}</p>{a.fact && <p>{a.fact}</p>}</details>
+        </article>;
+      })}
+      <button className="button primary play-primary" onClick={() => review.current?.close()}>Back to my scorecard <ArrowRight size={18}/></button>
+    </dialog>}
   </section>;
 }

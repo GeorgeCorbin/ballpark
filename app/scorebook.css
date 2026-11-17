@@ -40,3 +40,6 @@ body{background-color:var(--paper);background-image:url("data:image/svg+xml,%3Cs
 
 /* Clip sideways overflow at the screen edge, not the hero box, so the badge diamond and mascot's hand stay whole. */
 .home-shell{overflow-x:clip}
+
+/* Small printed labels should read like ink, rather than faded decoration. */
+.daily-badge,.badge-number,.scene-caption,.eyebrow,.tomorrow p{color:#465346}

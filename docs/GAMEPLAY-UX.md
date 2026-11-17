@@ -33,3 +33,11 @@ Reveals say “Answer” and display the reported target, or a range only when t
 Editors choose `answerDisplay` (`value` or `range`) and `answerSource` independently from target/scoring bounds. Range presentation requires both boundaries. Seeding updates these two presentation fields for already scheduled questions while preserving their scoring data and recorded results. Full number magnitudes use readable words such as “billion.” Input units retain the original plain side label and thin divider, with solid ink and a modest font increase. The input fills the remaining row; labels keep their natural width and wrap between words. A persistent CSS class keeps identical styling on the detached turning sheet, whose accessibility IDs are removed.
 
 The answer details dialog groups the guess, answer, and source with explicit eight-pixel gaps. Explanation and scoring paragraphs use positive margins and consistent line height. Distance ratios use thousands separators. Browser checks verify paragraph geometry, dialog dismissal, unbroken short units, and matching unit typography before and during page turns on desktop and narrow phones.
+
+## Player feedback refinements
+
+Completed scorecards offer “Review your guesses,” an optional scrollable scorebook with all five questions, exact guesses, reported answers or source ranges, units, publishers, individual scores, and reference deductions. Each entry can expand its explanation. This uses the server's completed rounds, survives reloads, and does not add spoilers to sharing or expose unplayed answers. The main results card stays on one screen.
+
+Each new question focuses its input once with `preventScroll`, without stealing focus during typing or reference use. Mobile browsers may restrict opening the software keyboard automatically after asynchronous navigation; physical iOS/Android checks remain useful. The countdown bar is six pixels thick, the circled timer is larger, and small header labels use darker ink. In the final five seconds the timer turns red with a gentle shadow pulse rather than flashing text. Reduced-motion preferences keep the red cue without animation. Question deadlines and page-turn timing are unchanged.
+
+`docs/previews/feedback-*.png` are rendered mobile previews using controlled sample gameplay; their scores are not real player statistics.
