@@ -12,13 +12,13 @@ Ballpark is deployed at https://54.157.124.40 on `ballpark-prod` in `us-east-1`.
 
 ## Release and rollback
 
-Back up DB, fetch/review code, `npm ci`, `npm run db:migrate`, `npm run build`, then `pm2 reload ballpark --update-env`. Preserve the previous release and build. A rollback can restore code only when compatible with applied migrations; prefer forward fixes to deleting production data. Check health and a real browser after release.
+On `ballpark-prod`, releases, backups and rollback are automated; see [Automatic releases from main](#automatic-releases-from-main) and [Automatic backups and deployment recovery](#automatic-backups-and-deployment-recovery). The manual steps below apply only to a fresh server without that workflow. Back up DB, fetch/review code, `npm ci`, `npm run db:migrate`, `npm run build`, then `pm2 reload ballpark --update-env`. Preserve the previous release and build. A rollback can restore code only when compatible with applied migrations; prefer forward fixes to deleting production data. Check health and a real browser after release.
 
 ## Operations
 
 - `/api/health` checks PostgreSQL and returns 503 if unavailable. Monitor it externally using tools you already operate.
 - `pm2 logs ballpark` contains timestamped Next/server errors. The game handler logs an error message, not guesses or cookies. Configure PM2 log rotation and disk usage alerts. Nginx access logs contain IPs: configure rotation and retention appropriately.
-- Daily `pg_dump --format=custom` to encrypted off-host storage, with short retention locally and longer retention remotely. Test a restore into a separate database. Never log a database password; use a protected `.pgpass` or environment file. Back up `.env` separately with access restricted.
+- Daily `pg_dump --format=custom` to encrypted off-host storage, with short retention locally and longer retention remotely. Test a restore into a separate database. Never log a database password; use a protected `.pgpass` or environment file. Back up `.env` separately with access restricted. On `ballpark-prod`, encrypted local daily and pre-deploy backups with restore checks are already configured (see [Automatic backups and deployment recovery](#automatic-backups-and-deployment-recovery)); copying them off-host is not yet set up.
 - Run `npx tsx scripts/maintenance.ts` daily from this application's directory with its environment loaded. It removes expired rate-limit records and events older than 90 days. Game histories are retained until operator deletion. Do not run cleanup against another application's DB.
 - Each day's challenge is created on that day's first request from approved questions, rotating least-recently-used first. No content is generated. If fewer than five approved questions are usable outside the seven-day window, the day shows a controlled unavailable state and PM2 logs an `Auto-schedule:` warning. Add questions to `content/questions.json` regularly to keep repeats rare.
 - Basic anonymous abuse protection is best-effort. Keep the Next port private; Nginx must overwrite X-Real-IP. Apply infrastructure request limits if abuse emerges.

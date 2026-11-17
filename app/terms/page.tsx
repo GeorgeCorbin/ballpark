@@ -1,3 +1,3 @@
 import Brand from '@/components/Brand';
-export const metadata={title:'Terms — Ballpark It'};
+export const metadata={title:'Terms — Ballpark It',alternates:{canonical:'/terms'}};
 export default function Page(){return <><Brand/><main className="prose"><h1>Play fair.<br/>Stay curious.</h1><p>Ballpark It is a free educational game provided as available. Questions can use approximate values and accepted ranges. Sources and explanations are provided after you answer; they are not professional advice.</p><p>Please do not automate official play, interfere with the service, or attempt unauthorized access. Scores have no monetary value. Anonymous identity makes perfect cheat prevention impossible.</p><p>Availability, questions, and rules may change. External source links belong to their respective owners. Before publishing, the operator should add their legal identity and contact information and review these terms for their jurisdiction.</p></main></>}
