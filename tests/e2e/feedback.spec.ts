@@ -21,10 +21,20 @@ for(const width of [320,390])test(`feedback improvements and review at ${width}p
  });
  await page.goto('/');await page.getByRole('button',{name:'Play today’s game'}).click();
  const input=page.getByLabel('Your educated guess');await expect(input).toBeFocused();
+ await page.evaluate(()=>document.fonts.ready);
  expect(await page.locator('.play-clock-track').evaluate(el=>el.clientHeight)).toBe(6);
  if(width===390)await page.screenshot({animations:'disabled',path:'docs/previews/feedback-question.png'});
  // Keyboard space must still fit after enlarging the clock and progress bar.
+ const boxes=()=>page.locator('.play-card,.play-header,#question-title,.play-timer,.play-input,.play-reference-button,.play-primary').evaluateAll(els=>els.map(el=>el.getBoundingClientRect().toJSON()));
+ const before=await boxes();
+ await page.evaluate(()=>{Object.defineProperty(visualViewport,'height',{configurable:true,get:()=>360});visualViewport!.dispatchEvent(new Event('resize'));});
+ await expect(page.locator('.play-shell')).toHaveCSS('height','360px');
+ expect(await boxes()).toEqual(before);
+ const card=await page.locator('.play-card').evaluate(el=>({bottom:el.getBoundingClientRect().bottom,children:Array.from(el.children).map(c=>({class:c.className,height:c.getBoundingClientRect().height}))}));
+ expect(card.bottom,JSON.stringify(card)).toBeLessThanOrEqual(360);
+ await page.evaluate(()=>{delete (visualViewport as unknown as {height?:number}).height;visualViewport!.dispatchEvent(new Event('resize'));});
  await page.setViewportSize({width,height:360});
+ expect(await boxes()).toEqual(before);
  const bottom=await page.getByRole('button',{name:'Lock in guess'}).evaluate(el=>el.getBoundingClientRect().bottom);
  expect(bottom).toBeLessThanOrEqual(360);
  await page.setViewportSize({width,height:width===320?568:844});
