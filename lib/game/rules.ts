@@ -2,7 +2,7 @@ import Decimal from 'decimal.js';
 import { challengeDate } from './calendar';
 export { challengeDate, nextReset } from './calendar';
 Decimal.set({ precision: 100 });
-export const RULES = { questions:5, seconds:25, penalty:15, bonus:10, cap:35 } as const;
+export const RULES = { questions:5, seconds:35, penalty:15, bonus:10, cap:45 } as const;
 export function numeric(value: unknown): string | null {
  if(typeof value !== 'string' || value.length>100 || !/^\d+(\.\d+)?$/.test(value)) return null;
  try {const n=new Decimal(value);return n.isFinite() && n.gt(0) && n.lte('1e80') ? n.toFixed():null;}catch{return null;}

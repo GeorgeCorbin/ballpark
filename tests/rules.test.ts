@@ -9,8 +9,9 @@ describe('ratio scoring',()=>{
  it('has consistent emoji thresholds',()=>expect([100,99,75,74,40,39,15,14,0].map(emoji)).toEqual(['🎯','🟩','🟩','🟨','🟨','🟧','🟧','🟥','🟥']));
 });
 describe('clock and daily dates',()=>{
- it('adds ten seconds without resetting deadline',()=>expect(referenceDeadline(25000,10000)).toBe(35000));
- it('caps at 35 remaining',()=>expect(referenceDeadline(40000,10000)).toBe(45000));
+ it('adds ten seconds without resetting deadline',()=>expect(referenceDeadline(35000,0)).toBe(45000));
+ it('caps at 45 remaining',()=>expect(referenceDeadline(60000,10000)).toBe(55000));
+ it('adds ten seconds to a partially elapsed round rather than resetting it',()=>expect(referenceDeadline(35000,25000)).toBe(45000));
  it('uses the shared calendar rather than the machine time zone',()=>{expect(challengeDate(new Date('2026-11-13T00:00:00Z'),'UTC')).toBe('2026-11-13');expect(challengeDate(new Date('2026-11-13T03:59:59Z'),'America/Los_Angeles')).toBe('2026-11-12');});
  it('tracks completion streaks and breaks missed days',()=>{expect(streak(['2026-11-10','2026-11-11','2026-11-12'],'2026-11-13')).toEqual({current:3,longest:3});expect(streak(['2026-11-10','2026-11-11'],'2026-11-13')).toEqual({current:0,longest:2});});
 });

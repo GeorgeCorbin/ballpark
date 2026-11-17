@@ -56,6 +56,8 @@ def verify_public_game(ssh,ip,test_secret=""):
             return
         if not state.get('game'):raise RuntimeError('Available challenge did not create an official game')
         first=state['game']['rounds'][0]
+        initial_seconds=(datetime.fromisoformat(first['deadline'].replace('Z','+00:00'))-datetime.fromisoformat(state['serverNow'].replace('Z','+00:00'))).total_seconds()
+        print('Verified initial question timer: '+str(initial_seconds)+' seconds',flush=True)
         if first.get('answer') is not None:raise RuntimeError('An active round exposed its answer')
         if action('load')['game']['rounds'][0]['deadline']!=first['deadline']:raise RuntimeError('Reload changed the active deadline')
         hinted=action('reference',0)['game']['rounds'][0]

@@ -2,7 +2,7 @@
 import { useLayoutEffect, useRef } from 'react';
 import { ArrowRight, Lightbulb, Share2, X } from 'lucide-react';
 import type { GameState } from '@/lib/game/service';
-import { emoji } from '@/lib/game/rules';
+import { emoji, RULES } from '@/lib/game/rules';
 
 type Available = Extract<GameState, { available: true }>;
 type PlayedGame = NonNullable<Available['game']>;
@@ -30,7 +30,7 @@ export function QuestionCard({ round, remaining, guess, busy, onGuess, onReferen
       <span className="play-diamonds" aria-hidden="true">{[0, 1, 2, 3, 4].map(i => <i key={i} className={i === round.position ? 'current' : i < round.position ? 'done' : ''} />)}</span>
       <span className={`play-timer ${remaining <= 8 ? 'urgent' : ''}`} role="timer" aria-label={`${Math.ceil(remaining)} seconds remaining`}>{Math.ceil(remaining)}<small>s</small></span>
     </div>
-    <div className="play-clock-track" aria-hidden="true"><div style={{ width: `${Math.min(100, remaining / (round.referenceUsed ? 35 : 25) * 100)}%` }} /></div>
+    <div className="play-clock-track" aria-hidden="true"><div style={{ width: `${Math.min(100, remaining / (round.referenceUsed ? RULES.cap : RULES.seconds) * 100)}%` }} /></div>
     <h1 id="question-title">{round.question.text}</h1>
     <form className="play-guess-form" onSubmit={e => { e.preventDefault(); onSubmit(); }}>
       <label className="sr-only" htmlFor="guess">Your educated guess</label>

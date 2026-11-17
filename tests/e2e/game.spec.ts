@@ -34,6 +34,6 @@ test('timeout automatically submits the saved answer and refresh preserves a run
  const before=await page.locator('[role="timer"]').innerText();
  await page.reload();await expect(page.getByLabel('Your educated guess')).toHaveValue(first.target.replace(/\B(?=(\d{3})+(?!\d))/g,','));
  const restored=await page.locator('[role="timer"]').innerText();expect(parseInt(restored)).toBeLessThanOrEqual(parseInt(before));
- await expect(page.locator('.reveal-score')).toContainText('+100',{timeout:28000});
+ await expect(page.locator('.reveal-score')).toContainText('+100',{timeout:38000});
  await expect(page.getByRole('button',{name:'Next question'})).toBeVisible();
 });
