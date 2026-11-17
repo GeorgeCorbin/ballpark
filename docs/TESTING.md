@@ -30,8 +30,9 @@ This is server and business-logic coverage, not a claim of whole-application or 
 - Complete five-question browser games, refresh recovery, automatic timeouts, compact layouts, WCAG checks, spoiler-free native/clipboard sharing, and live homepage rollover.
 - Unchanged question/control geometry on focus, visual viewport resizing and panning, layout viewport resizing, and keyboard dismissal at three mobile widths; longest reviewed question/reference at 320×360 and 375×360.
 - Visible page-turn geometry at multiple frames and uninterrupted answering during slowed playback; homepage animation triggered once on entering view, finite playback, no horizontal overflow, and reduced-motion support.
+- Post-game review against real saved rounds, including all five questions, exact guesses, and reference deductions. Controlled browser fixtures also check source ranges versus reported values, focus on each new question, keyboard-sized controls, the six-pixel bar, reduced-motion timer cues, review accessibility and dismissal, and reopening after refresh.
 
-Mocks isolate browser APIs, Next's request cookie store, and one deliberate database-outage test. Database transaction and scheduling tests use PostgreSQL rather than mocked Prisma outcomes. Fixtures are explicitly unpublished test content and are cleaned up after each suite.
+Mocks isolate browser APIs, Next's request cookie store, and one deliberate database-outage test. The feedback preview suite also uses controlled API responses to exercise known large values, ranges and urgent timer states; the complete-game suite verifies the review against real saved rounds. Database transaction and scheduling tests use PostgreSQL rather than mocked Prisma outcomes. Database fixtures are explicitly unpublished test content and are cleaned up after each suite.
 
 Line counts are coarse in this repository's compact source files. The separate per-file branch gate helps catch missing decision paths; a high percentage is not proof of correctness or an excuse to add tests with no useful assertions.
 

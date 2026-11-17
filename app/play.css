@@ -168,3 +168,40 @@
  .play-answer-source{font-size:12px}
 }
 @media(max-width:359px){.play-question .play-input .play-input-unit{font-size:11px;min-width:0}.play-comparison strong{font-size:25px}.play-answer-source{font-size:11px}}
+
+/* Legible scorebook labels and a clock that stays put as it counts down. */
+.play-header>span,.play-kicker,.play-at-bat,.play-input .play-input-caption,.play-score-row small,.play-reset{color:#465346}
+.play-input .play-input-caption{font-weight:700}
+.play-question .play-clock-track{height:6px;margin-top:-8px;background:#263b4b24;border-radius:1px}
+.play-question .play-round{min-height:37px}
+.play-question .play-timer{font-size:35px;min-width:69px;font-variant-numeric:tabular-nums}
+.play-timer small{font-weight:700;color:inherit}
+.play-timer.urgent{color:#9b3028}
+.play-timer.urgent:before{background:#a63e3212;border-width:2px}
+@media(prefers-reduced-motion:no-preference){.play-timer.urgent:before{animation:clock-pencil-pulse 1s ease-in-out infinite}}
+@keyframes clock-pencil-pulse{0%,100%{box-shadow:0 0 0 0 #a63e3200}50%{box-shadow:0 0 0 4px #a63e3233}}
+@media(max-width:760px){.play-question .play-timer{font-size:31px;min-width:65px;padding-block:1px}.play-question,.play-question .play-guess-form{gap:6px}.play-question .play-clock-track{margin-top:-6px}.play-question .play-input-caption{font-size:8px}.play-header>span{font-weight:700}}
+/* Keep two optional actions on one row; the scorecard itself never scrolls. */
+.play-result-actions{display:flex;align-items:center;justify-content:center;gap:14px}
+.play-result-actions .play-details-button{font-size:12px;padding:8px 2px}
+.scorebook-review{text-align:left;max-width:600px;padding:20px}
+.review-heading{position:sticky;top:-20px;z-index:1;display:flex;align-items:flex-start;gap:10px;justify-content:space-between;background:#fbf4df;border-bottom:3px double var(--ink);padding:12px 0 10px}
+.scorebook-review .review-heading h2{font-size:25px;margin:8px 0 0}
+.scorebook-review .review-heading .play-kicker{font:10px/1.5 'Courier New',monospace;letter-spacing:.7px}
+.review-heading button{display:grid;place-items:center;flex:none;width:44px;height:44px;border:0;background:none}
+.scorebook-review .review-intro{font:italic 15px Georgia,serif;margin:16px 0}
+.review-round{padding:18px 0;border-top:1px solid #929e9188}
+.review-round-heading{display:flex;align-items:center;justify-content:space-between;font:10px 'Courier New',monospace;letter-spacing:.5px}
+.review-round-heading strong{color:var(--orange);font-size:13px}
+.scorebook-review .review-round h3{font:700 19px/1.3 Georgia,serif;margin:12px 0 16px}
+.review-comparison{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:0;background:#eee7ce66;padding:12px}
+.review-comparison>div+div{border-left:1px solid #929e9188;padding-left:12px}
+.review-comparison dt{font:10px 'Courier New',monospace;margin-bottom:6px}
+.review-comparison dd{font:700 24px/1.15 var(--font-pencil),cursive;margin:0;overflow-wrap:anywhere}
+.review-comparison small{display:block;font:700 11px/1.4 'Courier New',monospace;margin-top:6px}
+.scorebook-review .review-source{font:12px/1.5 Georgia,serif;margin:10px 0}
+.scorebook-review .review-source a{display:inline;font:inherit;padding:0}
+.scorebook-review .review-reference{font:10px 'Courier New',monospace;margin:8px 0}
+.review-round details{margin:8px 0 0;color:var(--ink)}
+.review-round summary{padding:10px 0;min-height:44px;font-size:12px}
+.scorebook-review .play-primary{width:100%;justify-content:space-between;margin-top:16px}
