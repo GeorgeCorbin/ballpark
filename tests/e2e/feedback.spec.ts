@@ -58,9 +58,9 @@ for(const width of [320,390])test(`feedback improvements and review at ${width}p
  await page.keyboard.press('Escape');await expect(dialog).not.toBeVisible();await expect(review).toBeFocused();
  await page.reload();await page.getByRole('button',{name:'See today’s results'}).click();await page.getByRole('button',{name:'Review your guesses'}).click();await expect(dialog.locator('.review-round')).toHaveCount(5);
 });
-for(const reduced of [false,true])test(`last five seconds use a restrained clock cue${reduced?' without motion':''}`,async({page})=>{
+for(const reduced of [false,true])test(`last eight seconds use a restrained clock cue${reduced?' without motion':''}`,async({page})=>{
  await page.emulateMedia({reducedMotion:reduced?'reduce':'no-preference'});await page.setViewportSize({width:390,height:844});
- const round=roundFor(0,4.8);
+ const round=roundFor(0,7.8);
  await page.route('**/api/game',route=>route.fulfill({json:{available:true,date:'2026-11-17',nextReset:new Date(Date.now()+86400000).toISOString(),serverNow:new Date().toISOString(),challenge:{id:'preview',number:53},stats:{games:0,current:0,best:0,history:[]},game:{completed:false,total:0,rounds:[round]}}}));
  await page.goto('/');await expect(page.getByRole('timer')).toHaveClass(/urgent/);
  expect(await page.getByRole('timer').evaluate(el=>getComputedStyle(el,'::before').animationName)).toBe(reduced?'none':'clock-pencil-pulse');

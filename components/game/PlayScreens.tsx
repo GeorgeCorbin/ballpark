@@ -28,7 +28,7 @@ export function QuestionCard({ round, remaining, guess, busy, onGuess, onReferen
     <div className="play-round">
       <span className="play-at-bat" aria-label={`Question ${round.position + 1} of 5`}><span>AT BAT</span><b>{String(round.position + 1).padStart(2, '0')}</b><span>/ 05</span></span>
       <span className="play-diamonds" aria-hidden="true">{[0, 1, 2, 3, 4].map(i => <i key={i} className={i === round.position ? 'current' : i < round.position ? 'done' : ''} />)}</span>
-      <span className={`play-timer ${remaining <= 5 ? 'urgent' : ''}`} role="timer" aria-label={`${Math.ceil(remaining)} seconds remaining`}>{Math.ceil(remaining)}<small>s</small></span>
+      <span className={`play-timer ${remaining <= 8 ? 'urgent' : ''}`} role="timer" aria-label={`${Math.ceil(remaining)} seconds remaining`}>{Math.ceil(remaining)}<small>s</small></span>
     </div>
     <div className="play-clock-track" aria-hidden="true"><div style={{ width: `${Math.min(100, remaining / (round.referenceUsed ? 35 : 25) * 100)}%` }} /></div>
     <h1 id="question-title">{round.question.text}</h1>
