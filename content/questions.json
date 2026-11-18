@@ -992,6 +992,520 @@
       "status": "approved",
       "answerSource": "Rockefeller Center",
       "answerDisplay": "value"
+    },
+    {
+      "id": "q-newborn-bones",
+      "text": "About how many bones does a newborn baby have?",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "bones",
+      "target": "300",
+      "low": "280",
+      "high": "320",
+      "reference": "An adult skeleton usually has 206 bones.",
+      "explanation": "NIAMS puts the newborn count at about 300. Many bones join together as a child grows, leaving the usual adult total of 206. The newborn figure is approximate.",
+      "fact": "The marrow inside some bones makes new blood cells.",
+      "sources": [
+        {
+          "url": "https://www.niams.nih.gov/health-topics/educational-resources/health-lesson-learning-about-bones",
+          "description": "NIAMS: about 300 bones at birth, many later fuse into 206 adult bones; marrow produces blood cells."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "National Institutes of Health",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-newborn-taste-buds",
+      "text": "About how many taste buds does a newborn have?",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "unit": "taste buds",
+      "target": "10000",
+      "low": "9000",
+      "high": "11000",
+      "reference": "Many taste buds sit inside the tiny bumps on your tongue.",
+      "explanation": "NIDCD estimates about 10,000 taste buds at birth. This question asks about newborns rather than an adult count, which can change with age.",
+      "fact": "Taste buds also occur on the roof of your mouth and along your throat.",
+      "sources": [
+        {
+          "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+          "description": "NIDCD: about 10,000 taste buds at birth; buds occur in tongue bumps, the roof of the mouth and throat lining."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "National Institutes of Health",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-adult-blood-volume",
+      "text": "About how many liters of blood does an average adult have?",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "liters",
+      "target": "5",
+      "low": "4.5",
+      "high": "5.5",
+      "reference": "A standard NHS blood donation is nearly half a liter.",
+      "explanation": "Cleveland Clinic gives about 5 liters as the average adult blood volume. This is a general estimate, not a fixed amount for every body size.",
+      "fact": "The liquid part of blood, plasma, is more than 90% water.",
+      "sources": [
+        {
+          "url": "https://my.clevelandclinic.org/health/diagnostics/16793-blood-volume-testing",
+          "description": "Cleveland Clinic: average adult blood volume about 5 liters; plasma is over 90% water."
+        },
+        {
+          "url": "https://www.blood.co.uk/the-donation-process/after-your-donation/",
+          "description": "NHS Blood and Transplant: a whole-blood donation takes 470 ml, rounded in the reference to nearly half a liter."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Cleveland Clinic",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-blink-rate",
+      "text": "About how many times a minute do people usually blink?",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "blinks",
+      "target": "17.5",
+      "low": "15",
+      "high": "20",
+      "reference": "Babies blink only about twice a minute.",
+      "explanation": "The National Eye Institute gives an average rate of about 15–20 blinks a minute. Blinking varies with what you are doing, so we use that reported interval.",
+      "fact": "Every blink spreads tears across your eyes to keep them moist and clean.",
+      "sources": [
+        {
+          "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/visual-system",
+          "description": "National Eye Institute: average blinking rate about 15–20 times per minute."
+        },
+        {
+          "url": "https://aapos.org/browse/glossary/entry?GlossaryKey=97c46441-5775-46c6-a7a0-071cb00f1d62",
+          "description": "AAPOS: babies blink about twice per minute; blinking spreads tears and prevents dryness. Its adult estimate differs slightly from NEI, illustrating variation."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "National Eye Institute",
+      "answerDisplay": "range"
+    },
+    {
+      "id": "q-quarter-ridges",
+      "text": "How many ridges are on the edge of a U.S. quarter?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "ridges",
+      "target": "119",
+      "reference": "A quarter is just under an inch across.",
+      "explanation": "The U.S. Mint lists 119 reeds on a circulating quarter. Reeds are the little ridges around its edge.",
+      "fact": "Despite its silvery appearance, a circulating quarter is mostly copper.",
+      "sources": [
+        {
+          "url": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/quarter",
+          "description": "U.S. Mint: circulating quarter has 119 reeds, diameter 0.955 inches and composition 8.33% nickel with the balance copper."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "U.S. Mint",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-bath-water",
+      "text": "Up to how many gallons can a bath use, according to the EPA?",
+      "category": "Everyday Life",
+      "difficulty": "easy",
+      "unit": "gallons",
+      "target": "70",
+      "low": "65",
+      "high": "75",
+      "reference": "The EPA puts a shower at about 10–25 gallons.",
+      "explanation": "EPA WaterSense says a bath can use up to 70 gallons. That is its upper estimate for a bath, not the capacity of every bathtub.",
+      "fact": "The EPA suggests plugging the drain before you start filling the tub.",
+      "sources": [
+        {
+          "url": "https://www.epa.gov/watersense/watersense-kids",
+          "description": "EPA WaterSense: a shower uses 10–25 gallons, a bath up to 70; plug the drain immediately and adjust temperature while filling."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "U.S. Environmental Protection Agency",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-great-pyramid-blocks",
+      "text": "About how many stone blocks make up the Great Pyramid of Giza?",
+      "category": "History",
+      "difficulty": "hard",
+      "unit": "stone blocks",
+      "target": "2300000",
+      "low": "2200000",
+      "high": "2400000",
+      "reference": "Individual blocks weigh several tons.",
+      "explanation": "The Egypt Exploration Society describes about 2.3 million stone blocks in the Great Pyramid. It is a construction estimate, not a modern block-by-block inventory.",
+      "fact": "Its outer surface was once covered in smooth, polished white limestone.",
+      "sources": [
+        {
+          "url": "https://www.ees.ac.uk/resource/who-built-the-egyptian-pyramids.html",
+          "description": "Egypt Exploration Society: 2.3 million blocks, weights described as 2.5–15 tons; white limestone casing was cut and polished smooth."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Egypt Exploration Society",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-wright-first-flight",
+      "text": "About how many seconds did the Wrights' first powered flight last?",
+      "category": "History",
+      "difficulty": "easy",
+      "unit": "seconds",
+      "target": "12",
+      "low": "11",
+      "high": "13",
+      "reference": "That first flight covered just 120 feet.",
+      "explanation": "The National Park Service records the first powered flight at about 12 seconds on December 17, 1903. It was a brief hop, rather than a long journey.",
+      "fact": "Their fourth flight that day stayed aloft for 59 seconds.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/places/3-four-powered-flights.htm",
+          "description": "NPS: first powered flight on December 17, 1903 lasted 12 seconds and covered 120 feet; fourth flight lasted 59 seconds."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-milk-for-cheese",
+      "text": "About how many pounds of milk make one pound of cheese?",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "pounds of milk",
+      "target": "10",
+      "low": "9",
+      "high": "11",
+      "reference": "Cheesemaking drains away a liquid called whey.",
+      "explanation": "The American Farm Bureau Foundation for Agriculture gives about 10 pounds of whole milk for one pound of cheese. The yield depends on the kind of cheese.",
+      "fact": "Mild cheddar may age for just 2–3 months, while extra sharp can age a year.",
+      "sources": [
+        {
+          "url": "https://www.agfoundation.org/news/how-is-cheese-made",
+          "description": "Foundation: about 10 pounds of whole milk per pound of cheese; curds separate from liquid whey; mild cheddar ages 2–3 months, extra sharp up to a year."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "American Farm Bureau Foundation for Agriculture",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-maple-sap",
+      "text": "On average, how many gallons of sap make a gallon of maple syrup?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "gallons of sap",
+      "target": "40",
+      "low": "35",
+      "high": "45",
+      "reference": "Sap is mostly water; boiling it makes it thicker.",
+      "explanation": "The Vermont Maple Sugar Makers' Association gives an average of 40 gallons of sap per gallon of syrup. Actual batches vary widely, so this asks for the average.",
+      "fact": "Maple sap usually flows when freezing nights are followed by warmer days.",
+      "sources": [
+        {
+          "url": "https://vermontmaple.org/learn/how-its-made",
+          "description": "Association: average 40 gallons of sap per gallon of syrup, actual batches 20–100; sap mostly water, boiled down; freezing/thawing cycles cause sap flow."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Vermont Maple Sugar Makers' Association",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-strawberry-seeds",
+      "text": "About how many seeds does an average strawberry have?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "seeds",
+      "target": "200",
+      "low": "180",
+      "high": "220",
+      "reference": "Each outside speck holds a single seed.",
+      "explanation": "Kansas State University gives an average of 200 seeds per strawberry. Size and variety vary, so it is an estimate rather than an exact count for every berry.",
+      "fact": "The red part is swollen flower tissue; the little outside specks are the fruits.",
+      "sources": [
+        {
+          "url": "https://www.k-state.edu/news/you-asked-it/articles/2024/04/its-strawberry-season.html",
+          "description": "Kansas State University: an average strawberry has 200 seeds."
+        },
+        {
+          "url": "https://news.ncsu.edu/2016/05/strawberry-seeds-2016/",
+          "description": "NC State horticultural scientist: outside specks are dry fruits containing one seed each; red flesh is swollen receptacle tissue connecting flower to stem."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Kansas State University",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-cocoa-beans-chocolate",
+      "text": "About how many cocoa beans go into one pound of chocolate?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "cocoa beans",
+      "target": "400",
+      "low": "350",
+      "high": "450",
+      "reference": "A cacao pod can hold a few dozen beans.",
+      "explanation": "The Rainforest Alliance uses around 400 cocoa beans per pound of chocolate as a rule of thumb. Beans and recipes differ, so treat this as an approximate benchmark.",
+      "fact": "Cacao pods grow directly from the tree's trunk.",
+      "sources": [
+        {
+          "url": "https://www.rainforest-alliance.org/resource-item/chocolate-from-bean-to-bar/",
+          "description": "Rainforest Alliance: around 400 beans per pound of chocolate; pods hold tens of beans (page gives 20–60 and 20–40); pods grow directly from the trunk."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Rainforest Alliance",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-pro-v1-dimples-2025",
+      "text": "How many dimples are on a 2025 Titleist Pro V1 golf ball?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "dimples",
+      "target": "388",
+      "reference": "A regulation golf ball is at least 1.68 inches across.",
+      "explanation": "Titleist lists 388 dimples for the 2025 Pro V1. Dimple counts differ between golf ball designs, so the model and year matter.",
+      "fact": "Titleist designs the dimple pattern to shape the ball's flight.",
+      "sources": [
+        {
+          "url": "https://mediacenter.titleist.com/en-AU/245775-titleist-introduces-new-pro-v1-and-pro-v1x-golf-balls/",
+          "description": "Titleist 2025 launch: Pro V1 has a spherically tiled 388-dimple design for distance and consistent flight."
+        },
+        {
+          "url": "https://www.usga.org/equipment-standards/equipment-rules-2019/equipment-rules/part-4-rule-4.html",
+          "description": "USGA equipment rules: minimum golf ball diameter is 1.680 inches."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Titleist",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-badminton-shuttle-feathers",
+      "text": "How many feathers are in a regulation feather badminton shuttle?",
+      "category": "Sports",
+      "difficulty": "easy",
+      "unit": "feathers",
+      "target": "16",
+      "reference": "The feathers fan out from a small, rounded cork base.",
+      "explanation": "The Badminton World Federation specifies 16 feathers fixed in the base of a feathered shuttle. Synthetic shuttles are covered by separate rules.",
+      "fact": "The rules even specify that the feathers must be tied firmly together.",
+      "sources": [
+        {
+          "url": "https://badminton.dk/wp-content/uploads/2024/12/Section-4.1-Laws-of-Badminton-12-December-2024-V5.0-.pdf",
+          "description": "BWF Laws, hosted by Badminton Denmark: 2.1.1 natural feathered shuttle with cork base; 2.2.1 specifies 16 feathers; 2.2.4 feathers fastened firmly with thread or suitable material; base rounded."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Badminton World Federation",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-telstar-panels-1970",
+      "text": "How many panels were on the classic 1970 Telstar soccer ball?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "panels",
+      "target": "32",
+      "reference": "Picture the familiar black pentagons and white hexagons.",
+      "explanation": "Adidas lists 32 panels for the original 1970 Telstar: 12 black pentagons and 20 white hexagons. This is the classic design, not a later Telstar model.",
+      "fact": "Its black-and-white design helped the ball stand out on black-and-white TV.",
+      "sources": [
+        {
+          "url": "https://news.adidas.com/timeline/how-adidas-has-shaped-the-history-of-world-cup-balls-from-1970-to-the-present-day/s/012334d5-aee6-4153-a1dd-0fb0085c14a5",
+          "description": "Adidas history, 1970 Telstar section: 32 panels, 12 black pentagons and 20 white hexagons; design chosen for visibility on black-and-white television."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Adidas",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-jenga-blocks",
+      "text": "How many wooden blocks start a standard game of Jenga?",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "blocks",
+      "target": "54",
+      "reference": "Each complete layer starts with three blocks.",
+      "explanation": "Hasbro's classic Jenga instructions list 54 wooden blocks. Giant and other special editions can differ, so this asks about the standard game.",
+      "fact": "You may switch hands during a turn, but only use one at a time.",
+      "sources": [
+        {
+          "url": "https://www.hasbro.com/common/instruct/jenga.pdf",
+          "description": "Hasbro classic Jenga instructions: 54 hardwood blocks; layers of three; use one hand only, but switching hands is allowed."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Hasbro",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-monopoly-starting-money",
+      "text": "How many dollars does each player start with in classic Monopoly?",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "game dollars",
+      "target": "1500",
+      "reference": "Passing GO normally earns you $200.",
+      "explanation": "Hasbro's classic Monopoly rules start each player with $1,500 in game money. Special editions and house rules may use different setups.",
+      "fact": "If the bank runs out of cash, the rules let the banker make more on ordinary paper.",
+      "sources": [
+        {
+          "url": "https://www.hasbro.com/common/instruct/Monopoly.pdf",
+          "description": "Hasbro classic Monopoly instructions: each player gets $1,500; passing or landing on GO pays $200; bank never goes broke and may issue money on ordinary paper."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Hasbro",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-up-liftoff-balloons",
+      "text": "In Up, how many balloons appear as Carl's house first lifts off?",
+      "category": "Pop Culture",
+      "difficulty": "hard",
+      "unit": "balloons",
+      "target": "20622",
+      "reference": "Carl takes his whole house on a trip to South America.",
+      "explanation": "Disney gives 20,622 balloons for the liftoff scene in Up, versus 10,297 in floating scenes. These are animation counts, not a claim about real-world lifting power.",
+      "fact": "Pixar brought ostriches to the studio while designing Kevin, the bird.",
+      "sources": [
+        {
+          "url": "https://www.disney.ph/article-10-things-you-may-have-missed-about-disney-and-pixars-up",
+          "description": "Disney: 20,622 balloons when the house lifted off and 10,297 for floating scenes; ostriches brought to Pixar grounds as inspiration for Kevin."
+        },
+        {
+          "url": "https://www.pixar.com/upfilm",
+          "description": "Pixar film synopsis: Carl uses balloons to fly his house toward South America."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Disney",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-bamboo-growth",
+      "text": "About how many inches can the fastest-growing bamboo gain in a day?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "inches",
+      "target": "35",
+      "low": "35",
+      "high": "36",
+      "reference": "Bamboo belongs to the grass family, despite its woody stems.",
+      "explanation": "Guinness World Records reports up to 91 cm, roughly 35–36 inches, in a day for certain bamboo species. That is a peak growth rate, not what every bamboo does.",
+      "fact": "Kew once supplied bamboo to feed the pandas at London Zoo.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/fastest-growing-plant",
+          "description": "Guinness: certain bamboo species have grown up to 91 cm per day, rounded on its page to 35 inches; 91 cm is about 35.8 inches."
+        },
+        {
+          "url": "https://www.kew.org/read-and-watch/bamboo-kew-pandas",
+          "description": "Royal Botanic Gardens, Kew: bamboo is woody grass; Kew supplied bamboo canes to London Zoo when pandas were housed there in the 1970s and 1980s."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-danube-countries",
+      "text": "How many countries does the Danube flow through or border?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "countries",
+      "target": "10",
+      "reference": "Count the main river, which crosses much of central Europe.",
+      "explanation": "The International Commission for the Protection of the Danube River counts ten countries along the main river. Its wider drainage basin is a different, larger area.",
+      "fact": "Include its tributaries, and the full river basin reaches 19 countries.",
+      "sources": [
+        {
+          "url": "https://www.icpdr.org/danube-basin/danube-river-basin/danube-river-basin-overview-map",
+          "description": "ICPDR overview map: main river flows through ten countries, while its full basin and tributaries cover nine more. Count includes river-border countries; geography is central/southeastern Europe."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "International Commission for the Protection of the Danube River",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-burj-khalifa-glass",
+      "text": "About how many glass panels cover Dubai's Burj Khalifa?",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "unit": "glass panels",
+      "target": "26000",
+      "low": "25000",
+      "high": "27000",
+      "reference": "Cleaning its entire exterior normally takes 3–4 months.",
+      "explanation": "Burj Khalifa's official construction account says close to 26,000 glass panels were used in its exterior cladding. The published total is rounded.",
+      "fact": "Each panel was individually cut by hand.",
+      "sources": [
+        {
+          "url": "https://www.burjkhalifa.ae/the-tower/structures/",
+          "description": "Official Burj Khalifa: close to 26,000 exterior glass panels, each individually hand-cut; entire exterior normally takes three to four months to clean."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Burj Khalifa",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-sydney-bridge-paint",
+      "text": "How many liters of paint gave Sydney Harbour Bridge its first 3 coats?",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "unit": "liters",
+      "target": "272000",
+      "low": "260000",
+      "high": "280000",
+      "reference": "The bridge is built with more than six million rivets.",
+      "explanation": "The New South Wales government lists 272,000 liters for the bridge's initial three coats. This is the original painting job, not a yearly maintenance total.",
+      "fact": "The bridge opened in 1932, and repainting it remains an ongoing job.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/ministerial-releases/four-shades-of-grey-painting-blitz-on-sydney-harbour-bridge-ahead-of-100th-anniversary",
+          "description": "NSW Government: 272,000 liters for initial three paint coats, more than six million hand-driven rivets; opened March 19, 1932; ongoing repainting program."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "New South Wales Government",
+      "answerDisplay": "value"
     }
   ]
 }

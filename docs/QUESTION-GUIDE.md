@@ -49,19 +49,19 @@ Keep the bank spread across categories. The scheduler tries to give each day fiv
 | Category | Current count | Good topics |
 | --- | --- | --- |
 | Animals | 9 | Speed, size, sleep, lifespan, odd anatomy |
-| Landmarks | 8 | Famous buildings, monuments, bridges |
-| Sports | 6 | Baseball first (it's the game's theme), then other big sports and events |
-| Food | 6 | Snacks, fast food, food records, what a country eats |
-| Nature | 5 | Weather, geysers, trees, oceans, mountains |
-| Pop Culture | 5 | Toys, awards, holidays, famous objects |
+| Landmarks | 10 | Famous buildings, monuments, bridges |
+| Sports | 9 | Baseball first (it's the game's theme), then other big sports and events |
+| Food | 10 | Snacks, fast food, food records, what a country eats |
+| Nature | 7 | Weather, geysers, trees, oceans, mountains |
+| Pop Culture | 8 | Toys, awards, holidays, famous objects |
 | Space | 4 | Planets, the Sun, the Space Station. Keep it visual, not technical |
-| Everyday Life | 3 | Money, home, daily habits |
-| History | 2 | Famous objects and art from the past |
-| Human Body | 2 | Heartbeats, hair, sleep, senses |
+| Everyday Life | 5 | Money, home, daily habits |
+| History | 4 | Famous objects and art from the past |
+| Human Body | 6 | Heartbeats, hair, sleep, senses |
 
-Counts are from the first 50 questions (2026-11-14). The thinnest categories (History, Human Body, Everyday Life) should get new questions first.
+Counts reflect the 72-question bank after the 2026-11-17 additions. History, Space and Everyday Life are now the thinnest categories; favor accessible questions there when expanding the bank.
 
-Difficulty is currently 15 easy, 26 medium and 9 hard. Each day's five are shown easy to hard, so keep enough easy questions for a friendly opener. Aim for roughly a third easy, half medium and the rest hard.
+Difficulty is currently 24 easy, 34 medium and 14 hard. Each day's five are shown easy to hard, so keep enough easy questions for a friendly opener. Aim for roughly a third easy, half medium and the rest hard.
 
 ## Good vs. bad
 
@@ -154,6 +154,6 @@ To fix a question that has already been played, don't edit it: scores depend on 
 
 ## Keeping the bank fresh
 
-- At five a day, 50 questions last 10 days before the first repeat. Adding even five a week keeps repeats rare.
+- At five a day, 72 questions provide more than 14 lineups' worth of content. Actual repeat timing depends on category balancing and prior scheduling. Adding even five a week keeps repeats rare.
 - Some answers change: contest records, yearly production figures, Old Faithful's interval, the Times Square Ball and Federal Reserve bill lifespans. Re-check them about once a year.
 - When adding questions, start with the thinnest categories.

@@ -13,7 +13,7 @@ See the [question writing guide](QUESTION-GUIDE.md) for question types, categori
    - `status: "approved"` questions in the file are published automatically; drafts and `review` items are not.
 3. Each day, `lib/game/schedule.ts` fills any unscheduled date from the published pool. It picks never-used questions first, then the least recently used, one per category where possible, ordered easy to hard, and never reuses a question within seven days. Admin scheduling still works and takes precedence for any date it fills first.
 
-At five questions a day, 50 questions cover 10 days before the first reuse. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
+At five questions a day, the 72-question bank contains more than 14 lineups' worth of content. Category balancing and prior scheduling affect when an individual question repeats. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
 
 ## Writing questions (summary)
 
@@ -30,8 +30,10 @@ The goal is light-hearted, logical and interesting. A player should be able to m
 
 Research the exact interpretation first. Use credible primary sources (official sites, government agencies, the organization that owns the fact). Record what each source says in its description, not just the URL. Every number in the reference, explanation and fact must be backed by a listed source. Use a sensible accepted range for estimates, and make sure the target lies inside it. Set `verifiedAt` to the date you checked the sources. It must not be in the future.
 
-The 50 current questions were checked against the listed sources on 2026-11-14. Some answers change over time: contest records, annual production figures, the Old Faithful interval, the Times Square Ball and the Federal Reserve's bill lifespans. Re-verify those before reusing them a year or more later. When a figure changes, retire the question and add a corrected one under a new id.
+The original 50 questions were checked against the listed sources on 2026-11-14; 22 additions were checked on 2026-11-17, bringing the bank to 72. The additions strengthen History, Human Body and Everyday Life and add international landmarks, food, sports and pop culture. Existing question records and scheduled lineups were preserved. Each question records its own verification date. Some answers change over time: contest records, annual production figures, the Old Faithful interval, the Times Square Ball and the Federal Reserve's bill lifespans. Re-verify those before reusing them a year or more later. When a figure changes, retire the question and add a corrected one under a new id.
 
 The original 30 seed questions (5 approved space and earth-science questions and 25 placeholder drafts) are retired: the approved ones leaned on unit conversions and specialist science, and the drafts never had verified answers. The good draft ideas (ants on Earth, flowers per pound of honey, the tallest tree) were rewritten into the new bank with sources.
 
 Answer presentation: use `answerDisplay: "value"` for a single reported figure even if scoring has a tolerance interval. Use `"range"` only for a defensible source-reported range, and provide a short `answerSource` publisher name for the reveal byline. The displayed answer range and scoring tolerance are distinct concepts; never label an editorial tolerance as a fact reported by the source.
+
+`tests/content.test.ts` checks the real bank for publication-schema validity, duplicate or retired ids, duplicate text, publisher attribution, documented HTTPS sources, and the mobile copy budget. These automated checks do not verify the truth of source claims; editorial research remains required.
