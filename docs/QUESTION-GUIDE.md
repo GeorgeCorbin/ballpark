@@ -6,8 +6,11 @@ This guide is for anyone adding questions to Ballpark It. It covers what a good 
 
 Ballpark It is a quick daily game: five guesses, 35 seconds each. A player should finish feeling a bit smarter and a little surprised, not tested.
 
+**Relatability is the most important selection criterion.** Start with something a broad audience already recognizes or experiences: familiar games, toys, movies, food, animals, sports and everyday objects. The subject should be familiar; the quantity should be surprising. A verified number about an obscure subject is not enough.
+
 A good question is:
 
+- **Relatable first.** Players should recognize the subject without a lesson, specialist background, or product-model explanation. Pop culture is especially useful when the game, film, toy or object has broad recognition. A famous brand alone does not make a niche product question relatable.
 - **Light-hearted.** Fun to read aloud. Someone would share the answer at dinner.
 - **Logical.** A thoughtful person can reason their way toward a sensible guess from things they already know.
 - **Interesting.** The answer is a little surprising, or it makes something familiar feel new.
@@ -20,11 +23,12 @@ Scoring is a ratio: a guess half or double the answer scores 50%. So the player 
 Before adding a question, answer yes to all of these:
 
 1. Could a curious 12-year-old understand the question in one read?
-2. Can a player picture the thing being measured?
+2. Would a broad audience already recognize the subject and picture it without extra background?
 3. Can they make a guess in under 35 seconds without a calculator?
 4. Is the answer a single, well-defined number from a source you can cite?
-5. Will the reveal make someone say "huh!" or "no way"?
+5. Is the number genuinely surprising, with room for an educated guess, rather than a familiar fact people simply know?
 6. Does it still make sense to someone outside the US? (US units are fine; US-only trivia should be rare.)
+7. Would the question still be worth asking if we did not need to fill its category?
 
 ## Question types that work
 
@@ -36,7 +40,7 @@ Mix these. A day of five "how tall" questions feels repetitive even when the top
 | How heavy | Weight of a famous or everyday object | Stanley Cup (34.5 lb), Oscar statuette (8.5 lb), blue whale heart (400 lb) |
 | How many (count) | Countable parts of a familiar thing | Double stitches on an MLB ball (108), rooms in the White House (132), steps up the Eiffel Tower (1,665) |
 | How many (huge totals) | Big national or global totals | Super Bowl wings (1.48 billion), Crayola crayons a year (3 billion), ants on Earth (20 quadrillion) |
-| How long / how often | Durations and intervals | Old Faithful interval (102 min), elephant pregnancy (21 months), a year on Mars (687 days) |
+| How long / how often | Durations and intervals | Old Faithful interval (102 min), elephant pregnancy (21 months), flamingo lifespan (20–30 years) |
 | How fast / how hot | Speeds and temperatures with a vivid comparison | Cheetah (65 mph), Usain Bolt (27.5 mph), lightning (50,000 °F) |
 | Records | A famous best-ever | Nathan's hot dog record (76) |
 | Surprising small numbers | An answer that's smaller than people expect | Octopus hearts (3), giraffe neck bones (7) |
@@ -44,24 +48,24 @@ Mix these. A day of five "how tall" questions feels repetitive even when the top
 
 ## Categories
 
-Keep the bank spread across categories. The scheduler tries to give each day five different categories, so a thin category gets repeated sooner.
+Choose relatable, interesting questions first; category variety is a secondary goal. Do not approve niche facts simply to fill a thin category. Keep the bank spread across categories. The scheduler tries to give each day five different categories, so a thin category gets repeated sooner.
 
 | Category | Current count | Good topics |
 | --- | --- | --- |
-| Animals | 19 | Speed, size, sleep, lifespan, odd anatomy |
+| Animals | 17 | Speed, size, sleep, lifespan, odd anatomy |
 | Landmarks | 15 | Famous buildings, monuments, bridges |
-| Sports | 13 | Baseball first (it's the game's theme), then other big sports and events |
-| Food | 14 | Snacks, fast food, food records, what a country eats |
+| Sports | 11 | Baseball first (it's the game's theme), then other big sports and events |
+| Food | 12 | Snacks, fast food, food records, what a country eats |
 | Nature | 10 | Weather, geysers, trees, oceans, mountains |
-| Pop Culture | 12 | Toys, awards, holidays, famous objects |
-| Space | 10 | Planets, the Sun, the Space Station. Keep it visual, not technical |
-| Everyday Life | 9 | Money, home, daily habits |
-| History | 9 | Famous objects and art from the past |
+| Pop Culture | 11 | Toys, awards, holidays, famous objects |
+| Space | 6 | Vivid comparisons involving familiar subjects; avoid orbital-period and rotation-period quizzes |
+| Everyday Life | 7 | Money, home, daily habits |
+| History | 7 | Famous objects and art from the past |
 | Human Body | 11 | Heartbeats, hair, sleep, senses |
 
-Counts reflect the 122-question bank after the 2026-12-01 additions. History and Everyday Life are now the thinnest categories; favor accessible questions there when expanding the bank.
+Counts reflect the 107 active questions after owner review on 2026-12-01. Retired questions do not count toward the rotation. Improve variety only with questions that pass the relatability test.
 
-Difficulty is currently 40 easy, 56 medium and 26 hard. Each day's five are shown easy to hard, so keep enough easy questions for a friendly opener. Aim for roughly a third easy, half medium and the rest hard.
+Difficulty is currently 35 easy, 51 medium and 21 hard. Each day's five are shown easy to hard, so keep enough easy questions for a friendly opener. Aim for roughly a third easy, half medium and the rest hard.
 
 ## Good vs. bad
 
@@ -85,6 +89,26 @@ More patterns to avoid:
 - **Trick questions.** The question should mean exactly what it says.
 - **Sensitive topics.** Skip deaths, disasters, crime, politics, religion and anything that could upset players.
 - **Near-duplicates.** Two Empire State Building questions are fine if they ask about different things (steps vs. lightning), but don't add a third. The seed only catches identical text.
+
+## Owner feedback: rejected questions
+
+The owner rejected these 15 questions from the December 1 batch. Numbers below refer to that original 50-question list, not database ids. They are negative examples; do not reintroduce them under new ids or with cosmetic wording changes. The reasons are editorial lessons drawn from the owner's feedback, rather than separate factual problems with the sources.
+
+| Removed questions | Lesson for future selection |
+| --- | --- |
+| #3 hummingbird wingbeats; #4 rufous hummingbird migration | Tiny biological measurements and a named species' particular route feel specialist. Familiar animals work best when the quantity is easy to picture. |
+| #11 Mercury year; #12 Venus spin; #14 Uranus year; #16 Saturn year | Knowing the planet's name does not make orbital and rotation periods relatable. Avoid textbook astronomy recall and repetitive planet-period questions. |
+| #23 early Ford Model T top speed | A particular historic vehicle's specification can be too remote from everyday experience. Historical questions need a strong familiar hook. |
+| #24 Bayeux Tapestry length | A well-sourced museum object can still be unfamiliar to many players. Do not require players to learn what the object is before they can care about its size. |
+| #33 standard piano keys; #46 NBA shot clock | Familiar subjects can produce overly easy recall questions. An easy opener should still invite estimation or deliver a surprising reveal. |
+| #34 Steinway moving parts | A famous instrument does not make a brand-specific internal mechanism relatable. Avoid hidden engineering inventories. |
+| #36 saffron flowers per gram; #37 pineapple growing time | Everyday food as a category is not enough: specialist cultivation details or tiny-unit yields may still lack a relatable guessing anchor. |
+| #43 Mattel Barbie Soccer Doll height | Favor broadly familiar pop culture over a particular doll variant or product specification. Do not add model details merely to create a precisely sourceable question. |
+| #47 Isner–Mahut match duration | Named participants and one specific historic match can exclude casual players. Prefer an accessible sporting experience over niche event trivia. |
+
+Useful positive directions already in the bank include Super Bowl wings, Hershey's Kisses production, Jenga blocks, Scrabble tiles and the original iPod's advertised song capacity. These connect recognizable things with an interesting scale. They are directions for judgment, not permission to invent quantities or publish unverified variants.
+
+Before researching a batch, pitch the subject and explain why an ordinary player would recognize it and care about the reveal. Reject weak pitches early. Do not confuse difficulty with obscurity: hard questions should involve surprising scale on a familiar subject. Keep the research and source requirements unchanged.
 
 ## Writing each part
 
@@ -143,7 +167,7 @@ A short bonus fact for the reveal screen, related but not repeating the explanat
 
 ## Adding a question, step by step
 
-1. **Pitch it.** Write the question and run it through the test at the top of this guide.
+1. **Pitch it.** Explain the familiar subject, the guessing anchor and why its reveal is interesting. Check the owner rejection examples, then run the question through the test at the top of this guide.
 2. **Research.** Find a primary source for the answer and for the reference and fact numbers. Write down the exact wording.
 3. **Decide the details.** Target, range (if any), difficulty and category.
 4. **Add it to `content/questions.json`.** Copy an existing entry and change it. Give it a new, descriptive `id` like `q-gateway-arch` (lowercase letters, digits and hyphens). Use `"status": "approved"` to publish, or `"draft"` to park it.
@@ -154,6 +178,6 @@ To fix a question that has already been played, don't edit it: scores depend on 
 
 ## Keeping the bank fresh
 
-- At five a day, 122 questions provide more than 24 lineups' worth of content. Actual repeat timing depends on category balancing and prior scheduling. Adding even five a week keeps repeats rare.
+- At five a day, 107 questions provide more than 21 lineups' worth of content. Actual repeat timing depends on category balancing and prior scheduling. Adding even five a week keeps repeats rare.
 - Some answers change: contest records, yearly production figures, Old Faithful's interval, the Times Square Ball and Federal Reserve bill lifespans. Re-check them about once a year.
-- When adding questions, start with the thinnest categories.
+- When adding questions, start with relatable ideas. Use category gaps only to choose between equally strong candidates.

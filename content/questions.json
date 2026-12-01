@@ -5,7 +5,22 @@
     "candidate-6", "candidate-7", "candidate-8", "candidate-9", "candidate-10",
     "candidate-11", "candidate-12", "candidate-13", "candidate-14", "candidate-15",
     "candidate-16", "candidate-17", "candidate-18", "candidate-19", "candidate-20",
-    "candidate-21", "candidate-22", "candidate-23", "candidate-24", "candidate-25"
+    "candidate-21", "candidate-22", "candidate-23", "candidate-24", "candidate-25",
+    "q-hummingbird-wingbeats",
+    "q-rufous-migration",
+    "q-mercury-year",
+    "q-venus-spin",
+    "q-uranus-year",
+    "q-saturn-year",
+    "q-bayeux-length",
+    "q-model-t-speed",
+    "q-piano-keys",
+    "q-piano-moving-parts",
+    "q-saffron-flowers",
+    "q-pineapple-growing-time",
+    "q-barbie-soccer-height",
+    "q-nba-shot-clock",
+    "q-isner-mahut-duration"
   ],
   "questions": [
     {
@@ -1554,52 +1569,6 @@
       "high": "3.5"
     },
     {
-      "id": "q-hummingbird-wingbeats",
-      "category": "Animals",
-      "difficulty": "hard",
-      "unit": "beats/second",
-      "target": "200",
-      "text": "Up to about how many wingbeats a second can hummingbirds reach?",
-      "reference": "They can hover and even fly backward.",
-      "explanation": "San Diego Zoo Wildlife Alliance reports wingbeat rates ranging from 20 to 200 per second, hovering, backward flight and figure-eight wing motion. This is an approximate benchmark; individual examples can differ.",
-      "fact": "Their wings trace a figure-eight pattern when hovering.",
-      "sources": [
-        {
-          "url": "https://animals.sandiegozoo.org/animals/hummingbird",
-          "description": "wingbeat rates ranging from 20 to 200 per second, hovering, backward flight and figure-eight wing motion. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "San Diego Zoo Wildlife Alliance",
-      "answerDisplay": "value",
-      "low": "180",
-      "high": "210"
-    },
-    {
-      "id": "q-rufous-migration",
-      "category": "Animals",
-      "difficulty": "hard",
-      "unit": "miles",
-      "target": "3000",
-      "text": "About how many miles is a rufous hummingbird's Mexico–Alaska trip?",
-      "reference": "This tiny bird breeds in Alaska during the summer.",
-      "explanation": "San Diego Zoo Wildlife Alliance reports a rufous hummingbird migration of about 3,000 miles from Mexico to Alaska; summer breeding in Alaska and insects in the diet. This is an approximate benchmark; individual examples can differ.",
-      "fact": "Hummingbirds also eat insects, not just nectar.",
-      "sources": [
-        {
-          "url": "https://animals.sandiegozoo.org/animals/hummingbird",
-          "description": "a rufous hummingbird migration of about 3,000 miles from Mexico to Alaska; summer breeding in Alaska and insects in the diet. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "San Diego Zoo Wildlife Alliance",
-      "answerDisplay": "value",
-      "low": "2800",
-      "high": "3200"
-    },
-    {
       "id": "q-flamingo-wild-lifespan",
       "category": "Animals",
       "difficulty": "medium",
@@ -1738,52 +1707,6 @@
       "high": "110"
     },
     {
-      "id": "q-mercury-year",
-      "category": "Space",
-      "difficulty": "easy",
-      "unit": "Earth days",
-      "target": "88",
-      "text": "About how many Earth days make one year on Mercury?",
-      "reference": "Mercury is the planet closest to the Sun.",
-      "explanation": "NASA reports an 88-Earth-day orbit; Mercury is closest to the Sun, but Venus is hotter. This is an approximate benchmark; individual examples can differ.",
-      "fact": "Despite being closest, Mercury is not the hottest planet.",
-      "sources": [
-        {
-          "url": "https://science.nasa.gov/mercury/facts/",
-          "description": "an 88-Earth-day orbit; Mercury is closest to the Sun, but Venus is hotter. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "NASA",
-      "answerDisplay": "value",
-      "low": "87",
-      "high": "89"
-    },
-    {
-      "id": "q-venus-spin",
-      "category": "Space",
-      "difficulty": "hard",
-      "unit": "Earth days",
-      "target": "243",
-      "text": "How many Earth days does Venus take to spin around once?",
-      "reference": "Venus rotates in the opposite direction to Earth.",
-      "explanation": "NASA reports a rotation period of 243 Earth days, reverse rotation and an orbital year of 225 Earth days. This is an approximate benchmark; individual examples can differ.",
-      "fact": "One full spin takes longer than a Venus year.",
-      "sources": [
-        {
-          "url": "https://science.nasa.gov/venus/venus-facts/",
-          "description": "a rotation period of 243 Earth days, reverse rotation and an orbital year of 225 Earth days. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "NASA",
-      "answerDisplay": "value",
-      "low": "242",
-      "high": "244"
-    },
-    {
       "id": "q-neptune-winds",
       "category": "Space",
       "difficulty": "hard",
@@ -1807,29 +1730,6 @@
       "high": "1400"
     },
     {
-      "id": "q-uranus-year",
-      "category": "Space",
-      "difficulty": "medium",
-      "unit": "Earth years",
-      "target": "84",
-      "text": "About how many Earth years make one year on Uranus?",
-      "reference": "It travels around the Sun beyond Saturn.",
-      "explanation": "NASA reports an orbit of about 84 Earth years; position beyond Saturn and a nearly sideways rotation. This is an approximate benchmark; individual examples can differ.",
-      "fact": "Uranus rotates almost on its side.",
-      "sources": [
-        {
-          "url": "https://science.nasa.gov/uranus/facts/",
-          "description": "an orbit of about 84 Earth years; position beyond Saturn and a nearly sideways rotation. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "NASA",
-      "answerDisplay": "value",
-      "low": "83",
-      "high": "85"
-    },
-    {
       "id": "q-saturn-spin",
       "category": "Space",
       "difficulty": "medium",
@@ -1851,29 +1751,6 @@
       "answerDisplay": "value",
       "low": "10",
       "high": "11"
-    },
-    {
-      "id": "q-saturn-year",
-      "category": "Space",
-      "difficulty": "medium",
-      "unit": "Earth years",
-      "target": "29.4",
-      "text": "About how many Earth years make one year on Saturn?",
-      "reference": "It is much farther from the Sun than Jupiter.",
-      "explanation": "NASA reports an orbit of about 29.4 Earth years; Saturn beyond Jupiter and a nickel-to-volleyball size comparison. This is an approximate benchmark; individual examples can differ.",
-      "fact": "NASA compares Saturn to a volleyball if Earth were a nickel.",
-      "sources": [
-        {
-          "url": "https://science.nasa.gov/saturn/facts/",
-          "description": "an orbit of about 29.4 Earth years; Saturn beyond Jupiter and a nickel-to-volleyball size comparison. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "NASA",
-      "answerDisplay": "value",
-      "low": "29",
-      "high": "30"
     },
     {
       "id": "q-daily-saliva",
@@ -2010,52 +1887,6 @@
       "status": "approved",
       "answerSource": "The Henry Ford",
       "answerDisplay": "value"
-    },
-    {
-      "id": "q-model-t-speed",
-      "category": "History",
-      "difficulty": "easy",
-      "unit": "mph",
-      "target": "40",
-      "text": "About what top speed, in mph, could an early Ford Model T reach?",
-      "reference": "It was designed for the rough roads of its era.",
-      "explanation": "The Henry Ford reports a top speed around 40 mph on a smooth road, design for poor roads and fuel economy around 20 miles per gallon. This is an approximate benchmark; individual examples can differ.",
-      "fact": "The car could get about 20 miles per gallon.",
-      "sources": [
-        {
-          "url": "https://www.thehenryford.org/collections/explore/articles/fords-model-t",
-          "description": "a top speed around 40 mph on a smooth road, design for poor roads and fuel economy around 20 miles per gallon. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "The Henry Ford",
-      "answerDisplay": "value",
-      "low": "38",
-      "high": "42"
-    },
-    {
-      "id": "q-bayeux-length",
-      "category": "History",
-      "difficulty": "medium",
-      "unit": "meters",
-      "target": "70",
-      "text": "About how many meters long is the Bayeux Tapestry?",
-      "reference": "The embroidery is only about half a meter high.",
-      "explanation": "Bayeux Museum reports nearly 70 meters in length, 50 centimeters in height and embroidery on linen. This is an approximate benchmark; individual examples can differ.",
-      "fact": "Despite its name, it is embroidery on linen, rather than woven tapestry.",
-      "sources": [
-        {
-          "url": "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/",
-          "description": "nearly 70 meters in length, 50 centimeters in height and embroidery on linen. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "Bayeux Museum",
-      "answerDisplay": "value",
-      "low": "68",
-      "high": "70"
     },
     {
       "id": "q-bayeux-thread-colors",
@@ -2234,50 +2065,6 @@
       "answerDisplay": "value"
     },
     {
-      "id": "q-piano-keys",
-      "category": "Everyday Life",
-      "difficulty": "easy",
-      "unit": "keys",
-      "target": "88",
-      "text": "How many keys are on a standard modern piano?",
-      "reference": "Count both the white keys and the shorter black ones.",
-      "explanation": "Steinway & Sons reports 88 keys: 52 white and 36 black on a modern piano.",
-      "fact": "There are more white keys than black keys.",
-      "sources": [
-        {
-          "url": "https://eu.steinway.com/fileadmin/user_upload/Piano_Buyers_Guide_2025.pdf",
-          "description": "88 keys: 52 white and 36 black on a modern piano. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "Steinway & Sons",
-      "answerDisplay": "value"
-    },
-    {
-      "id": "q-piano-moving-parts",
-      "category": "Everyday Life",
-      "difficulty": "hard",
-      "unit": "moving parts",
-      "target": "7500",
-      "text": "Roughly how many moving parts work inside a Steinway piano?",
-      "reference": "Pressing a key sets a felt-covered hammer in motion.",
-      "explanation": "Steinway & Sons reports more than 7,500 moving parts, felt-covered hammers striking strings and periodic adjustment called regulation. This is an approximate benchmark; individual examples can differ.",
-      "fact": "Technicians adjust the parts together in a process called regulation.",
-      "sources": [
-        {
-          "url": "https://www.steinway.com/news/features/utilty/service-and-maintenance",
-          "description": "more than 7,500 moving parts, felt-covered hammers striking strings and periodic adjustment called regulation. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "Steinway & Sons",
-      "answerDisplay": "value",
-      "low": "7500",
-      "high": "8500"
-    },
-    {
       "id": "q-usps-volume-2024",
       "category": "Everyday Life",
       "difficulty": "hard",
@@ -2299,52 +2086,6 @@
       "answerDisplay": "value",
       "low": "110",
       "high": "115"
-    },
-    {
-      "id": "q-saffron-flowers",
-      "category": "Food",
-      "difficulty": "hard",
-      "unit": "flowers",
-      "target": "150",
-      "text": "About how many flowers produce one gram of dried saffron?",
-      "reference": "Only the red stigmas are harvested from each flower.",
-      "explanation": "Royal Horticultural Society reports about 150 flowers per gram of dried saffron, harvested red stigmas and autumn-flowering saffron crocus. This is an approximate benchmark; individual examples can differ.",
-      "fact": "Saffron comes from an autumn-flowering crocus.",
-      "sources": [
-        {
-          "url": "https://www.rhs.org.uk/herbs/saffron",
-          "description": "about 150 flowers per gram of dried saffron, harvested red stigmas and autumn-flowering saffron crocus. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "Royal Horticultural Society",
-      "answerDisplay": "value",
-      "low": "140",
-      "high": "170"
-    },
-    {
-      "id": "q-pineapple-growing-time",
-      "category": "Food",
-      "difficulty": "medium",
-      "unit": "months",
-      "target": "21",
-      "text": "How many months can a pineapple take from planting to harvest?",
-      "reference": "You can start a plant from the leafy top of a pineapple.",
-      "explanation": "University of Florida IFAS reports 18–24 months from planting to harvest depending on cultivar, practices and temperature; crowns can be used for planting.",
-      "fact": "Temperature and the kind of planting material affect the wait.",
-      "sources": [
-        {
-          "url": "https://ask.ifas.ufl.edu/publication/mg055",
-          "description": "18–24 months from planting to harvest depending on cultivar, practices and temperature; crowns can be used for planting. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "University of Florida IFAS",
-      "answerDisplay": "range",
-      "low": "18",
-      "high": "24"
     },
     {
       "id": "q-watermelon-water",
@@ -2454,27 +2195,6 @@
       "answerDisplay": "value"
     },
     {
-      "id": "q-barbie-soccer-height",
-      "category": "Pop Culture",
-      "difficulty": "easy",
-      "unit": "inches",
-      "target": "11.5",
-      "text": "How many inches tall is Mattel's Barbie Soccer Doll?",
-      "reference": "Picture a full-size Barbie, rather than a miniature.",
-      "explanation": "Mattel reports an 11.5-inch Barbie Soccer Doll with a soccer ball accessory.",
-      "fact": "The doll comes with a soccer ball accessory.",
-      "sources": [
-        {
-          "url": "https://shop.mattel.com/products/barbie-soccer-doll-hcn17",
-          "description": "an 11.5-inch Barbie Soccer Doll with a soccer ball accessory. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "Mattel",
-      "answerDisplay": "value"
-    },
-    {
       "id": "q-tennis-net-center",
       "category": "Sports",
       "difficulty": "easy",
@@ -2515,50 +2235,6 @@
       "status": "approved",
       "answerSource": "World Athletics",
       "answerDisplay": "value"
-    },
-    {
-      "id": "q-nba-shot-clock",
-      "category": "Sports",
-      "difficulty": "easy",
-      "unit": "seconds",
-      "target": "24",
-      "text": "How many seconds does a full NBA shot clock start with?",
-      "reference": "A team has a limited time to attempt a shot.",
-      "explanation": "NBA reports the shot clock starts at 24 seconds unless a specific rule provides otherwise; shorter resets apply in defined situations.",
-      "fact": "Certain situations reset the clock to a shorter interval.",
-      "sources": [
-        {
-          "url": "https://official.nba.com/rule-no-7-24-second-clock/",
-          "description": "the shot clock starts at 24 seconds unless a specific rule provides otherwise; shorter resets apply in defined situations. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "NBA",
-      "answerDisplay": "value"
-    },
-    {
-      "id": "q-isner-mahut-duration",
-      "category": "Sports",
-      "difficulty": "medium",
-      "unit": "hours",
-      "target": "11.083333",
-      "text": "About how many hours of play did Isner–Mahut take at Wimbledon 2010?",
-      "reference": "The match needed three separate days to finish.",
-      "explanation": "Guinness World Records reports 11 hours 5 minutes of playing time across three days for Isner–Mahut in 2010, won by Isner. This is an approximate benchmark; individual examples can differ.",
-      "fact": "John Isner won the marathon match.",
-      "sources": [
-        {
-          "url": "https://www.guinnessworldrecords.com/world-records/94409-longest-tennis-wimbledon-match-singles",
-          "description": "11 hours 5 minutes of playing time across three days for Isner–Mahut in 2010, won by Isner. Reference and follow-up facts are also drawn from this page."
-        }
-      ],
-      "verifiedAt": "2026-12-01",
-      "status": "approved",
-      "answerSource": "Guinness World Records",
-      "answerDisplay": "value",
-      "low": "11",
-      "high": "11.2"
     },
     {
       "id": "q-grand-canyon-length",

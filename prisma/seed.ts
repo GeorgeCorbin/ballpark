@@ -59,7 +59,9 @@ async function main() {
       const q = await tx.question.findUnique({ where: { id }, include: { slots: { include: { challenge: { select: { date: true } } } } } });
       if (!q) continue;
       if (!q.slots.length && q.status === 'draft') { await tx.question.delete({ where: { id } }); deleted++; continue; }
-      if (q.slots.some(s => s.challenge.date >= today)) { console.warn(`Kept ${id} in rotation: it is scheduled for today or later.`); continue; }
+      // Eligibility controls future selection, not existing slots or scores.
+      // Retire immediately even when today's immutable lineup contains it.
+      if (q.slots.some(s => s.challenge.date >= today)) console.warn(`Retiring ${id} from future selection; its existing scheduled slots are preserved.`);
       if (q.eligible) { await tx.question.update({ where: { id }, data: { eligible: false } }); withdrawn++; }
     }
   }, {timeout: 15000});

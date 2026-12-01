@@ -8,12 +8,12 @@ See the [question writing guide](QUESTION-GUIDE.md) for question types, categori
 2. `npm run db:seed` (run on every deploy) validates the file with the same rules as the admin studio and syncs it:
    - New ids are created. Unscheduled questions are updated to match the file.
    - Scheduled questions are locked because scores depend on them. The `answerSource` publisher and `answerDisplay` presentation fields may still be updated without changing scoring. The seed warns and skips edits. To revise one, retire the old id and add the new version under a new id.
-   - Ids under `retired` are deleted if they were never scheduled and are still drafts. Otherwise they leave the rotation but stay in the database, so past results still display.
+   - Ids under `retired` are deleted if they were never scheduled and are still drafts. Otherwise they leave future selection immediately but stay in the database, so past results still display. Existing scheduled slots, including today's, are preserved.
    - Questions created in `/admin` (ids not in the file) are left alone.
    - `status: "approved"` questions in the file are published automatically; drafts and `review` items are not.
 3. Each day, `lib/game/schedule.ts` fills any unscheduled date from the published pool. It picks never-used questions first, then the least recently used, one per category where possible, ordered easy to hard, and never reuses a question within seven days. Admin scheduling still works and takes precedence for any date it fills first.
 
-At five questions a day, the 122-question bank contains more than 24 lineups' worth of content. Category balancing and prior scheduling affect when an individual question repeats. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
+At five questions a day, the 107-question bank contains more than 21 lineups' worth of content. Category balancing and prior scheduling affect when an individual question repeats. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
 
 ## Writing questions (summary)
 
@@ -39,3 +39,5 @@ Answer presentation: use `answerDisplay: "value"` for a single reported figure e
 `tests/content.test.ts` checks the real bank for publication-schema validity, duplicate or retired ids, duplicate text, publisher attribution, documented HTTPS sources, and the mobile copy budget. These automated checks do not verify the truth of source claims; editorial research remains required.
 
 On 2026-12-01, another 50 source-checked questions were added, bringing the published bank to 122. Existing question records and scheduled lineups were preserved. The deployment seed publishes these additions to the shared rotation; never-used questions take priority for future unscheduled days.
+
+On 2026-12-01, owner review retired 15 of the latest 50 additions, leaving 107 active questions. Relatability takes precedence over filling category gaps: familiar subjects, surprising quantities, and a satisfying gut-feel guess. See the rejection examples in [QUESTION-GUIDE.md](QUESTION-GUIDE.md). A credible source is required, but does not by itself make a question worth publishing.
