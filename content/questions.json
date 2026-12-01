@@ -1506,6 +1506,1126 @@
       "status": "approved",
       "answerSource": "New South Wales Government",
       "answerDisplay": "value"
+    },
+    {
+      "id": "q-ostrich-sprint",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "mph",
+      "target": "43",
+      "text": "How fast, in mph, can an ostrich sprint?",
+      "reference": "A single stride can stretch longer than a small room.",
+      "explanation": "San Diego Zoo Wildlife Alliance reports short bursts up to 43 mph, strides 10–16 feet long, and chicks approaching 35 mph at a month old. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Ostrich chicks can run surprisingly fast within a month of hatching.",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/ostrich",
+          "description": "short bursts up to 43 mph, strides 10–16 feet long, and chicks approaching 35 mph at a month old. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo Wildlife Alliance",
+      "answerDisplay": "value",
+      "low": "40",
+      "high": "45"
+    },
+    {
+      "id": "q-ostrich-egg-weight",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "3",
+      "text": "About how many pounds does an ostrich egg weigh?",
+      "reference": "An egg is about six inches long.",
+      "explanation": "San Diego Zoo Wildlife Alliance reports an average egg about 3 pounds and 6 inches long; females lay eggs in communal nests. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Ostriches can share communal nests.",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/ostrich",
+          "description": "an average egg about 3 pounds and 6 inches long; females lay eggs in communal nests. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo Wildlife Alliance",
+      "answerDisplay": "value",
+      "low": "2.8",
+      "high": "3.5"
+    },
+    {
+      "id": "q-hummingbird-wingbeats",
+      "category": "Animals",
+      "difficulty": "hard",
+      "unit": "beats/second",
+      "target": "200",
+      "text": "Up to about how many wingbeats a second can hummingbirds reach?",
+      "reference": "They can hover and even fly backward.",
+      "explanation": "San Diego Zoo Wildlife Alliance reports wingbeat rates ranging from 20 to 200 per second, hovering, backward flight and figure-eight wing motion. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Their wings trace a figure-eight pattern when hovering.",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/hummingbird",
+          "description": "wingbeat rates ranging from 20 to 200 per second, hovering, backward flight and figure-eight wing motion. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo Wildlife Alliance",
+      "answerDisplay": "value",
+      "low": "180",
+      "high": "210"
+    },
+    {
+      "id": "q-rufous-migration",
+      "category": "Animals",
+      "difficulty": "hard",
+      "unit": "miles",
+      "target": "3000",
+      "text": "About how many miles is a rufous hummingbird's Mexico–Alaska trip?",
+      "reference": "This tiny bird breeds in Alaska during the summer.",
+      "explanation": "San Diego Zoo Wildlife Alliance reports a rufous hummingbird migration of about 3,000 miles from Mexico to Alaska; summer breeding in Alaska and insects in the diet. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Hummingbirds also eat insects, not just nectar.",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/hummingbird",
+          "description": "a rufous hummingbird migration of about 3,000 miles from Mexico to Alaska; summer breeding in Alaska and insects in the diet. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo Wildlife Alliance",
+      "answerDisplay": "value",
+      "low": "2800",
+      "high": "3200"
+    },
+    {
+      "id": "q-flamingo-wild-lifespan",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "years",
+      "target": "25",
+      "text": "About how many years do flamingos live in the wild?",
+      "reference": "Their chicks start out gray, rather than pink.",
+      "explanation": "San Diego Zoo Wildlife Alliance reports 20–30 years in the wild; chicks hatch with gray down and are fed crop milk by their parents.",
+      "fact": "Flamingo parents feed chicks a secretion called crop milk.",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/flamingo",
+          "description": "20–30 years in the wild; chicks hatch with gray down and are fed crop milk by their parents. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo Wildlife Alliance",
+      "answerDisplay": "range",
+      "low": "20",
+      "high": "30"
+    },
+    {
+      "id": "q-polar-bear-fat",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "inches",
+      "target": "3",
+      "text": "How many inches thick can a polar bear's fat layer be?",
+      "reference": "Their fur is only part of their insulation.",
+      "explanation": "San Diego Zoo Wildlife Alliance reports a fat layer 2–4 inches thick; fat helps insulation and buoyancy; front feet paddle and back legs steer.",
+      "fact": "Polar bears paddle with their front feet and steer with their back legs.",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/polar-bear",
+          "description": "a fat layer 2–4 inches thick; fat helps insulation and buoyancy; front feet paddle and back legs steer. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo Wildlife Alliance",
+      "answerDisplay": "range",
+      "low": "2",
+      "high": "4"
+    },
+    {
+      "id": "q-panda-eating-hours",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "hours",
+      "target": "13",
+      "text": "How many hours a day do giant pandas spend foraging and eating?",
+      "reference": "Bamboo is hard for a panda to digest efficiently.",
+      "explanation": "Smithsonian's National Zoo reports 10–16 hours a day foraging and eating, inefficient digestion of bamboo, and much remaining time resting.",
+      "fact": "Pandas spend much of the rest of the day resting.",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/giant-panda",
+          "description": "10–16 hours a day foraging and eating, inefficient digestion of bamboo, and much remaining time resting. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Smithsonian's National Zoo",
+      "answerDisplay": "range",
+      "low": "10",
+      "high": "16"
+    },
+    {
+      "id": "q-panda-bamboo-weight",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "85",
+      "text": "How many pounds of bamboo can a giant panda eat each day?",
+      "reference": "A large wild male can weigh up to 250 pounds.",
+      "explanation": "Smithsonian's National Zoo reports 70–100 pounds of bamboo daily, males up to 250 pounds in the wild and a carnivore-like digestive system.",
+      "fact": "A panda's digestive system resembles a carnivore's more than a herbivore's.",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/giant-panda",
+          "description": "70–100 pounds of bamboo daily, males up to 250 pounds in the wild and a carnivore-like digestive system. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Smithsonian's National Zoo",
+      "answerDisplay": "range",
+      "low": "70",
+      "high": "100"
+    },
+    {
+      "id": "q-whale-shark-teeth",
+      "category": "Animals",
+      "difficulty": "hard",
+      "unit": "teeth",
+      "target": "3000",
+      "text": "Roughly how many tiny teeth does a whale shark have?",
+      "reference": "This giant shark feeds by filtering food from water.",
+      "explanation": "NOAA Fisheries reports more than 3,000 tiny teeth, filter feeding and teeth not used for feeding. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Those tiny teeth are not used for feeding.",
+      "sources": [
+        {
+          "url": "https://www.fisheries.noaa.gov/feature-story/new-publication-highlights-whale-shark-movements-gulf-mexico",
+          "description": "more than 3,000 tiny teeth, filter feeding and teeth not used for feeding. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NOAA Fisheries",
+      "answerDisplay": "value",
+      "low": "3000",
+      "high": "3500"
+    },
+    {
+      "id": "q-antarctic-blue-whale-length",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "110",
+      "text": "About how many feet long can an Antarctic blue whale grow?",
+      "reference": "These are the largest blue whales, not the smaller northern ones.",
+      "explanation": "NOAA Fisheries reports Antarctic blue whales up to about 110 feet long and over 330,000 pounds, larger than northern populations. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Antarctic blue whales can weigh more than 330,000 pounds.",
+      "sources": [
+        {
+          "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+          "description": "Antarctic blue whales up to about 110 feet long and over 330,000 pounds, larger than northern populations. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NOAA Fisheries",
+      "answerDisplay": "value",
+      "low": "100",
+      "high": "110"
+    },
+    {
+      "id": "q-mercury-year",
+      "category": "Space",
+      "difficulty": "easy",
+      "unit": "Earth days",
+      "target": "88",
+      "text": "About how many Earth days make one year on Mercury?",
+      "reference": "Mercury is the planet closest to the Sun.",
+      "explanation": "NASA reports an 88-Earth-day orbit; Mercury is closest to the Sun, but Venus is hotter. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Despite being closest, Mercury is not the hottest planet.",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/mercury/facts/",
+          "description": "an 88-Earth-day orbit; Mercury is closest to the Sun, but Venus is hotter. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value",
+      "low": "87",
+      "high": "89"
+    },
+    {
+      "id": "q-venus-spin",
+      "category": "Space",
+      "difficulty": "hard",
+      "unit": "Earth days",
+      "target": "243",
+      "text": "How many Earth days does Venus take to spin around once?",
+      "reference": "Venus rotates in the opposite direction to Earth.",
+      "explanation": "NASA reports a rotation period of 243 Earth days, reverse rotation and an orbital year of 225 Earth days. This is an approximate benchmark; individual examples can differ.",
+      "fact": "One full spin takes longer than a Venus year.",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/venus/venus-facts/",
+          "description": "a rotation period of 243 Earth days, reverse rotation and an orbital year of 225 Earth days. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value",
+      "low": "242",
+      "high": "244"
+    },
+    {
+      "id": "q-neptune-winds",
+      "category": "Space",
+      "difficulty": "hard",
+      "unit": "mph",
+      "target": "1200",
+      "text": "About how fast, in mph, can Neptune's strongest winds blow?",
+      "reference": "The winds whip clouds of frozen methane around the planet.",
+      "explanation": "NASA reports winds exceeding 1,200 mph, frozen-methane clouds and the solar system's windiest planet. This is an approximate benchmark; individual examples can differ.",
+      "fact": "NASA calls Neptune the solar system's windiest world.",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/neptune/neptune-facts/",
+          "description": "winds exceeding 1,200 mph, frozen-methane clouds and the solar system's windiest planet. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value",
+      "low": "1200",
+      "high": "1400"
+    },
+    {
+      "id": "q-uranus-year",
+      "category": "Space",
+      "difficulty": "medium",
+      "unit": "Earth years",
+      "target": "84",
+      "text": "About how many Earth years make one year on Uranus?",
+      "reference": "It travels around the Sun beyond Saturn.",
+      "explanation": "NASA reports an orbit of about 84 Earth years; position beyond Saturn and a nearly sideways rotation. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Uranus rotates almost on its side.",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/uranus/facts/",
+          "description": "an orbit of about 84 Earth years; position beyond Saturn and a nearly sideways rotation. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value",
+      "low": "83",
+      "high": "85"
+    },
+    {
+      "id": "q-saturn-spin",
+      "category": "Space",
+      "difficulty": "medium",
+      "unit": "hours",
+      "target": "10.7",
+      "text": "About how many hours does Saturn take to spin around once?",
+      "reference": "NASA says it has the solar system's second-shortest day.",
+      "explanation": "NASA reports a rotation of 10.7 hours, the second-shortest planetary day, and density lower than water. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Saturn is less dense than water.",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/saturn/facts/",
+          "description": "a rotation of 10.7 hours, the second-shortest planetary day, and density lower than water. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value",
+      "low": "10",
+      "high": "11"
+    },
+    {
+      "id": "q-saturn-year",
+      "category": "Space",
+      "difficulty": "medium",
+      "unit": "Earth years",
+      "target": "29.4",
+      "text": "About how many Earth years make one year on Saturn?",
+      "reference": "It is much farther from the Sun than Jupiter.",
+      "explanation": "NASA reports an orbit of about 29.4 Earth years; Saturn beyond Jupiter and a nickel-to-volleyball size comparison. This is an approximate benchmark; individual examples can differ.",
+      "fact": "NASA compares Saturn to a volleyball if Earth were a nickel.",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/saturn/facts/",
+          "description": "an orbit of about 29.4 Earth years; Saturn beyond Jupiter and a nickel-to-volleyball size comparison. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value",
+      "low": "29",
+      "high": "30"
+    },
+    {
+      "id": "q-daily-saliva",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "unit": "liters",
+      "target": "1",
+      "text": "How many liters of saliva do most adults make in a day?",
+      "reference": "Saliva keeps food moist enough to swallow.",
+      "explanation": "Cleveland Clinic reports about 0.5–1.5 liters daily in most adults; saliva moistens food and production decreases at night.",
+      "fact": "Your salivary glands are less active at night.",
+      "sources": [
+        {
+          "url": "https://my.clevelandclinic.org/health/articles/saliva",
+          "description": "about 0.5–1.5 liters daily in most adults; saliva moistens food and production decreases at night. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Cleveland Clinic",
+      "answerDisplay": "range",
+      "low": "0.5",
+      "high": "1.5"
+    },
+    {
+      "id": "q-brain-weight",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "pounds",
+      "target": "3",
+      "text": "About how many pounds does an adult human brain weigh?",
+      "reference": "It fits inside your skull, rather than filling your whole head.",
+      "explanation": "Cleveland Clinic reports an average adult brain weight of about 3 pounds, its location within the skull, and its connection to the spinal cord. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Your brain and spinal cord form the central nervous system.",
+      "sources": [
+        {
+          "url": "https://my.clevelandclinic.org/health/articles/22638-brain",
+          "description": "an average adult brain weight of about 3 pounds, its location within the skull, and its connection to the spinal cord. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Cleveland Clinic",
+      "answerDisplay": "value",
+      "low": "2.6",
+      "high": "3.1"
+    },
+    {
+      "id": "q-small-intestine-length",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "22",
+      "text": "About how many feet long is an adult's small intestine?",
+      "reference": "It is coiled up beneath your stomach.",
+      "explanation": "Cleveland Clinic reports a small intestine about 22 feet long; location beneath the stomach, coiled structure and name referring to its narrower diameter. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Small refers to its width, rather than its length.",
+      "sources": [
+        {
+          "url": "https://my.clevelandclinic.org/health/body/22135-small-intestine",
+          "description": "a small intestine about 22 feet long; location beneath the stomach, coiled structure and name referring to its narrower diameter. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Cleveland Clinic",
+      "answerDisplay": "value",
+      "low": "20",
+      "high": "23"
+    },
+    {
+      "id": "q-nail-growth",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "unit": "millimeters",
+      "target": "3",
+      "text": "About how many millimeters do fingernails grow in a month?",
+      "reference": "They grow from living tissue at the base of the nail.",
+      "explanation": "Cleveland Clinic reports fingernail growth about 3 millimeters per month; growth from the matrix and a keratin nail plate. This is an approximate benchmark; individual examples can differ.",
+      "fact": "The visible nail plate is made of keratin.",
+      "sources": [
+        {
+          "url": "https://my.clevelandclinic.org/health/body/nail-anatomy",
+          "description": "fingernail growth about 3 millimeters per month; growth from the matrix and a keratin nail plate. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Cleveland Clinic",
+      "answerDisplay": "value",
+      "low": "2.5",
+      "high": "3.5"
+    },
+    {
+      "id": "q-enamel-mineral",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "unit": "percent",
+      "target": "96",
+      "text": "About what percent of tooth enamel is mineral?",
+      "reference": "Enamel is harder than bone.",
+      "explanation": "American Dental Association reports tooth enamel is 96 percent mineral and stronger than bone, the hardest body substance. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Enamel is the hardest substance in the human body.",
+      "sources": [
+        {
+          "url": "https://www.mouthhealthy.org/5-reasons-your-smile-is-stronger-than-you-think",
+          "description": "tooth enamel is 96 percent mineral and stronger than bone, the hardest body substance. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "American Dental Association",
+      "answerDisplay": "value",
+      "low": "95",
+      "high": "97"
+    },
+    {
+      "id": "q-model-t-price-1908",
+      "category": "History",
+      "difficulty": "medium",
+      "unit": "1908 dollars",
+      "target": "850",
+      "text": "How many dollars did Ford's Model T cost when introduced in 1908?",
+      "reference": "Ford wanted a car affordable to far more people.",
+      "explanation": "The Henry Ford reports an introductory 1908 price of $850, the goal of broad affordability, and dealer orders before production.",
+      "fact": "Dealers had orders before the factory had produced a single car.",
+      "sources": [
+        {
+          "url": "https://www.thehenryford.org/collections/explore/articles/fords-model-t",
+          "description": "an introductory 1908 price of $850, the goal of broad affordability, and dealer orders before production. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "The Henry Ford",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-model-t-speed",
+      "category": "History",
+      "difficulty": "easy",
+      "unit": "mph",
+      "target": "40",
+      "text": "About what top speed, in mph, could an early Ford Model T reach?",
+      "reference": "It was designed for the rough roads of its era.",
+      "explanation": "The Henry Ford reports a top speed around 40 mph on a smooth road, design for poor roads and fuel economy around 20 miles per gallon. This is an approximate benchmark; individual examples can differ.",
+      "fact": "The car could get about 20 miles per gallon.",
+      "sources": [
+        {
+          "url": "https://www.thehenryford.org/collections/explore/articles/fords-model-t",
+          "description": "a top speed around 40 mph on a smooth road, design for poor roads and fuel economy around 20 miles per gallon. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "The Henry Ford",
+      "answerDisplay": "value",
+      "low": "38",
+      "high": "42"
+    },
+    {
+      "id": "q-bayeux-length",
+      "category": "History",
+      "difficulty": "medium",
+      "unit": "meters",
+      "target": "70",
+      "text": "About how many meters long is the Bayeux Tapestry?",
+      "reference": "The embroidery is only about half a meter high.",
+      "explanation": "Bayeux Museum reports nearly 70 meters in length, 50 centimeters in height and embroidery on linen. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Despite its name, it is embroidery on linen, rather than woven tapestry.",
+      "sources": [
+        {
+          "url": "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/",
+          "description": "nearly 70 meters in length, 50 centimeters in height and embroidery on linen. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Bayeux Museum",
+      "answerDisplay": "value",
+      "low": "68",
+      "high": "70"
+    },
+    {
+      "id": "q-bayeux-thread-colors",
+      "category": "History",
+      "difficulty": "medium",
+      "unit": "colors",
+      "target": "10",
+      "text": "How many colors of woolen thread form the Bayeux Tapestry?",
+      "reference": "Its pictures are stitched onto linen.",
+      "explanation": "Bayeux Museum reports ten hues of woolen thread on linen and a height of 50 centimeters.",
+      "fact": "The long embroidery is only about half a meter high.",
+      "sources": [
+        {
+          "url": "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/",
+          "description": "ten hues of woolen thread on linen and a height of 50 centimeters. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Bayeux Museum",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-terracotta-figures",
+      "category": "History",
+      "difficulty": "hard",
+      "unit": "warriors",
+      "target": "8000",
+      "text": "About how many warriors are in China's Terracotta Army?",
+      "reference": "These are clay figures, not tiny painted miniatures.",
+      "explanation": "Tokyo National Museum reports about 8,000 terracotta warriors; clay warrior figures and bronze chariots associated with the mausoleum. This is an estimated army total, not a count of figures already excavated. This is an approximate benchmark; individual examples can differ.",
+      "fact": "The figures were accompanied by bronze chariots.",
+      "sources": [
+        {
+          "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=1732&lang=en",
+          "description": "about 8,000 terracotta warriors; clay warrior figures and bronze chariots associated with the mausoleum. This is an estimated army total, not a count of figures already excavated. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Tokyo National Museum",
+      "answerDisplay": "value",
+      "low": "7500",
+      "high": "8500"
+    },
+    {
+      "id": "q-big-ben-weight",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "unit": "metric tons",
+      "target": "13.7",
+      "text": "About how many metric tons does Big Ben, the bell, weigh?",
+      "reference": "Its hammer alone weighs 200 kilograms.",
+      "explanation": "UK Parliament reports Big Ben weighs 13.7 tonnes, hammer 200 kg; distinction between Great Bell and Elizabeth Tower. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Big Ben is the Great Bell; the surrounding structure is Elizabeth Tower.",
+      "sources": [
+        {
+          "url": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/",
+          "description": "Big Ben weighs 13.7 tonnes, hammer 200 kg; distinction between Great Bell and Elizabeth Tower. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "UK Parliament",
+      "answerDisplay": "value",
+      "low": "13",
+      "high": "14"
+    },
+    {
+      "id": "q-golden-gate-wire",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "unit": "miles",
+      "target": "80000",
+      "text": "How many miles of wire are in the Golden Gate's two main cables?",
+      "reference": "Each main cable is made from thousands of smaller wires.",
+      "explanation": "Golden Gate Bridge District reports 80,000 miles of galvanized steel wire in both main cables, each consisting of many thousands of wires. This is an approximate benchmark; individual examples can differ.",
+      "fact": "The wires are galvanized steel.",
+      "sources": [
+        {
+          "url": "https://www.goldengate.org/exhibits/cross-section-of-a-main-cable/",
+          "description": "80,000 miles of galvanized steel wire in both main cables, each consisting of many thousands of wires. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Golden Gate Bridge District",
+      "answerDisplay": "value",
+      "low": "78000",
+      "high": "82000"
+    },
+    {
+      "id": "q-opera-roof-tiles",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "unit": "tiles",
+      "target": "1056006",
+      "text": "About how many tiles cover the Sydney Opera House's roof?",
+      "reference": "The sail-shaped roofs use small ceramic tiles.",
+      "explanation": "Sydney Opera House reports 1,056,006 roof tiles, small ceramic tiles developed by Höganäs in Sweden. This is an approximate benchmark; individual examples can differ.",
+      "fact": "The roof tiles were developed in Sweden.",
+      "sources": [
+        {
+          "url": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+          "description": "1,056,006 roof tiles, small ceramic tiles developed by Höganäs in Sweden. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Sydney Opera House",
+      "answerDisplay": "value",
+      "low": "1000000",
+      "high": "1100000"
+    },
+    {
+      "id": "q-liberty-crown-windows",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "unit": "windows",
+      "target": "25",
+      "text": "How many windows look out from the Statue of Liberty's crown?",
+      "reference": "They give visitors views across New York Harbor.",
+      "explanation": "National Park Service reports 25 crown windows, harbor views and access by a narrow staircase.",
+      "fact": "Visitors reach the crown by climbing a narrow staircase.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/stli/planyourvisit/visit-the-crown.htm",
+          "description": "25 crown windows, harbor views and access by a narrow staircase. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-louvre-build-years",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "unit": "years",
+      "target": "4",
+      "text": "How many years of work went into building the Louvre Pyramid?",
+      "reference": "Its glass entrance leads to an underground lobby.",
+      "explanation": "Musée du Louvre reports inauguration after four years of work, central underground lobby and two years of research for extra-clear glass.",
+      "fact": "Developing its exceptionally clear glass took two years of research.",
+      "sources": [
+        {
+          "url": "https://www.louvre.fr/en/explore/the-palace/a-pyramid-for-a-symbol",
+          "description": "inauguration after four years of work, central underground lobby and two years of research for extra-clear glass. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Musée du Louvre",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-nickel-weight",
+      "category": "Everyday Life",
+      "difficulty": "easy",
+      "unit": "grams",
+      "target": "5",
+      "text": "How many grams does a modern circulating U.S. nickel weigh?",
+      "reference": "The coin is a little under an inch across.",
+      "explanation": "U.S. Mint reports weight 5.00 grams, diameter 0.835 inches and composition 25% nickel with the balance copper.",
+      "fact": "A nickel contains more copper than nickel.",
+      "sources": [
+        {
+          "url": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/nickel",
+          "description": "weight 5.00 grams, diameter 0.835 inches and composition 25% nickel with the balance copper. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "U.S. Mint",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-piano-keys",
+      "category": "Everyday Life",
+      "difficulty": "easy",
+      "unit": "keys",
+      "target": "88",
+      "text": "How many keys are on a standard modern piano?",
+      "reference": "Count both the white keys and the shorter black ones.",
+      "explanation": "Steinway & Sons reports 88 keys: 52 white and 36 black on a modern piano.",
+      "fact": "There are more white keys than black keys.",
+      "sources": [
+        {
+          "url": "https://eu.steinway.com/fileadmin/user_upload/Piano_Buyers_Guide_2025.pdf",
+          "description": "88 keys: 52 white and 36 black on a modern piano. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Steinway & Sons",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-piano-moving-parts",
+      "category": "Everyday Life",
+      "difficulty": "hard",
+      "unit": "moving parts",
+      "target": "7500",
+      "text": "Roughly how many moving parts work inside a Steinway piano?",
+      "reference": "Pressing a key sets a felt-covered hammer in motion.",
+      "explanation": "Steinway & Sons reports more than 7,500 moving parts, felt-covered hammers striking strings and periodic adjustment called regulation. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Technicians adjust the parts together in a process called regulation.",
+      "sources": [
+        {
+          "url": "https://www.steinway.com/news/features/utilty/service-and-maintenance",
+          "description": "more than 7,500 moving parts, felt-covered hammers striking strings and periodic adjustment called regulation. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Steinway & Sons",
+      "answerDisplay": "value",
+      "low": "7500",
+      "high": "8500"
+    },
+    {
+      "id": "q-usps-volume-2024",
+      "category": "Everyday Life",
+      "difficulty": "hard",
+      "unit": "billion pieces",
+      "target": "112.5",
+      "text": "How many billion mailpieces did USPS handle in fiscal 2024?",
+      "reference": "The total includes packages as well as ordinary letters.",
+      "explanation": "U.S. Postal Service reports approximately 112.5 billion pieces of mail and packages in fiscal year 2024. This is an approximate benchmark; individual examples can differ.",
+      "fact": "This is a full fiscal-year total, not the holiday season alone.",
+      "sources": [
+        {
+          "url": "https://news.usps.com/2024/12/27/usps-releases-yearly-report-to-congress/",
+          "description": "approximately 112.5 billion pieces of mail and packages in fiscal year 2024. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "U.S. Postal Service",
+      "answerDisplay": "value",
+      "low": "110",
+      "high": "115"
+    },
+    {
+      "id": "q-saffron-flowers",
+      "category": "Food",
+      "difficulty": "hard",
+      "unit": "flowers",
+      "target": "150",
+      "text": "About how many flowers produce one gram of dried saffron?",
+      "reference": "Only the red stigmas are harvested from each flower.",
+      "explanation": "Royal Horticultural Society reports about 150 flowers per gram of dried saffron, harvested red stigmas and autumn-flowering saffron crocus. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Saffron comes from an autumn-flowering crocus.",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/herbs/saffron",
+          "description": "about 150 flowers per gram of dried saffron, harvested red stigmas and autumn-flowering saffron crocus. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Royal Horticultural Society",
+      "answerDisplay": "value",
+      "low": "140",
+      "high": "170"
+    },
+    {
+      "id": "q-pineapple-growing-time",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "months",
+      "target": "21",
+      "text": "How many months can a pineapple take from planting to harvest?",
+      "reference": "You can start a plant from the leafy top of a pineapple.",
+      "explanation": "University of Florida IFAS reports 18–24 months from planting to harvest depending on cultivar, practices and temperature; crowns can be used for planting.",
+      "fact": "Temperature and the kind of planting material affect the wait.",
+      "sources": [
+        {
+          "url": "https://ask.ifas.ufl.edu/publication/mg055",
+          "description": "18–24 months from planting to harvest depending on cultivar, practices and temperature; crowns can be used for planting. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "University of Florida IFAS",
+      "answerDisplay": "range",
+      "low": "18",
+      "high": "24"
+    },
+    {
+      "id": "q-watermelon-water",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "percent",
+      "target": "92",
+      "text": "About what percent of a watermelon's weight is water?",
+      "reference": "Think of how juicy a freshly cut slice is.",
+      "explanation": "National Watermelon Promotion Board reports watermelon is 92% water by weight and belongs to the cucumber plant family. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Watermelon belongs to the same plant family as cucumbers.",
+      "sources": [
+        {
+          "url": "https://www.watermelon.org/watermelon-101/facts-faqs/",
+          "description": "watermelon is 92% water by weight and belongs to the cucumber plant family. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Watermelon Promotion Board",
+      "answerDisplay": "value",
+      "low": "90",
+      "high": "94"
+    },
+    {
+      "id": "q-coffee-cherry-beans",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "beans",
+      "target": "2",
+      "text": "How many coffee beans are usually inside one coffee cherry?",
+      "reference": "The beans are the seeds, hidden inside sweet fruit pulp.",
+      "explanation": "Alimentarium reports a coffee cherry consists of pulp and two beans wrapped in a film and husk; cherries grow on coffee shrubs.",
+      "fact": "Coffee cherries grow on shrubs.",
+      "sources": [
+        {
+          "url": "https://www.alimentarium.org/en/fact-sheet/coffee-cherries",
+          "description": "a coffee cherry consists of pulp and two beans wrapped in a film and husk; cherries grow on coffee shrubs. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Alimentarium",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-original-ipod-songs",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "songs",
+      "target": "1000",
+      "text": "Up to how many songs did Apple advertise for the first iPod?",
+      "reference": "It carried music on a hard drive, rather than streamed it.",
+      "explanation": "Apple reports up to 1,000 CD-quality songs on the original 2001 hard-drive iPod. This was an advertised capacity, dependent on encoding.",
+      "fact": "Apple launched the original iPod in 2001.",
+      "sources": [
+        {
+          "url": "https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/",
+          "description": "up to 1,000 CD-quality songs on the original 2001 hard-drive iPod. This was an advertised capacity, dependent on encoding. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Apple",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-connect-four-checkers",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "checkers",
+      "target": "42",
+      "text": "How many checkers come in a standard Connect 4 game?",
+      "reference": "Two players drop checkers into an upright grid.",
+      "explanation": "Hasbro reports 42 checkers plus an upright grid and checker-catcher base in the standard game.",
+      "fact": "The grid catches the checkers for the next game.",
+      "sources": [
+        {
+          "url": "https://instructions.hasbro.com/en-us/instruction/connect-4-game-instructions",
+          "description": "42 checkers plus an upright grid and checker-catcher base in the standard game. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Hasbro",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-scrabble-tiles",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "tiles",
+      "target": "100",
+      "text": "How many tiles come in a classic English-language Scrabble set?",
+      "reference": "The letter tiles are drawn from a bag.",
+      "explanation": "Hasbro reports 100 wooden letter tiles, a letter bag and wooden tile racks in its classic English-language set.",
+      "fact": "Players keep their tiles on small racks.",
+      "sources": [
+        {
+          "url": "https://instructions.hasbro.com/en-us/instruction/scrabble-board-game",
+          "description": "100 wooden letter tiles, a letter bag and wooden tile racks in its classic English-language set. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Hasbro",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-barbie-soccer-height",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "inches",
+      "target": "11.5",
+      "text": "How many inches tall is Mattel's Barbie Soccer Doll?",
+      "reference": "Picture a full-size Barbie, rather than a miniature.",
+      "explanation": "Mattel reports an 11.5-inch Barbie Soccer Doll with a soccer ball accessory.",
+      "fact": "The doll comes with a soccer ball accessory.",
+      "sources": [
+        {
+          "url": "https://shop.mattel.com/products/barbie-soccer-doll-hcn17",
+          "description": "an 11.5-inch Barbie Soccer Doll with a soccer ball accessory. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Mattel",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-tennis-net-center",
+      "category": "Sports",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "3",
+      "text": "How many feet high is a tennis net at its center?",
+      "reference": "The middle dips lower than the net posts.",
+      "explanation": "International Tennis Federation reports net height 3 feet at center and 3.5 feet at the posts.",
+      "fact": "The posts hold the net half a foot higher than its center.",
+      "sources": [
+        {
+          "url": "https://www.itftennis.com/en/about-us/organisation/tennis-glossary/",
+          "description": "net height 3 feet at center and 3.5 feet at the posts. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "International Tennis Federation",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-hurdles-count",
+      "category": "Sports",
+      "difficulty": "easy",
+      "unit": "hurdles",
+      "target": "10",
+      "text": "How many hurdles must a runner clear in the men's 110 m hurdles?",
+      "reference": "The hurdles are spaced evenly along most of the race.",
+      "explanation": "World Athletics reports 10 hurdles in the men's 110 m race, spaced 9.14 meters (30 feet) apart.",
+      "fact": "The gaps between successive hurdles are 30 feet.",
+      "sources": [
+        {
+          "url": "https://worldathletics.org/disciplines/hurdles/110-metres-hurdles",
+          "description": "10 hurdles in the men's 110 m race, spaced 9.14 meters (30 feet) apart. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "World Athletics",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-nba-shot-clock",
+      "category": "Sports",
+      "difficulty": "easy",
+      "unit": "seconds",
+      "target": "24",
+      "text": "How many seconds does a full NBA shot clock start with?",
+      "reference": "A team has a limited time to attempt a shot.",
+      "explanation": "NBA reports the shot clock starts at 24 seconds unless a specific rule provides otherwise; shorter resets apply in defined situations.",
+      "fact": "Certain situations reset the clock to a shorter interval.",
+      "sources": [
+        {
+          "url": "https://official.nba.com/rule-no-7-24-second-clock/",
+          "description": "the shot clock starts at 24 seconds unless a specific rule provides otherwise; shorter resets apply in defined situations. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NBA",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-isner-mahut-duration",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "hours",
+      "target": "11.083333",
+      "text": "About how many hours of play did Isner–Mahut take at Wimbledon 2010?",
+      "reference": "The match needed three separate days to finish.",
+      "explanation": "Guinness World Records reports 11 hours 5 minutes of playing time across three days for Isner–Mahut in 2010, won by Isner. This is an approximate benchmark; individual examples can differ.",
+      "fact": "John Isner won the marathon match.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/94409-longest-tennis-wimbledon-match-singles",
+          "description": "11 hours 5 minutes of playing time across three days for Isner–Mahut in 2010, won by Isner. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "11",
+      "high": "11.2"
+    },
+    {
+      "id": "q-grand-canyon-length",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "miles",
+      "target": "277",
+      "text": "How many river miles long is the Grand Canyon?",
+      "reference": "Measure along the Colorado River, not straight across the rim.",
+      "explanation": "National Park Service reports 277 river miles from Lees Ferry to the Grand Wash Cliffs.",
+      "fact": "The standard endpoints are Lees Ferry and the Grand Wash Cliffs.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/grca/faqs.htm",
+          "description": "277 river miles from Lees Ferry to the Grand Wash Cliffs. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-yellowstone-geysers",
+      "category": "Nature",
+      "difficulty": "hard",
+      "unit": "geysers",
+      "target": "500",
+      "text": "Roughly how many active geysers are in Yellowstone?",
+      "reference": "Count geysers, rather than all hot springs and steam vents.",
+      "explanation": "National Park Service reports more than 500 active geysers, more than half the world's total; geysers are distinct from other hydrothermal features. This is an approximate benchmark; individual examples can differ.",
+      "fact": "The park contains more than half of the world's geysers.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+          "description": "more than 500 active geysers, more than half the world's total; geysers are distinct from other hydrothermal features. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value",
+      "low": "500",
+      "high": "700"
+    },
+    {
+      "id": "q-redwood-lifespan",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "years",
+      "target": "2000",
+      "text": "About how many years can a coast redwood live?",
+      "reference": "The oldest trees were growing long before modern California.",
+      "explanation": "National Park Service reports coast redwoods living up to about 2,000 years; giant sequoias larger by volume and coast redwoods taller. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Giant sequoias are bulkier, but coast redwoods grow taller.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/redw/faqs.htm",
+          "description": "coast redwoods living up to about 2,000 years; giant sequoias larger by volume and coast redwoods taller. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value",
+      "low": "1900",
+      "high": "2100"
     }
   ]
 }

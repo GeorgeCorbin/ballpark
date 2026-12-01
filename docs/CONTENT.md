@@ -13,7 +13,7 @@ See the [question writing guide](QUESTION-GUIDE.md) for question types, categori
    - `status: "approved"` questions in the file are published automatically; drafts and `review` items are not.
 3. Each day, `lib/game/schedule.ts` fills any unscheduled date from the published pool. It picks never-used questions first, then the least recently used, one per category where possible, ordered easy to hard, and never reuses a question within seven days. Admin scheduling still works and takes precedence for any date it fills first.
 
-At five questions a day, the 72-question bank contains more than 14 lineups' worth of content. Category balancing and prior scheduling affect when an individual question repeats. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
+At five questions a day, the 122-question bank contains more than 24 lineups' worth of content. Category balancing and prior scheduling affect when an individual question repeats. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
 
 ## Writing questions (summary)
 
@@ -37,3 +37,5 @@ The original 30 seed questions (5 approved space and earth-science questions and
 Answer presentation: use `answerDisplay: "value"` for a single reported figure even if scoring has a tolerance interval. Use `"range"` only for a defensible source-reported range, and provide a short `answerSource` publisher name for the reveal byline. The displayed answer range and scoring tolerance are distinct concepts; never label an editorial tolerance as a fact reported by the source.
 
 `tests/content.test.ts` checks the real bank for publication-schema validity, duplicate or retired ids, duplicate text, publisher attribution, documented HTTPS sources, and the mobile copy budget. These automated checks do not verify the truth of source claims; editorial research remains required.
+
+On 2026-12-01, another 50 source-checked questions were added, bringing the published bank to 122. Existing question records and scheduled lineups were preserved. The deployment seed publishes these additions to the shared rotation; never-used questions take priority for future unscheduled days.

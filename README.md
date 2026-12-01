@@ -41,7 +41,7 @@ Playwright uses `/usr/bin/chromium` when present, otherwise its installed Chromi
 
 ## Content
 
-The question bank lives in `content/questions.json`: **72 approved, source-checked questions across 10 categories**, written to be light, fun and answerable by gut feel rather than arithmetic. `npm run db:seed` syncs the file into the database on every deploy and makes sure today's challenge exists. Add questions by editing the file. Scheduled questions are locked, so revise one by giving it a new id. The original 30 seed questions are listed under `retired`. See the [question writing guide](docs/QUESTION-GUIDE.md) and `docs/CONTENT.md`.
+The question bank lives in `content/questions.json`: **122 approved, source-checked questions across 10 categories**, written to be light, fun and answerable by gut feel rather than arithmetic. `npm run db:seed` syncs the file into the database on every deploy and makes sure today's challenge exists. Add questions by editing the file. Scheduled questions are locked, so revise one by giving it a new id. The original 30 seed questions are listed under `retired`. See the [question writing guide](docs/QUESTION-GUIDE.md) and `docs/CONTENT.md`.
 
 ## Deployment and limits
 
