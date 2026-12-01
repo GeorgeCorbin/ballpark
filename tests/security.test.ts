@@ -95,6 +95,18 @@ describe("admin session integrity", () => {
   });
 });
 describe("origin and rate limits", () => {
+  it("keeps a custom suggestion window across retries and resets it only after expiry", async () => {
+    const key=prefix+'-hour';const before=Date.now();
+    await limit(key,1,3600000);
+    const stored=await db.rateLimit.findUniqueOrThrow({where:{key}});
+    expect(+stored.until-before).toBeGreaterThanOrEqual(3600000);
+    expect(+stored.until-Date.now()).toBeLessThanOrEqual(3600000);
+    await expect(limit(key,1,3600000)).rejects.toThrow('Too many requests');
+    expect((await db.rateLimit.findUniqueOrThrow({where:{key}})).until).toEqual(stored.until);
+    await db.rateLimit.update({where:{key},data:{until:new Date(0)}});
+    await limit(key,1,3600000);
+    expect(+(await db.rateLimit.findUniqueOrThrow({where:{key}})).until-Date.now()).toBeGreaterThan(3599000);
+  });
   it("accepts the configured origin but rejects cross-origin submissions", () => {
     vi.stubEnv("APP_URL", "https://ballparkit.xyz/path");
     expect(() =>

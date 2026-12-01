@@ -16,6 +16,8 @@ On `ballpark-prod`, releases, backups and rollback are automated; see [Automatic
 
 ## Operations
 
+Question-suggestion email requires server-only `SMTP_URL` and `SMTP_FROM` in Doppler before deployment. See [question-suggestion setup](QUESTION-SUGGESTIONS.md) for TLS, sender verification, limits and the local-only mail test sink. Normal production verification does not email the live inbox.
+
 - `/api/health` checks PostgreSQL and returns 503 if unavailable. Monitor it externally using tools you already operate.
 - `pm2 logs ballpark` contains timestamped Next/server errors. The game handler logs an error message, not guesses or cookies. Configure PM2 log rotation and disk usage alerts. Nginx access logs contain IPs: configure rotation and retention appropriately.
 - Daily `pg_dump --format=custom` to encrypted off-host storage, with short retention locally and longer retention remotely. Test a restore into a separate database. Never log a database password; use a protected `.pgpass` or environment file. Back up `.env` separately with access restricted. On `ballpark-prod`, encrypted local daily and pre-deploy backups with restore checks are already configured (see [Automatic backups and deployment recovery](#automatic-backups-and-deployment-recovery)); copying them off-host is not yet set up.
