@@ -3436,7 +3436,7 @@
       "researchStatus": "completed",
       "section": "Everyday objects and daily life",
       "questionId": "q-us-daily-waste-2018",
-      "publishedText": "In 2018, how many pounds of U.S. waste were generated per person daily?",
+      "publishedText": "U.S. everyday waste: how many pounds per person per day in 2018?",
       "checks": {
         "familiarity": "Recognizable everyday object or activity.",
         "guessability": "Picture a day’s everyday discarded goods, counting the recycling bin as well as the trash.",

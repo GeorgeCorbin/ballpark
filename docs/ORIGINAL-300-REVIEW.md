@@ -47,7 +47,7 @@ Numbers refer to the recovered brainstorm. Wording below is the final in-game wo
 | 194 | About how many days do cells take to renew the outer skin layer? | 30 days | [British Association of Dermatologists](https://cdn.bad.org.uk/uploads/2024/04/15113327/Derm_Handbook_3rd-Edition-_Nov_2020.pdf) |
 | 196 | How many bones are in one adult hand, including its wrist? | 27 bones | [Cleveland Clinic](https://my.clevelandclinic.org/departments/orthopaedics-rheumatology/depts/hand-wrist-elbow-shoulder-surgery) |
 | 226 | One drip a second: about how many gallons can a tap waste yearly? | 3,000 U.S. gallons | [U.S. Environmental Protection Agency](https://www.epa.gov/watersense/fix-leak-week) |
-| 231 | In 2018, how many pounds of U.S. waste were generated per person daily? | 4.9 pounds | [U.S. Environmental Protection Agency](https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/national-overview-facts-and-figures-materials) |
+| 231 | U.S. everyday waste: how many pounds per person per day in 2018? | 4.9 pounds | [U.S. Environmental Protection Agency](https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/national-overview-facts-and-figures-materials) |
 | 233 | About how many empty 12-ounce soda cans use a pound of aluminum? | 34 cans | [Can Manufacturers Institute](https://www.cancentral.com/wp-content/uploads/2023/01/ABCs_0.pdf) |
 | 244 | How far, in feet, did MLB track 2019’s longest home run? | 505 feet | [Major League Baseball / Statcast](https://baseballsavant.mlb.com/savant-player/nomar-mazara-608577) |
 | 265 | About how many pounds of snow can a Zamboni remove in a resurfacing? | 2,500 pounds | [Zamboni Company](https://zamboni.com/about/fun-facts/) |
