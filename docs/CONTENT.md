@@ -13,7 +13,7 @@ See the [question writing guide](QUESTION-GUIDE.md) for question types, categori
    - `status: "approved"` questions in the file are published automatically; drafts and `review` items are not.
 3. Each day, `lib/game/schedule.ts` fills any unscheduled date from the published pool. It picks never-used questions first, then the least recently used, one per category where possible, ordered easy to hard, and never reuses a question within seven days. Admin scheduling still works and takes precedence for any date it fills first.
 
-At five questions a day, the 145-question bank contains 29 lineups' worth of content. Category balancing and prior scheduling affect when an individual question repeats. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
+At five questions a day, the 191-question bank contains 38 complete lineups' worth of content, plus one question. Category balancing and prior scheduling affect when an individual question repeats. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
 
 ## Writing questions (summary)
 
@@ -56,4 +56,12 @@ The three saved holdovers were researched and resolved in [`content/reviews/2026
 
 The first review’s London Eye hold is resolved: current official sources agree on approximately 30 minutes per rotation. The 25/28-person pod-capacity figures are a different measurement. The inaccessible tiger PDF was replaced with Smithsonian’s overnight feeding benchmark, rather than republishing an indexed snippet.
 
-This follow-up closes only the **three explicitly recorded holds**. The other **262 original entries have no saved text in the repository** and cannot be marked researched or rejected from this record. The owner has been asked to recover the original numbered message; the pasted follow-up transcript restores criteria and already-published questions, but not the missing candidates.
+At that point the follow-up closed only the **three explicitly recorded holds**; the other 262 original entries were unavailable. That limitation is now resolved by the recovered original list and completed review below. The older review files retain their historical scope.
+
+## Completed review of the recovered 300 candidates
+
+The owner supplied the original numbered brainstorm. It is now preserved unchanged in [`content/candidates/original-300.txt`](../content/candidates/original-300.txt), with its SHA-256 recorded in [`content/reviews/full-300.json`](../content/reviews/full-300.json). The ledger accounts for **all 300**: **38 already published**, **46 newly approved**, **187 rejected during editorial screening**, and **29 rejected after research**. None remains pending. Early editorial rejections were not verified for publication; a completed review does not mean all brainstorm claims were proven true.
+
+The 46 additions bring the approved bank from **145 to 191**, preserving every earlier record and scheduled lineup. The deployment seed adds them to the eligible, never-used-first pool for future unscheduled dates. The [readable review and complete additions table](ORIGINAL-300-REVIEW.md) includes final wording, answers and publisher links. Each new ledger entry records the seven checks, its research sources and any derived calculation.
+
+Important corrections include pinning the paper-plane duration to its new 2026 record, keeping the pumpkin record explicitly in 2025, identifying the giant Disney jigsaw without a stale largest-puzzle claim, replacing unsupported Oreo sales with dated manufacturer production, and defining Coca-Cola's brands and serving size before the guess. Conflicting album-sales totals, undefined package sizes and near-duplicate tasks remain excluded. Rejected candidates are review records, not fabricated database drafts or silently eligible questions.

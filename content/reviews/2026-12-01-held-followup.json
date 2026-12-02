@@ -7,6 +7,7 @@
   "knownOriginalCandidatesAccountedFor": 38,
   "remainingOriginalEntriesWithoutSavedText": 262,
   "completionStatus": "Recorded holdovers resolved. Full original-list review remains blocked on recovering the numbered candidate text; the missing entries are not assumed rejected or researched.",
+  "subsequentResolution": "The original list was later recovered and all 300 candidates received final decisions. See full-300.json for the completed review; the counts and scope above describe this earlier follow-up only.",
   "approved": [
     {
       "candidate": "London Eye rotation",

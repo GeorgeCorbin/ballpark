@@ -81,20 +81,20 @@ Choose relatable, interesting questions first; category variety is a secondary g
 
 | Category | Current count | Good topics |
 | --- | --- | --- |
-| Animals | 26 | Speed, size, sleep, lifespan, odd anatomy |
-| Landmarks | 19 | Famous buildings, monuments, bridges |
-| Sports | 15 | Baseball first (it's the game's theme), then other big sports and events |
-| Food | 17 | Snacks, fast food, food records, what a country eats |
-| Nature | 13 | Weather, geysers, trees, oceans, mountains |
-| Pop Culture | 18 | Toys, awards, holidays, famous objects |
+| Animals | 37 | Speed, size, sleep, lifespan, odd anatomy |
+| Landmarks | 21 | Famous buildings, monuments, bridges |
+| Sports | 17 | Baseball first (it's the game's theme), then other big sports and events |
+| Food | 24 | Snacks, fast food, food records, what a country eats |
+| Nature | 17 | Weather, geysers, trees, oceans, mountains |
+| Pop Culture | 24 | Toys, awards, holidays, famous objects |
 | Space | 6 | Vivid comparisons involving familiar subjects; avoid orbital-period and rotation-period quizzes |
-| Everyday Life | 12 | Money, home, daily habits |
-| History | 7 | Famous objects and art from the past |
-| Human Body | 12 | Heartbeats, hair, sleep, senses |
+| Everyday Life | 21 | Money, home, daily habits |
+| History | 9 | Famous objects and art from the past |
+| Human Body | 15 | Heartbeats, hair, sleep, senses |
 
-Counts reflect the 145 active questions after the shortlist and recorded-hold reviews on 2026-12-01. Retired questions do not count toward the rotation. Improve variety only with questions that pass the relatability test.
+Counts reflect the 191 active questions after the completed original-300 review on 2026-12-01. Retired questions do not count toward the rotation. Improve variety only with questions that pass the relatability test.
 
-Difficulty is currently 51 easy, 72 medium and 22 hard. Each day's five are shown easy to hard, so keep enough easy questions for a friendly opener. Aim for roughly a third easy, half medium and the rest hard.
+Difficulty is currently 64 easy, 93 medium and 34 hard. Each day's five are shown easy to hard, so keep enough easy questions for a friendly opener. Aim for roughly a third easy, half medium and the rest hard.
 
 ## Good vs. bad
 
@@ -196,6 +196,8 @@ A short bonus fact for the reveal screen, related but not repeating the explanat
 
 ## Adding a question, step by step
 
+For a numbered batch, save the complete original list before rewriting or researching. Give every candidate a final decision and a specific reason; map retained candidates to stable question IDs and source links. Keep screening rejections distinct from source-checked approvals. The [original-300 ledger](../content/reviews/full-300.json) and [readable review](ORIGINAL-300-REVIEW.md) show the format. Do not call missing candidates researched, rejected or database drafts merely because a subset was published.
+
 1. **Pitch it.** Explain the familiar subject, the guessing anchor and why its reveal is interesting. Check the owner rejection examples, then run the question through the test at the top of this guide.
 2. **Research.** Find a primary source for the answer and for the reference and fact numbers. Write down the exact wording.
 3. **Decide the details.** Target, range (if any), difficulty and category.
@@ -207,6 +209,6 @@ To fix a question that has already been played, don't edit it: scores depend on 
 
 ## Keeping the bank fresh
 
-- At five a day, 145 questions provide 29 lineups' worth of content. Actual repeat timing depends on category balancing and prior scheduling. Adding even five a week keeps repeats rare.
+- At five a day, 191 questions provide 38 complete lineups' worth of content plus one question. Actual repeat timing depends on category balancing and prior scheduling. Adding even five a week keeps repeats rare.
 - Some answers change: contest records, yearly production figures, Old Faithful's interval, the Times Square Ball and Federal Reserve bill lifespans. Re-check them about once a year.
 - When adding questions, start with relatable ideas. Use category gaps only to choose between equally strong candidates.
