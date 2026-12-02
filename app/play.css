@@ -205,3 +205,12 @@
 .review-round details{margin:8px 0 0;color:var(--ink)}
 .review-round summary{padding:10px 0;min-height:44px;font-size:12px}
 .scorebook-review .play-primary{width:100%;justify-content:space-between;margin-top:16px}
+
+/* Quiet feedback shares the existing details row; targets remain touch friendly. */
+.play-reveal-actions{display:flex;align-items:center;justify-content:center;gap:12px;min-height:44px;flex:none}
+.question-rating{display:flex;align-items:center;gap:2px;flex:none}
+.question-rating button{display:grid;place-items:center;width:44px;height:44px;flex:none;padding:0;background:transparent;border:1px solid transparent;border-radius:3px;color:var(--ink)}
+.question-rating button[aria-pressed="true"]{color:#9b3028;border-color:#a63e3266;background:#a63e3212}
+.question-rating button:disabled{opacity:.6}
+.question-rating button:focus-visible{outline:2px solid var(--orange);outline-offset:-3px}
+@media(hover:hover){.question-rating button:hover:not(:disabled){background:#263b4b0c}}

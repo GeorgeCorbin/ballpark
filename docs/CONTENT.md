@@ -13,7 +13,7 @@ See the [question writing guide](QUESTION-GUIDE.md) for question types, categori
    - `status: "approved"` questions in the file are published automatically; drafts and `review` items are not.
 3. Each day, `lib/game/schedule.ts` fills any unscheduled date from the published pool. It picks never-used questions first, then the least recently used, one per category where possible, ordered easy to hard, and never reuses a question within seven days. Admin scheduling still works and takes precedence for any date it fills first.
 
-At five questions a day, the 107-question bank contains more than 21 lineups' worth of content. Category balancing and prior scheduling affect when an individual question repeats. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
+At five questions a day, the 142-question bank contains more than 28 lineups' worth of content. Category balancing and prior scheduling affect when an individual question repeats. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
 
 ## Writing questions (summary)
 
@@ -41,3 +41,11 @@ Answer presentation: use `answerDisplay: "value"` for a single reported figure e
 On 2026-12-01, another 50 source-checked questions were added, bringing the published bank to 122. Existing question records and scheduled lineups were preserved. The deployment seed publishes these additions to the shared rotation; never-used questions take priority for future unscheduled days.
 
 On 2026-12-01, owner review retired 15 of the latest 50 additions, leaving 107 active questions. Relatability takes precedence over filling category gaps: familiar subjects, surprising quantities, and a satisfying gut-feel guess. See the rejection examples in [QUESTION-GUIDE.md](QUESTION-GUIDE.md). A credible source is required, but does not by itself make a question worth publishing.
+
+## December 1, 2026 shortlist review
+
+The 300-item brainstorm was a screening list, not a publication-ready bank. A researched subset of **35** passed the seven checks and was appended to rotation, bringing the approved bank from 107 to **142**. See [`content/reviews/2026-12-01-shortlist.json`](../content/reviews/2026-12-01-shortlist.json) for retained candidate numbers, guessing paths, source interpretation and calculations. Other ideas remain unpublished; this does not claim that all 300 were source-verified.
+
+The review corrected the 2024 Oscars carpet to 700 feet, distinguished original Friends episodes from combined streaming entries, specified total Eras Tour attendance rather than unique fans, and replaced an outdated penguin endurance-record question with a typical 3–6 minute dive. London Eye timing remains on hold because official pages conflict; tiger meal size remains on hold because the primary fact-sheet URL no longer fetches.
+
+Player thumbs-up/down totals appear alongside each question in the private admin bank. Each anonymous identity has one editable vote per question, available only after its reveal; selecting the same vote again removes it. Treat this as self-selected editorial feedback, not a representative survey. Cookie resets permit a new identity, and ratings do not automatically approve or retire content.

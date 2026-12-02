@@ -26,6 +26,7 @@ model Question {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
   slots Slot[]
+  feedback QuestionFeedback[]
 }
 model Challenge {
   id String @id @default(cuid())
@@ -49,6 +50,7 @@ model Player {
   id String @id
   createdAt DateTime @default(now())
   games Game[]
+  feedback QuestionFeedback[]
 }
 model Game {
   id String @id @default(cuid())
@@ -88,6 +90,19 @@ model RateLimit {
   key String @id
   count Int
   until DateTime
+}
+
+model QuestionFeedback {
+  id String @id @default(cuid())
+  playerId String
+  questionId String
+  vote Int
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  player Player @relation(fields:[playerId], references:[id], onDelete:Cascade)
+  question Question @relation(fields:[questionId], references:[id], onDelete:Cascade)
+  @@unique([playerId,questionId])
+  @@index([questionId])
 }
 
 model AnalyticsVisit {

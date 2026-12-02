@@ -24,7 +24,7 @@ describe.sequential('transactional gameplay against PostgreSQL',()=>{
   // Either concurrent request may acquire the database lock first. The winner is final.
   const first=s.game!.rounds![0];
   expect([exact,wild]).toContain(first.guess);
-  expect(first.score).toBe(first.guess===exact?85:0);
+  expect(first.score).toBe(first.guess===exact?85:10);
   await gameAction(id,'submit',exact,0);
   expect((await get()).game!.rounds![0]).toEqual(first);
   expect(first.answer?.target).toBe(exact);

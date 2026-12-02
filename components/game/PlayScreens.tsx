@@ -1,6 +1,6 @@
 'use client';
 import { useLayoutEffect, useRef } from 'react';
-import { ArrowRight, Lightbulb, Share2, X } from 'lucide-react';
+import { ArrowRight, Lightbulb, Share2, ThumbsUp, ThumbsDown, X } from 'lucide-react';
 import type { GameState } from '@/lib/game/service';
 import { emoji, RULES } from '@/lib/game/rules';
 
@@ -45,7 +45,15 @@ export function QuestionCard({ round, remaining, guess, busy, onGuess, onReferen
   </section>;
 }
 
-export function AnswerReveal({ round, busy, onNext }: { round: Round; busy: boolean; onNext: () => void }) {
+function QuestionRating({ vote, busy, onVote }: { vote: number | null; busy: boolean; onVote: (vote: number) => void }) {
+  return <div className="question-rating" role="group" aria-label="Rate this question">
+    <button type="button" disabled={busy} aria-label="Like this question" aria-pressed={vote === 1} title="Like this question" onClick={() => onVote(vote === 1 ? 0 : 1)}><ThumbsUp size={17} /></button>
+    <button type="button" disabled={busy} aria-label="Dislike this question" aria-pressed={vote === -1} title="Dislike this question" onClick={() => onVote(vote === -1 ? 0 : -1)}><ThumbsDown size={17} /></button>
+    <span className="sr-only" role="status">{vote === 1 ? 'Liked. Select again to remove your rating.' : vote === -1 ? 'Disliked. Select again to remove your rating.' : 'No rating selected.'}</span>
+  </div>;
+}
+
+export function AnswerReveal({ round, busy, onNext, onFeedback }: { round: Round; busy: boolean; onNext: () => void; onFeedback: (vote: number) => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const answer = round.answer!;
   const range = answer.displayRange && answer.low && answer.high;
@@ -62,8 +70,8 @@ export function AnswerReveal({ round, busy, onNext }: { round: Round; busy: bool
     <p className="play-unit">{round.question.unit}</p>
     <p className="play-answer-source">from {answer.source}</p>
     <p className="play-discovery">{teaser}</p>
-    {round.referenceUsed && <p className="play-deduction">{round.accuracy} accuracy − 15 reference = {round.score} points{(round.accuracy ?? 0) < 15 ? ' (minimum 0)' : ''}</p>}
-    <button className="play-details-button" onClick={() => dialog.current?.showModal()}>Why this answer?</button>
+    {round.referenceUsed && <p className="play-deduction">{round.guess ? <>{round.accuracy} accuracy − 15 reference = {round.score} points{(round.accuracy ?? 0) - RULES.penalty < RULES.minimumGuessScore ? ` (${RULES.minimumGuessScore}-point minimum)` : ''}</> : 'No valid guess · 0 points'}</p>}
+    <div className="play-reveal-actions"><button className="play-details-button" onClick={() => dialog.current?.showModal()}>Why this answer?</button><QuestionRating vote={round.feedback} busy={busy} onVote={onFeedback} /></div>
     <button className="button primary play-primary" disabled={busy} onClick={onNext}>{round.position === 4 ? 'See my scorecard' : 'Next question'}<ArrowRight size={19} /></button>
     <dialog ref={dialog} className="answer-dialog" aria-labelledby="answer-detail-title" onClick={e => { if (e.target === e.currentTarget) dialog.current?.close(); }}>
       <div className="answer-dialog-heading"><span className="play-kicker">The scouting report</span><button aria-label="Close answer details" onClick={() => dialog.current?.close()}><X size={21} /></button></div>
@@ -74,14 +82,14 @@ export function AnswerReveal({ round, busy, onNext }: { round: Round; busy: bool
       {scoringRange && <p className="answer-scoring-note">For scoring, guesses from {exact(answer.low!)} to {exact(answer.high!)} {round.question.unit} receive full accuracy points. Outside that tolerance, scoring uses the nearest boundary.</p>}
       {round.guess && <p>Your guess was {Math.max(Number(round.guess) / Number(answer.target), Number(answer.target) / Number(round.guess)).toLocaleString('en', { maximumFractionDigits: 2 })}× from the reference value of {exact(answer.target)} {round.question.unit}.</p>}
       <p>{answer.explanation}</p>{answer.fact && <p>{answer.fact}</p>}
-      <p>Accuracy: {round.accuracy}/100{round.referenceUsed ? ' · Reference: −15 points' : ''}. Final score: {round.score} (minimum 0).</p>
+      <p>Accuracy: {round.accuracy}/100{round.referenceUsed ? ' · Reference: −15 points' : ''}. Final score: {round.score}. Valid guesses earn at least {RULES.minimumGuessScore} points after any reference deduction; unanswered or invalid guesses earn 0.</p>
       <h3>Sources</h3>{(answer.sources as { url: string; description: string }[])?.map(s => <a key={s.url} href={s.url} target="_blank" rel="noreferrer">{s.description} ↗</a>)}
     </dialog>
   </section>;
 }
 
-export function ResultCard({ game, number, streak, reset, copied, onShare, onHome }: {
-  game: PlayedGame; number: number; streak: number; reset: string; copied: boolean; onShare: () => void; onHome: () => void;
+export function ResultCard({ game, number, streak, reset, copied, onShare, onHome, busy, onFeedback }: {
+  game: PlayedGame; number: number; streak: number; reset: string; copied: boolean; onShare: () => void; onHome: () => void; busy: boolean; onFeedback: (position: number, vote: number) => void;
 }) {
   const review = useRef<HTMLDialogElement>(null);
   const canReview = game.completed && game.rounds?.length === 5 && game.rounds.every(r => r.answer);
@@ -109,6 +117,7 @@ export function ResultCard({ game, number, streak, reset, copied, onShare, onHom
           <h3 id={`review-question-${i}`}>{r.question.text}</h3>
           <dl className="review-comparison"><div><dt>Your guess</dt><dd>{r.guess ? exact(r.guess) : 'No guess'}<small>{r.question.unit}</small></dd></div><div><dt>Answer</dt><dd>{a.displayRange && a.low && a.high ? `${exact(a.low)}–${exact(a.high)}` : exact(a.target)}<small>{r.question.unit}</small></dd></div></dl>
           <p className="review-source">from {source ? <a href={source.url} target="_blank" rel="noreferrer">{a.source} ↗</a> : a.source}</p>
+          <QuestionRating vote={r.feedback} busy={busy} onVote={vote => onFeedback(r.position, vote)} />
           {r.referenceUsed && <p className="review-reference">Reference used · −15 points</p>}
           <details><summary>Why this answer?</summary><p>{a.explanation}</p>{a.fact && <p>{a.fact}</p>}</details>
         </article>;

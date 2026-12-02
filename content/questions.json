@@ -2302,6 +2302,965 @@
       "answerDisplay": "value",
       "low": "1900",
       "high": "2100"
+    },
+    {
+      "id": "q-paper-plane-distance-2025",
+      "text": "How many feet did the record paper airplane fly in December 2025?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "323",
+      "reference": "An NBA basketball court is 94 feet long.",
+      "explanation": "Guinness records a 98.43-meter throw in Shanghai on December 28, 2025: 322 feet 11 inches, or about 323 feet. This is the record achieved on that date, not a claim that records never change.",
+      "fact": "That is longer than three NBA courts placed end to end.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/farthest-flight-by-a-paper-aircraft",
+          "description": "Guinness: 98.43 meters (322 feet 11 inches), achieved in Shanghai on December 28, 2025."
+        },
+        {
+          "url": "https://jr.nba.com/interactive-court/",
+          "description": "Jr. NBA court diagram: an NBA court is 94 feet long (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "320",
+      "high": "325"
+    },
+    {
+      "id": "q-friends-original-episodes",
+      "text": "How many original episodes of Friends were made?",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "episodes",
+      "target": "236",
+      "reference": "Friends ran for 10 seasons.",
+      "explanation": "Warner Bros. lists 236 original episodes across ten seasons. Some streaming libraries combine multipart broadcasts into fewer entries; we also give full accuracy for 234 to 236. The later unscripted cast reunion is separate.",
+      "fact": "A streaming episode count can differ when two original parts are combined.",
+      "sources": [
+        {
+          "url": "https://press.wbd.com/us/media-release/one-where-they-got-back-together",
+          "description": "WarnerMedia announcement: all 236 original episodes, a ten-season run, and a separate unscripted cast reunion."
+        },
+        {
+          "url": "https://www.hulu.com/series/friends-5448d350-f8c7-4951-a4c1-1a580e738753",
+          "description": "Hulu lists ten seasons and 234 library entries; this is why the question specifies original episodes."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Warner Bros.",
+      "answerDisplay": "value",
+      "low": "234",
+      "high": "236"
+    },
+    {
+      "id": "q-harry-potter-film-hours",
+      "text": "About how many hours do the eight original Harry Potter films total?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "hours",
+      "target": "19.65",
+      "reference": "Deathly Hallows Part 2 alone runs just over two hours.",
+      "explanation": "Warner Home Video's eight-film collection is listed at 1,179 minutes, or 19 hours 39 minutes, including credits. We accept 19 to 21 hours for this approximate original-film marathon; extended editions, extras and spin-offs are excluded.",
+      "fact": "That is almost an entire day of films before taking any breaks.",
+      "sources": [
+        {
+          "url": "https://www.target.com/p/-/A-13810603",
+          "description": "Warner Home Video eight-film collection at Target: total runtime 1,179 minutes."
+        },
+        {
+          "url": "https://www.bbfc.co.uk/release/harry-potter-and-the-deathly-hallows-part-2-q29sbgvjdglvbjpwwc00njc5ntm",
+          "description": "BBFC: 2011 2D cinema version of Deathly Hallows Part 2 runs 130 minutes 16 seconds."
+        },
+        {
+          "url": "https://www.harrypotter.com/discover/films",
+          "description": "Official Harry Potter film list distinguishes the eight Harry Potter films from Fantastic Beasts."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Warner Home Video / Target",
+      "answerDisplay": "value",
+      "low": "19",
+      "high": "21"
+    },
+    {
+      "id": "q-sulley-fur-hairs",
+      "text": "About how many million hairs cover Sulley in Monsters, Inc.?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "million hairs",
+      "target": "2.320413",
+      "reference": "A human scalp has around 100,000 hairs.",
+      "explanation": "Disney's D23 says the animators gave Sulley 2,320,413 individual hairs: about 2.32 million. This describes the computer-generated character's fur, not a real animal. We accept 2.2 to 2.5 million.",
+      "fact": "The animation team studied imitation llama and gorilla fur.",
+      "sources": [
+        {
+          "url": "https://d23.com/this-day/monsters-inc-premieres/",
+          "description": "Disney D23: Sulley had 2,320,413 individual hairs; animators studied imitation llama and gorilla fur."
+        },
+        {
+          "url": "https://medlineplus.gov/ency/article/003246.htm",
+          "description": "MedlinePlus: the average scalp contains about 100,000 hairs (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Disney D23",
+      "answerDisplay": "value",
+      "low": "2.2",
+      "high": "2.5"
+    },
+    {
+      "id": "q-rapunzel-hair-length",
+      "text": "How many feet long is Rapunzel’s hair in Tangled?",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "70",
+      "reference": "A basketball hoop is 10 feet off the floor.",
+      "explanation": "Disney describes Rapunzel's magical golden hair in Tangled as 70 feet long. This is the film's stated character detail, not a measurement of a real person's hair.",
+      "fact": "Imagine laying that tower-length hair along the ground.",
+      "sources": [
+        {
+          "url": "https://www.disneyanimation.com/films/tangled/",
+          "description": "Walt Disney Animation Studios describes Rapunzel as having 70 feet of magical golden hair."
+        },
+        {
+          "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/",
+          "description": "NBA Rule 1: the upper edge of the basket ring is 10 feet above the floor (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Walt Disney Animation Studios",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-sesame-street-countries-2019",
+      "text": "By 2019, Sesame Street reached children in about how many countries?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "countries",
+      "target": "150",
+      "reference": "The United Nations has 193 member countries.",
+      "explanation": "Sesame Workshop's 50th-anniversary announcement in 2019 said the program reached children in 150 countries. The date matters: this is that reported reach, not a current count of countries or local productions.",
+      "fact": "The same announcement reported more than 70 languages.",
+      "sources": [
+        {
+          "url": "https://sesameworkshop.org/about-us/press-room/sesame-street-celebrates-50-years-and-counting/",
+          "description": "Sesame Workshop 2019 anniversary announcement: 150 countries and more than 70 languages."
+        },
+        {
+          "url": "https://www.un.org/en/about-us",
+          "description": "United Nations: 193 member states (reference; not a claim that this is the only definition of a country)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Sesame Workshop",
+      "answerDisplay": "value",
+      "low": "145",
+      "high": "155"
+    },
+    {
+      "id": "q-oscars-red-carpet-2024",
+      "text": "How many feet long was the 2024 Oscars red carpet?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "700",
+      "reference": "An NBA basketball court is 94 feet long.",
+      "explanation": "Associate producer Joe Lewis told ABC that the 2024 Oscars used 700 linear feet of carpet. Other years can differ, so this question names 2024. We accept 680 to 720 feet.",
+      "fact": "That is longer than seven NBA basketball courts.",
+      "sources": [
+        {
+          "url": "https://abc13.com/post/oscars-2024-academy-awards-red-carpet-joe-lewis/14504657/",
+          "description": "ABC interview with Oscars associate producer Joe Lewis: 700 linear feet of carpet for the 2024 ceremony."
+        },
+        {
+          "url": "https://jr.nba.com/interactive-court/",
+          "description": "Jr. NBA court diagram: an NBA court is 94 feet long (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Oscars producer Joe Lewis / ABC",
+      "answerDisplay": "value",
+      "low": "680",
+      "high": "720"
+    },
+    {
+      "id": "q-eras-tour-total-attendance",
+      "text": "What was Taylor Swift’s Eras Tour total attendance, in millions?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "million visits",
+      "target": "10.168008",
+      "reference": "The Eras Tour ran for 149 shows.",
+      "explanation": "Guinness records 10,168,008 total attendances across the tour's 149 performances, about 10.17 million. These are admissions, not a count of different people: someone attending twice contributes twice. We accept 10 to 10.4 million.",
+      "fact": "The tour visited 21 countries.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/775987-highest-attendance-for-a-music-tour-by-a-female-artist",
+          "description": "Guinness: total attendance 10,168,008 across 149 performances in 21 countries, March 2023 to December 2024."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "10",
+      "high": "10.4"
+    },
+    {
+      "id": "q-cinderella-castle-height",
+      "text": "How many feet tall is Cinderella Castle at Disney World?",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "189",
+      "reference": "A basketball hoop is 10 feet off the floor.",
+      "explanation": "Walt Disney World lists Cinderella Castle in Florida's Magic Kingdom at 189 feet. Naming Disney World avoids confusing it with castles at other Disney parks.",
+      "fact": "Inside, glass mosaics tell Cinderella’s story.",
+      "sources": [
+        {
+          "url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/cinderella-castle/",
+          "description": "Walt Disney World: Cinderella Castle is 189 feet tall and has glass mosaics depicting the story."
+        },
+        {
+          "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/",
+          "description": "NBA Rule 1: the upper edge of the basket ring is 10 feet above the floor (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Walt Disney World",
+      "answerDisplay": "value",
+      "low": "185",
+      "high": "195"
+    },
+    {
+      "id": "q-coke-sugar-teaspoons",
+      "text": "About how many teaspoons of sugar are in a U.S. 12-ounce Coke?",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "teaspoons",
+      "target": "9.75",
+      "reference": "A teaspoon of sugar weighs about 4 grams.",
+      "explanation": "Coca-Cola lists 39 grams of sugar in a U.S. 12-fluid-ounce can. Using the American Heart Association's approximate 4 grams per teaspoon gives 9.75 teaspoons, roughly ten. We accept 9 to 10.5; spoon measures are approximate.",
+      "fact": "That is a lot to picture spooning into one small drink.",
+      "sources": [
+        {
+          "url": "https://www.coca-cola.com/us/en/about-us/faq/how-much-sugar-is-in-coca-cola",
+          "description": "Coca-Cola U.S. FAQ: 39 grams of sugar in a 12-ounce can."
+        },
+        {
+          "url": "https://www.heart.org/en/healthy-living/healthy-eating/healthy-food-facts",
+          "description": "American Heart Association: a teaspoon of sugar is about 4 grams (reference and conversion)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Coca-Cola / American Heart Association",
+      "answerDisplay": "value",
+      "low": "9",
+      "high": "10.5"
+    },
+    {
+      "id": "q-dairy-cow-daily-milk",
+      "text": "How many gallons of milk does an average U.S. dairy cow make daily?",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "U.S. gallons",
+      "target": "6.5",
+      "reference": "A large-breed calf’s milk ration can be 1¼–1½ gallons daily.",
+      "explanation": "American Dairy Association North East gives an average U.S. dairy cow's daily production as 6 to 7 gallons. It varies with breed, feed, health and stage of lactation. This is a published typical range, not a promise about every cow.",
+      "fact": "Daily production changes through a cow’s lactation.",
+      "sources": [
+        {
+          "url": "https://americandairy.com/dairy-farms/dairy-facts/",
+          "description": "American Dairy Association North East: an average U.S. dairy cow produces 6 to 7 gallons of milk daily; output varies."
+        },
+        {
+          "url": "https://extension.psu.edu/whole-milk-considerations",
+          "description": "Penn State Extension discusses 5–6 U.S. quarts of whole milk daily for large-breed calves, equivalent to 1.25–1.5 gallons (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "American Dairy Association North East",
+      "answerDisplay": "range",
+      "low": "6",
+      "high": "7"
+    },
+    {
+      "id": "q-record-ice-cream-scoop-weight",
+      "text": "How many pounds did a six-foot-wide record ice cream scoop weigh?",
+      "category": "Food",
+      "difficulty": "hard",
+      "unit": "pounds",
+      "target": "3010",
+      "reference": "A U.S. gallon of ice cream must weigh at least 4½ pounds.",
+      "explanation": "Guinness records Kemps' 2014 scoop at 3,010 pounds. It was 6 feet 2 inches wide and 5 feet 6 inches tall, so 'six-foot-wide' is a rounded scale clue. We accept 2,900 to 3,100 pounds. The question asks about that scoop, not an unspecified serving.",
+      "fact": "The strawberry ice cream was served free to festival visitors.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/largest-scoop-of-ice-cream",
+          "description": "Guinness: Kemps strawberry scoop weighed 3,010 pounds; width 6 feet 2 inches, height 5 feet 6 inches; June 2014; free festival servings."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/xhtml/CFR-2025-title21-vol2-part135.html",
+          "description": "FDA 21 CFR 135.110: ice cream weighs at least 4.5 pounds per U.S. gallon (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "2900",
+      "high": "3100"
+    },
+    {
+      "id": "q-corn-ear-kernels",
+      "text": "About how many kernels are on a typical ear of corn?",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "kernels",
+      "target": "800",
+      "reference": "Corn kernels often grow in 16–18 rows around the cob.",
+      "explanation": "Iowa Corn gives about 800 kernels on a typical ear in its corn-production facts. Ear size and variety vary; this is a field-corn benchmark, not a fixed count for every sweetcorn cob. Our 500–900 scoring tolerance is editorial, not a source-reported range.",
+      "fact": "Those kernels are arranged in rows, rather than scattered randomly.",
+      "sources": [
+        {
+          "url": "https://www.iowacorn.org/corn-facts-faq/",
+          "description": "Iowa Corn: a typical ear has about 800 kernels; agricultural corn-production context."
+        },
+        {
+          "url": "https://www.agry.purdue.edu/ext/corn/pubs/corn-06.htm",
+          "description": "Purdue Extension: harvested ears typically have 16–18 kernel rows (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Iowa Corn",
+      "answerDisplay": "value",
+      "low": "500",
+      "high": "900"
+    },
+    {
+      "id": "q-apples-gallon-cider",
+      "text": "About how many apples make one U.S. gallon of fresh cider?",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "apples",
+      "target": "36",
+      "reference": "A U.S. gallon fills 16 measuring cups.",
+      "explanation": "UMass Extension gives approximately 36 apples for a gallon of cider. Apple size and juice yield vary, so we use 30–40 as an editorial scoring tolerance around that benchmark, not as a published biological range.",
+      "fact": "The number depends on both apple size and how much juice is extracted.",
+      "sources": [
+        {
+          "url": "https://www.umass.edu/agriculture-food-environment/nutrition/publications-resources/harvest-of-month/apples",
+          "description": "UMass Extension apple facts: approximately 36 apples are needed to make a gallon of cider."
+        },
+        {
+          "url": "https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies",
+          "description": "NIST household measure equivalencies: one U.S. gallon equals 16 cups (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "UMass Extension",
+      "answerDisplay": "value",
+      "low": "30",
+      "high": "40"
+    },
+    {
+      "id": "q-giraffe-tongue-length",
+      "text": "About how many inches long is a giraffe’s tongue?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "inches",
+      "target": "18",
+      "reference": "A U.S. dollar bill is just over 6 inches long.",
+      "explanation": "San Diego Zoo describes the giraffe's tongue as 18 inches long. Individuals vary; we accept 16 to 20 inches around this published benchmark. This is tongue length, not the animal's neck length.",
+      "fact": "Its flexible lips and tongue help it reach leaves around thorns.",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/giraffe",
+          "description": "San Diego Zoo: an 18-inch tongue and prehensile lips help giraffes feed around thorns."
+        },
+        {
+          "url": "https://www.bep.gov/media/1081/download?inline=",
+          "description": "Bureau of Engraving and Printing currency facts: a U.S. note is 6.14 inches long (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo",
+      "answerDisplay": "value",
+      "low": "16",
+      "high": "20"
+    },
+    {
+      "id": "q-kangaroo-leap-distance",
+      "text": "About how many feet can a kangaroo cover in one long leap?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "30",
+      "reference": "A basketball hoop is 10 feet off the floor.",
+      "explanation": "National Geographic Kids describes kangaroo leaps reaching about 30 feet. This is a long leap, not the distance of every normal hop. We accept 28 to 32 feet around that rounded benchmark.",
+      "fact": "Kangaroo groups are called mobs.",
+      "sources": [
+        {
+          "url": "https://kids.nationalgeographic.com/animals/mammals/facts/kangaroo",
+          "description": "National Geographic Kids: kangaroos can leap 30 feet; groups are called mobs."
+        },
+        {
+          "url": "https://biology.indiana.edu/documents/outreach/lessons/You_Jump_I_Jump_Compare_Movement.pdf",
+          "description": "Indiana University outreach movement-comparison chart lists a kangaroo jump of 30 feet."
+        },
+        {
+          "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/",
+          "description": "NBA Rule 1: the upper edge of the basket ring is 10 feet above the floor (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Geographic / Indiana University",
+      "answerDisplay": "value",
+      "low": "28",
+      "high": "32"
+    },
+    {
+      "id": "q-lion-roar-distance",
+      "text": "About how many miles can a lion’s roar carry?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "miles",
+      "target": "5",
+      "reference": "A brisk hour-long walk covers about 3 miles.",
+      "explanation": "Smithsonian's National Zoo says a lion's roar can be heard up to 5 miles away. Conditions affect sound travel, so this is a reported reach, not a guaranteed distance for every roar.",
+      "fact": "Female lions roar too.",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/lion",
+          "description": "Smithsonian National Zoo: both male and female lions roar; roars may be heard up to five miles away."
+        },
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
+          "description": "NHS: a brisk walking pace is about 3 mph; one hour therefore covers about 3 miles (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Smithsonian's National Zoo",
+      "answerDisplay": "value",
+      "low": "4.5",
+      "high": "5.5"
+    },
+    {
+      "id": "q-oldest-tortoise-age-2025",
+      "text": "In 2025, about how old was the oldest living tortoise?",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "years",
+      "target": "193",
+      "reference": "Giant tortoises can live for more than 100 years.",
+      "explanation": "Guinness estimates Jonathan's birth at around 1832, making him about 193 in 2025. His birth was not recorded; the estimate uses evidence that he was already fully grown when he arrived on Saint Helena. We accept 190–200 as an editorial tolerance, not an exact birth-age claim.",
+      "fact": "Old photographs help support the age estimate.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/781745-oldest-tortoise",
+          "description": "Guinness: Jonathan’s estimated birth circa 1832, arrival fully grown in 1882 and photographic age evidence; 193 in 2025 is derived, not a certified birth date."
+        },
+        {
+          "url": "https://animals.sandiegozoo.org/animals/galapagos-giant-tortoise",
+          "description": "San Diego Zoo: many giant tortoises have lived for well over 100 years (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "190",
+      "high": "200"
+    },
+    {
+      "id": "q-emperor-penguin-typical-dive",
+      "text": "How many minutes does a typical emperor penguin’s dive last?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "minutes",
+      "target": "4.5",
+      "reference": "For comparison, a person might hold a breath for 90 seconds.",
+      "explanation": "The Australian Antarctic Program reports typical emperor penguin dives of 3 to 6 minutes. This question deliberately asks about a typical dive, not an exceptional endurance record.",
+      "fact": "Researchers use time-depth recorders to study these dives.",
+      "sources": [
+        {
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/how-deep-can-they-dive/",
+          "description": "Australian Antarctic Program: typical dive duration 3–6 minutes; time-depth recording devices used to study diving."
+        },
+        {
+          "url": "https://health.osu.edu/health/general-health/what-happens-when-you-hold-your-breath",
+          "description": "Ohio State medical explanation uses a possible 90-second human breath hold for comparison; not a universal average or an instruction to try it."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Australian Antarctic Program",
+      "answerDisplay": "range",
+      "low": "3",
+      "high": "6"
+    },
+    {
+      "id": "q-house-cat-sleep",
+      "text": "How many hours a day do house cats usually sleep?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "hours",
+      "target": "15",
+      "reference": "Adult sleep guidelines usually recommend 7–9 hours.",
+      "explanation": "Cats Protection says cats usually sleep for 12 to 18 hours a day. Age, health and activity can change this; the published range describes typical sleeping, not a fixed requirement for every cat.",
+      "fact": "Warm spots such as radiators and fresh laundry are favorite nap sites.",
+      "sources": [
+        {
+          "url": "https://www.cats.org.uk/help-and-advice/cat-behaviour/cats-and-sleep",
+          "description": "Cats Protection: cats usually sleep 12–18 hours daily and often choose warm places, including laundry and radiators."
+        },
+        {
+          "url": "https://www.nhlbi.nih.gov/health/sleep/how-much-sleep",
+          "description": "U.S. National Heart, Lung, and Blood Institute: adults should generally get 7–9 hours of sleep (reference recommendation, not observed average)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Cats Protection",
+      "answerDisplay": "range",
+      "low": "12",
+      "high": "18"
+    },
+    {
+      "id": "q-tallest-dog-shoulder-height",
+      "text": "How many inches tall was the tallest dog ever, at the shoulder?",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "inches",
+      "target": "44",
+      "reference": "A tennis net is 36 inches high at its center.",
+      "explanation": "Guinness measured Zeus, a Great Dane, at 44 inches from foot to withers in 2011. Withers means the shoulder area: this does not measure the head or the dog standing on its hind legs.",
+      "fact": "The record holder was a Great Dane from Michigan.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2014/9/zeus-the-worlds-tallest-dog-passes-away-at-the-age-of-5-60340",
+          "description": "Guinness: Zeus measured 111.8 cm (44 inches) from foot to withers; Otsego, Michigan."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/tallest-dog-%28ever%29",
+          "description": "Guinness record listing: Zeus measured 1.118 m (44 inches) on October 4, 2011."
+        },
+        {
+          "url": "https://www.itftennis.com/en/about-us/organisation/tennis-glossary/",
+          "description": "International Tennis Federation: the net is 3 feet high at the center, equivalent to 36 inches (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "43",
+      "high": "45"
+    },
+    {
+      "id": "q-oldest-pet-goldfish",
+      "text": "About how many years did the oldest recorded pet goldfish live?",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "years",
+      "target": "43",
+      "reference": "Goldfish commonly live for 10–15 years.",
+      "explanation": "Guinness credits Tish with 43 years after he was won at a fairground in 1956. His exact hatching date was not known, so this is the documented pet lifespan rather than a birth-certificate age.",
+      "fact": "He was a fairground prize that stayed with the family for decades.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/70745-oldest-goldfish-ever",
+          "description": "Guinness: Tish lived for 43 years after being won at a fairground in 1956."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2023/8/oldest-goldfish-ever-lived-so-long-his-scales-turned-silver-756781",
+          "description": "Guinness history of Tish: 43-year lifespan; typical goldfish lifespan described as 10–15 years (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "42",
+      "high": "44"
+    },
+    {
+      "id": "q-adult-male-lung-capacity",
+      "text": "About how many liters can a healthy adult man’s lungs hold?",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "liters",
+      "target": "6",
+      "reference": "A large soda bottle commonly holds 2 liters.",
+      "explanation": "The American Lung Association gives about 6 liters for the average adult male's total lung capacity. Body size, age and health matter. We accept 5–7 liters as an editorial tolerance; this is a full-lung capacity, not the volume of each ordinary breath.",
+      "fact": "Ordinary breathing uses only part of the lungs’ total capacity.",
+      "sources": [
+        {
+          "url": "https://www.lung.org/blog/how-your-lungs-work",
+          "description": "American Lung Association: average adult male lung capacity about 6 liters, compared with three large soda bottles; ordinary breaths use only part of capacity."
+        },
+        {
+          "url": "https://www.lung.org/lung-health-diseases/how-lungs-work/lung-capacity-and-aging",
+          "description": "American Lung Association: total lung capacity and its variation with age and health."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "American Lung Association",
+      "answerDisplay": "value",
+      "low": "5",
+      "high": "7"
+    },
+    {
+      "id": "q-bic-pen-line-distance",
+      "text": "About how many miles of line can BIC’s classic clear-barrel pen draw?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "miles",
+      "target": "1.864",
+      "reference": "A brisk 20-minute walk covers about a mile.",
+      "explanation": "BIC advertises up to 3 kilometers of writing for its classic Cristal ballpoint: about 1.86 miles. This is the maker's advertised maximum, not a guarantee for every pen, surface or writing style. We accept 1.8–2 miles.",
+      "fact": "The clear barrel lets you see the remaining ink.",
+      "sources": [
+        {
+          "url": "https://eu.bic.com/en-gb/stationery/cristal-anniversary",
+          "description": "BIC Cristal anniversary page: writes up to 3 kilometers."
+        },
+        {
+          "url": "https://mediabic.bic.com/image/upload/v1758021347/Press_kit_BIC_Cristal_75_ans_EN_6d77fc7443.pdf",
+          "description": "BIC 75th-anniversary press kit: up to 3 km of writing and the transparent barrel."
+        },
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
+          "description": "NHS: a brisk walking pace is about 3 mph; one hour therefore covers about 3 miles (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "BIC",
+      "answerDisplay": "value",
+      "low": "1.8",
+      "high": "2"
+    },
+    {
+      "id": "q-energy-star-dishwasher-water-2025",
+      "text": "In 2025, what was a full-size ENERGY STAR dishwasher’s gallons/load limit?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "U.S. gallons",
+      "target": "3.2",
+      "reference": "A kitchen faucet can use 2.2 gallons of water per minute.",
+      "explanation": "ENERGY STAR's 2025 criteria cap a standard-size dishwasher at 3.2 U.S. gallons per cycle. This is the program's per-load ceiling, not the average of all dishwashers; compact machines have a different limit.",
+      "fact": "Two minutes from a faucet at 2.2 gallons per minute uses more water.",
+      "sources": [
+        {
+          "url": "https://www.energystar.gov/sites/default/files/2024-09/Dishwasher%20ENERGY%20STAR%20Most%20Efficient%202025%20Criteria.pdf",
+          "description": "ENERGY STAR Most Efficient 2025 dishwasher criteria: standard-size machines must also meet the ENERGY STAR specification’s water limit of 3.2 gallons per cycle."
+        },
+        {
+          "url": "https://www.energystar.gov/products/dishwashers/key_product_criteria",
+          "description": "ENERGY STAR specification criteria effective July 2023: standard-size water use <=3.2 gallons per cycle; compact <=2.0."
+        },
+        {
+          "url": "https://www.epa.gov/system/files/documents/2023-08/ws-homes-TRM-5-KitchenFaucetsTechSheet_0.pdf",
+          "description": "EPA WaterSense kitchen faucet technical sheet: federal maximum flow rate 2.2 gallons per minute at 60 psi (reference maximum)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "ENERGY STAR / U.S. EPA",
+      "answerDisplay": "value",
+      "low": "3",
+      "high": "3.5"
+    },
+    {
+      "id": "q-bowling-pins-total-weight",
+      "text": "Together, about how many pounds do ten regulation bowling pins weigh?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "35",
+      "reference": "A regulation bowling ball can weigh up to 16 pounds.",
+      "explanation": "USBC permits a tenpin to weigh from 3 pounds 6 ounces to 3 pounds 10 ounces. Ten pins therefore total 33.75–36.25 pounds. About 35 pounds is our midpoint benchmark; the range is derived from the regulation weights, not a claim that all sets weigh exactly 35.",
+      "fact": "Pin specifications even test the center of gravity.",
+      "sources": [
+        {
+          "url": "https://bowl.com/welcome/how-bowling-pins-are-made",
+          "description": "USBC: pin weight 3 lb 6 oz to 3 lb 10 oz; specifications include center of gravity."
+        },
+        {
+          "url": "https://images.bowl.com/bowl/media/legacy/internap/bowl/youthresourcecenter/scholastic/Ed/3-Academics-K-6.pdf",
+          "description": "USBC scholastic material: bowling balls range up to 16 pounds (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "U.S. Bowling Congress",
+      "answerDisplay": "value",
+      "low": "33.75",
+      "high": "36.25"
+    },
+    {
+      "id": "q-nhl-slapshot-speed-2012",
+      "text": "How fast, in mph, was the 2012 NHL All-Star record slapshot?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "mph",
+      "target": "108.8",
+      "reference": "Usain Bolt’s top sprinting speed was about 28 mph.",
+      "explanation": "The NHL's All-Star guide lists Zdeno Chara's 2012 hardest shot at 108.8 mph. We accept 108–110 mph. The question names the NHL event and year rather than mixing in records from other leagues or later competitions.",
+      "fact": "The puck moves several times faster than a human sprint.",
+      "sources": [
+        {
+          "url": "https://media.nhl.com/site/asset/public/ext/2022-23/2023AllStarGuide.pdf",
+          "description": "NHL official 2023 All-Star guide, hardest-shot results: 2012 Zdeno Chara 108.8 mph."
+        },
+        {
+          "url": "https://www.britannica.com/story/how-fast-is-the-worlds-fastest-human",
+          "description": "Britannica: Usain Bolt reached 27.33 mph in laser measurements, approximately 28 mph for the reference."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Hockey League",
+      "answerDisplay": "value",
+      "low": "108",
+      "high": "110"
+    },
+    {
+      "id": "q-paris-gold-medal-gold-percent",
+      "text": "About what percent of a Paris 2024 gold medal was pure gold?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "percent",
+      "target": "1.13",
+      "reference": "The gold is a layer over a medal made mostly of silver.",
+      "explanation": "Associated Press reported 6 grams of gold on a 529-gram Paris 2024 gold medal. That is about 1.13% by mass; we accept 1–1.3%. This is a calculation for these medals, not a universal Olympic percentage.",
+      "fact": "Most of its mass was silver, despite the name.",
+      "sources": [
+        {
+          "url": "https://apnews.com/article/333c751b65c7a2a70520b2d23f85692e",
+          "description": "AP medal unveiling report: Paris 2024 gold medals weighed 529 g and included 6 g of gold over silver."
+        },
+        {
+          "url": "https://www.olympics.com/ioc/news/paris-2024-olympic-paralympic-medals-reveal-eiffel-tower",
+          "description": "IOC Paris medal announcement: medal design, 529 g gold-medal mass and incorporated Eiffel Tower iron."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Paris 2024 / Associated Press",
+      "answerDisplay": "value",
+      "low": "1",
+      "high": "1.3"
+    },
+    {
+      "id": "q-largest-cricket-stadium-seats",
+      "text": "About how many people can the world’s largest cricket stadium seat?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "people",
+      "target": "132000",
+      "reference": "Wembley Stadium has 90,000 seats.",
+      "explanation": "The Gujarat Cricket Association gives the Ahmedabad stadium's capacity as 1.32 lakh: 132,000 seats. That is its seating capacity, not a claim that every match has that attendance. We accept 130,000–135,000.",
+      "fact": "The stadium is in Ahmedabad, India.",
+      "sources": [
+        {
+          "url": "https://gujaratcricketassociation.com/commonwealth-games/",
+          "description": "Stadium owner Gujarat Cricket Association: Ahmedabad venue has capacity of 1.32 lakh (132,000)."
+        },
+        {
+          "url": "https://www.wembleystadium.com/about/stadium-facts-and-features",
+          "description": "Official Wembley Stadium facts: 90,000 seats (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Gujarat Cricket Association",
+      "answerDisplay": "value",
+      "low": "130000",
+      "high": "135000"
+    },
+    {
+      "id": "q-eiffel-tower-total-height",
+      "text": "How many feet tall is the Eiffel Tower, including its antenna?",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "1083",
+      "reference": "The Statue of Liberty, ground to torch, is 305 feet tall.",
+      "explanation": "The Eiffel Tower operator gives a total height of 330 meters including antennas after the 2022 addition. That is about 1,083 feet; we accept 1,080–1,085. The qualifier includes the antenna rather than only the older structural height.",
+      "fact": "Antennas have increased its height since it was first built.",
+      "sources": [
+        {
+          "url": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size",
+          "description": "Eiffel Tower operator: total height 330 meters including antennas, with additions in 1957, 2000 and 2022."
+        },
+        {
+          "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+          "description": "National Park Service: Statue of Liberty ground to torch 305 feet 1 inch (rounded reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Eiffel Tower operator (SETE)",
+      "answerDisplay": "value",
+      "low": "1080",
+      "high": "1085"
+    },
+    {
+      "id": "q-big-ben-clock-face-diameter",
+      "text": "About how many feet across is a clock face on Big Ben’s tower?",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "23",
+      "reference": "A basketball hoop is 10 feet off the floor.",
+      "explanation": "UK Parliament's Big Ben tour describes the clock dials as 23 feet across. This asks for one dial's diameter, not the bell, the tower's height or the length of a clock hand.",
+      "fact": "The minute hand alone is 14 feet long.",
+      "sources": [
+        {
+          "url": "https://www.parliament.uk/visiting/online-tours/virtualtours/bigben-tour/big-ben-podcast/",
+          "description": "UK Parliament audio-tour transcript: clock dials 23 feet across, minute hand 14 feet, hour hand 9 feet."
+        },
+        {
+          "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/",
+          "description": "NBA Rule 1: the upper edge of the basket ring is 10 feet above the floor (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "UK Parliament",
+      "answerDisplay": "value",
+      "low": "22",
+      "high": "24"
+    },
+    {
+      "id": "q-large-raindrop-fall-speed",
+      "text": "About how fast, in mph, can large raindrops fall in still air?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "mph",
+      "target": "22",
+      "reference": "A brisk walking pace is about 3 mph.",
+      "explanation": "NASA gives large raindrops a maximum still-air fall speed near 10 meters per second, roughly 22 mph. We accept 20–23 mph around this rounded benchmark. Wind changes motion relative to the ground, and smaller drops fall more slowly.",
+      "fact": "Large falling drops flatten instead of keeping a cartoon teardrop shape.",
+      "sources": [
+        {
+          "url": "https://gpm.nasa.gov/resources/faq",
+          "description": "NASA Global Precipitation Measurement FAQ: large drops’ maximum still-air speed around 10 m/s (also rounded as 20 knots); drops flatten as they fall."
+        },
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
+          "description": "NHS: a brisk walking pace is about 3 mph; one hour therefore covers about 3 miles (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value",
+      "low": "20",
+      "high": "23"
+    },
+    {
+      "id": "q-us-record-hailstone-diameter-2010",
+      "text": "How many inches across was the U.S.-record hailstone found in 2010?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "inches",
+      "target": "8",
+      "reference": "A softball is roughly 4 inches across.",
+      "explanation": "The National Weather Service measured the 2010 Vivian, South Dakota hailstone at 8 inches in diameter. This is the across-the-stone measurement, not its circumference. We accept 7.5–8.5 inches.",
+      "fact": "It weighed just under two pounds.",
+      "sources": [
+        {
+          "url": "https://www.weather.gov/media/abr/vivian/073010RecordHailVivianSD.pdf",
+          "description": "NOAA July 30, 2010 release: Vivian hailstone diameter 8 inches, weight 1.9375 pounds, circumference 18.62 inches."
+        },
+        {
+          "url": "https://www.weather.gov/wrn/thunderstorm-sm",
+          "description": "National Weather Service hail-size comparison chart: softball about 4 inches in diameter (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NOAA / National Weather Service",
+      "answerDisplay": "value",
+      "low": "7.5",
+      "high": "8.5"
+    },
+    {
+      "id": "q-sunflower-head-seeds",
+      "text": "About how many seeds can one large sunflower head contain?",
+      "category": "Nature",
+      "difficulty": "easy",
+      "unit": "seeds",
+      "target": "2000",
+      "reference": "An average strawberry has about 200 seeds.",
+      "explanation": "University of Missouri Extension reports that massive sunflower heads can contain up to 2,000 seeds. This is the scale of a large, well-filled head, not the average of every variety or a count of florets. We accept 1,800–2,200 around that approximate benchmark.",
+      "fact": "One flower head can hold a whole snack bag’s worth of seeds.",
+      "sources": [
+        {
+          "url": "https://extension.missouri.edu/news/hannibal-startup-shines-during-sunflower-oil-shortage",
+          "description": "University of Missouri Extension: massive heads may contain up to 2,000 seeds; discusses oil production from seed."
+        },
+        {
+          "url": "https://www.k-state.edu/news/you-asked-it/articles/2024/04/its-strawberry-season.html",
+          "description": "Kansas State University: about 200 seeds on an average strawberry (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "University of Missouri Extension",
+      "answerDisplay": "value",
+      "low": "1800",
+      "high": "2200"
+    },
+    {
+      "id": "q-a380-maximum-passengers",
+      "text": "How many passengers can the biggest double-decker airliner seat at most?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "passengers",
+      "target": "853",
+      "reference": "A typical single-aisle Airbus A320 seats about 150–180 people.",
+      "explanation": "Airbus lists the A380's maximum certified passenger capacity as 853. Real airline layouts usually have fewer seats because of cabin classes and amenities. The question asks for the maximum, not a typical flight's seating plan.",
+      "fact": "It has two full-length passenger decks.",
+      "sources": [
+        {
+          "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380",
+          "description": "Airbus A380 specifications: maximum seating 853; two full-length passenger decks."
+        },
+        {
+          "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a320-family",
+          "description": "Airbus A320 family specifications: typical two-class A320 seating 150–180 (reference; not the maximum)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Airbus",
+      "answerDisplay": "value",
+      "low": "850",
+      "high": "860"
     }
   ]
 }

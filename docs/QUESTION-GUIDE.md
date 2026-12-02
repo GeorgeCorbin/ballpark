@@ -16,19 +16,46 @@ A good question is:
 - **Interesting.** The answer is a little surprising, or it makes something familiar feel new.
 - **Gut-feel, not math.** The player picks a number. They never convert units or work through steps.
 
-Scoring is a ratio: a guess half or double the answer scores 50%. So the player doesn't need the exact number, only the right ballpark. Write questions where that is possible.
+Base accuracy is a ratio: a guess half or double the answer earns 50 accuracy points. Valid guesses earn at least 10 final points after reference deductions; unanswered rounds earn 0. So the player doesn't need the exact number, only the right ballpark. Write questions where that is possible.
 
-## The test for every question
+## The seven approval checks
 
-Before adding a question, answer yes to all of these:
+Apply these checks before publication, not just after finding a source. Familiarity is the starting point, not an automatic pass.
 
-1. Could a curious 12-year-old understand the question in one read?
-2. Would a broad audience already recognize the subject and picture it without extra background?
-3. Can they make a guess in under 35 seconds without a calculator?
-4. Is the answer a single, well-defined number from a source you can cite?
-5. Is the number genuinely surprising, with room for an educated guess, rather than a familiar fact people simply know?
-6. Does it still make sense to someone outside the US? (US units are fine; US-only trivia should be rare.)
-7. Would the question still be worth asking if we did not need to fill its category?
+| Check | What an editor must establish |
+| --- | --- |
+| Familiarity | Most players recognize the subject and can picture it without a lesson, a niche name or a product-model explanation. |
+| Guessability | A player can form a reasonable ballpark from everyday experience without knowing the fact already. Describe that reasoning path before approving. |
+| Reference quality | There is a sourced, relatable benchmark that materially helps calibrate the guess without stating the answer or providing every input to a formula. |
+| Surprise | The answer is interesting enough to tell a friend. Familiar recall facts and mundane specifications are weak even when accurate. |
+| Fairness | The answer is defensible, and the wording identifies what is counted or measured. Resolve editions, dates, definitions, units and natural variation before play. |
+| Accessibility | A curious 12-year-old can understand the question in one read and think through it in 35 seconds, without a calculator or specialist background. |
+| Originality | Compare against the active bank, recent lineups and owner-retired examples. Reject near-duplicates and cosmetic rewrites; vary the quantity and experience, not just the named subject. |
+
+**A failure of guessability, surprise or fairness normally rejects the question.** Do not average those failures away with strengths elsewhere. Any exception needs an explicit owner instruction. A promising but unresolved question stays unpublished; it does not become approved because a target number was found.
+
+For each approved candidate, record the guessing path, why its reference helps, the interesting reveal, and any source calculations or scoring tolerance. The answer, reference and follow-up fact must all be source-backed. Every check needs a defensible pass before publication.
+
+### Easier phrasing without easier trivia
+
+- Put the recognizable subject first; remove record-holder names, model codes and backstory unless they change the answer.
+- Ask for one quantity in a familiar unit. Use millions for huge totals when that makes entry easier.
+- Preserve essential qualifiers: at the shoulder, per load, including credits, or the relevant year. Do not hide a fairness clarification behind the paid reference.
+- Prefer a short direct question over a long trivia setup. A broad claim about a whole category is not a simpler substitute for a fact that applies only to one example.
+- Use approximations and real reported ranges honestly. Explain editor-selected scoring tolerance separately from source-reported uncertainty.
+- Do not simplify a failed question into publication: removing an obscure name cannot fix an arbitrary quantity with no guessing anchor.
+- Keep cultural reach in mind. Pop culture should be broadly recognizable, and US-only knowledge should not dominate.
+
+### Lessons from the 300-candidate brainstorm
+
+The list was an idea pool, not an approved bank. In particular:
+
+- Giant-object records need a useful physical scale before the guess; "largest ever" alone leaves players choosing an arbitrary number.
+- Reject vague quantities such as a "typical shopping cart," "average home dust," or "a large passenger jet" when different reasonable interpretations yield different answers.
+- Reject speculative landfill lifetimes and contested sensory-capacity claims unless uncertainty can be resolved into a defensible question.
+- Do not add a third question about the same landmark merely because another measurement is available, or publish multiple versions of essentially the same comparison.
+- Prefer the total original episode count to a streaming service's current library count; edited or combined episodes can change the latter.
+- Freeze completed tours, historical records and dated product criteria to their actual scope; distinguish total attendance from unique people.
 
 ## Question types that work
 
@@ -52,20 +79,20 @@ Choose relatable, interesting questions first; category variety is a secondary g
 
 | Category | Current count | Good topics |
 | --- | --- | --- |
-| Animals | 17 | Speed, size, sleep, lifespan, odd anatomy |
-| Landmarks | 15 | Famous buildings, monuments, bridges |
-| Sports | 11 | Baseball first (it's the game's theme), then other big sports and events |
-| Food | 12 | Snacks, fast food, food records, what a country eats |
-| Nature | 10 | Weather, geysers, trees, oceans, mountains |
-| Pop Culture | 11 | Toys, awards, holidays, famous objects |
+| Animals | 25 | Speed, size, sleep, lifespan, odd anatomy |
+| Landmarks | 18 | Famous buildings, monuments, bridges |
+| Sports | 15 | Baseball first (it's the game's theme), then other big sports and events |
+| Food | 17 | Snacks, fast food, food records, what a country eats |
+| Nature | 13 | Weather, geysers, trees, oceans, mountains |
+| Pop Culture | 18 | Toys, awards, holidays, famous objects |
 | Space | 6 | Vivid comparisons involving familiar subjects; avoid orbital-period and rotation-period quizzes |
-| Everyday Life | 7 | Money, home, daily habits |
+| Everyday Life | 11 | Money, home, daily habits |
 | History | 7 | Famous objects and art from the past |
-| Human Body | 11 | Heartbeats, hair, sleep, senses |
+| Human Body | 12 | Heartbeats, hair, sleep, senses |
 
-Counts reflect the 107 active questions after owner review on 2026-12-01. Retired questions do not count toward the rotation. Improve variety only with questions that pass the relatability test.
+Counts reflect the 142 active questions after the stricter shortlist review on 2026-12-01. Retired questions do not count toward the rotation. Improve variety only with questions that pass the relatability test.
 
-Difficulty is currently 35 easy, 51 medium and 21 hard. Each day's five are shown easy to hard, so keep enough easy questions for a friendly opener. Aim for roughly a third easy, half medium and the rest hard.
+Difficulty is currently 50 easy, 70 medium and 22 hard. Each day's five are shown easy to hard, so keep enough easy questions for a friendly opener. Aim for roughly a third easy, half medium and the rest hard.
 
 ## Good vs. bad
 
@@ -178,6 +205,6 @@ To fix a question that has already been played, don't edit it: scores depend on 
 
 ## Keeping the bank fresh
 
-- At five a day, 107 questions provide more than 21 lineups' worth of content. Actual repeat timing depends on category balancing and prior scheduling. Adding even five a week keeps repeats rare.
+- At five a day, 142 questions provide more than 28 lineups' worth of content. Actual repeat timing depends on category balancing and prior scheduling. Adding even five a week keeps repeats rare.
 - Some answers change: contest records, yearly production figures, Old Faithful's interval, the Times Square Ball and Federal Reserve bill lifespans. Re-check them about once a year.
 - When adding questions, start with relatable ideas. Use category gaps only to choose between equally strong candidates.
