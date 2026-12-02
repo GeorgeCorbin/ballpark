@@ -214,3 +214,8 @@
 .question-rating button:disabled{opacity:.6}
 .question-rating button:focus-visible{outline:2px solid var(--orange);outline-offset:-3px}
 @media(hover:hover){.question-rating button:hover:not(:disabled){background:#263b4b0c}}
+
+/* A modest lift for the small printed labels, including the turning sheet. */
+.play-header>span,.play-question .play-at-bat,.play-question .play-input-caption,.play-question .play-reference-button>span,.play-question .play-reference small{font-size:10px}
+.play-question .play-reference-button strong,.play-question .play-primary{font-size:11px}
+.external-link-icon{display:inline-block;vertical-align:-.15em;margin-left:.2em;flex-shrink:0}

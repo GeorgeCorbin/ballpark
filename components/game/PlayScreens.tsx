@@ -1,6 +1,6 @@
 'use client';
 import { useLayoutEffect, useRef } from 'react';
-import { ArrowRight, Lightbulb, Share2, ThumbsUp, ThumbsDown, X } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Lightbulb, Share2, ThumbsUp, ThumbsDown, X } from 'lucide-react';
 import type { GameState } from '@/lib/game/service';
 import { emoji, RULES } from '@/lib/game/rules';
 
@@ -83,7 +83,7 @@ export function AnswerReveal({ round, busy, onNext, onFeedback }: { round: Round
       {round.guess && <p>Your guess was {Math.max(Number(round.guess) / Number(answer.target), Number(answer.target) / Number(round.guess)).toLocaleString('en', { maximumFractionDigits: 2 })}× from the reference value of {exact(answer.target)} {round.question.unit}.</p>}
       <p>{answer.explanation}</p>{answer.fact && <p>{answer.fact}</p>}
       <p>Accuracy: {round.accuracy}/100{round.referenceUsed ? ' · Reference: −15 points' : ''}. Final score: {round.score}. Valid guesses earn at least {RULES.minimumGuessScore} points after any reference deduction; unanswered or invalid guesses earn 0.</p>
-      <h3>Sources</h3>{(answer.sources as { url: string; description: string }[])?.map(s => <a key={s.url} href={s.url} target="_blank" rel="noreferrer">{s.description} ↗</a>)}
+      <h3>Sources</h3>{(answer.sources as { url: string; description: string }[])?.map(s => <a key={s.url} href={s.url} target="_blank" rel="noreferrer">{s.description}<ArrowUpRight className="external-link-icon" size={14} aria-hidden="true" focusable="false" /><span className="sr-only"> (opens in a new tab)</span></a>)}
     </dialog>
   </section>;
 }
@@ -116,7 +116,7 @@ export function ResultCard({ game, number, streak, reset, copied, onShare, onHom
           <div className="review-round-heading"><span>AT BAT {String(i+1).padStart(2,'0')}</span><strong>{r.score} / 100</strong></div>
           <h3 id={`review-question-${i}`}>{r.question.text}</h3>
           <dl className="review-comparison"><div><dt>Your guess</dt><dd>{r.guess ? exact(r.guess) : 'No guess'}<small>{r.question.unit}</small></dd></div><div><dt>Answer</dt><dd>{a.displayRange && a.low && a.high ? `${exact(a.low)}–${exact(a.high)}` : exact(a.target)}<small>{r.question.unit}</small></dd></div></dl>
-          <p className="review-source">from {source ? <a href={source.url} target="_blank" rel="noreferrer">{a.source} ↗</a> : a.source}</p>
+          <p className="review-source">from {source ? <a href={source.url} target="_blank" rel="noreferrer">{a.source}<ArrowUpRight className="external-link-icon" size={14} aria-hidden="true" focusable="false" /><span className="sr-only"> (opens in a new tab)</span></a> : a.source}</p>
           <QuestionRating vote={r.feedback} busy={busy} onVote={vote => onFeedback(r.position, vote)} />
           {r.referenceUsed && <p className="review-reference">Reference used · −15 points</p>}
           <details><summary>Why this answer?</summary><p>{a.explanation}</p>{a.fact && <p>{a.fact}</p>}</details>

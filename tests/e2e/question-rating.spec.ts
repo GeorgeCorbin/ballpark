@@ -28,6 +28,8 @@ test('rate a revealed question, recover the vote, and edit it from the final sco
   await page.getByRole('button', { name: 'See my scorecard' }).click();
   await page.getByRole('button', { name: 'Review your guesses' }).click();
   const first = page.getByRole('dialog', { name: 'Your game, in the books.' }).locator('.review-round').first();
+  await expect(first.locator('.review-source svg.external-link-icon')).toBeVisible();
+  await expect(first.locator('.review-source')).not.toContainText('↗');
   const saved = first.getByRole('button', { name: 'Dislike this question', exact: true });
   await expect(saved).toHaveAttribute('aria-pressed', 'true');
   await saved.click(); await expect(saved).toHaveAttribute('aria-pressed', 'false');
