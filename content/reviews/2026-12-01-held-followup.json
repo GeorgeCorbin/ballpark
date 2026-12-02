@@ -1,0 +1,60 @@
+{
+  "reviewedAt": "2026-12-01",
+  "scope": "Only the three explicit holdovers saved in the first review. The original 300-item message is not available in the current context or repository.",
+  "priorBankCount": 142,
+  "publishedCount": 3,
+  "newBankCount": 145,
+  "knownOriginalCandidatesAccountedFor": 38,
+  "remainingOriginalEntriesWithoutSavedText": 262,
+  "completionStatus": "Recorded holdovers resolved. Full original-list review remains blocked on recovering the numbered candidate text; the missing entries are not assumed rejected or researched.",
+  "approved": [
+    {
+      "candidate": "London Eye rotation",
+      "questionId": "q-london-eye-rotation-time",
+      "decision": "approved after source review",
+      "resolution": "Current operator FAQ and history page both say approximately 30 minutes. The 25/28 figures found on visitor pages concern pod capacity and do not justify a rotation-time conflict. Exclude queue time.",
+      "checks": {
+        "familiarity": "Describe the recognizable London Eye as an observation wheel so players need no specialist name recognition.",
+        "guessability": "Picture a very large, slow observation wheel; estimate a ride duration rather than remember an engineering specification.",
+        "referenceQuality": "Comparison with the Statue of Liberty gives a familiar physical scale without revealing the duration.",
+        "surprise": "A single turn lasts around half an hour, far longer than many ordinary amusement rides.",
+        "fairness": "Advertised approximate rotation duration, excluding queues; tolerance is explicitly editorial.",
+        "accessibility": "One quantity in minutes; no geometry calculation is necessary.",
+        "originality": "No London Eye question exists in the current bank."
+      },
+      "calculation": "135 meters exceeds the Statue of Liberty ground-to-torch height of 92.99 meters."
+    },
+    {
+      "candidate": 160,
+      "questionId": "q-tiger-night-food",
+      "decision": "approved after rewording and replacement source",
+      "resolution": "The former Woodland Park fact-sheet links still return 404. Replace the unsourced 90-pound single-meal proposal with Smithsonian’s 75-pound overnight feeding benchmark. Do not equate a heavy night with an average daily ration or an absolute biological maximum.",
+      "checks": {
+        "familiarity": "A tiger and the amount of food a large animal can eat are familiar.",
+        "guessability": "Estimate a fraction of a large animal’s body weight; no species-specific prior knowledge is required.",
+        "referenceQuality": "A sourced body-weight comparison calibrates the appetite without stating the answer.",
+        "surprise": "The benchmark equals the weight of hundreds of familiar burger patties.",
+        "fairness": "Night-long consumption, not one sitting or average daily intake; explicit variation and editorial tolerance.",
+        "accessibility": "One estimate in pounds, with calculations confined to the reveal.",
+        "originality": "No tiger feeding question exists in the bank; this is different from lion roar distance and other animal measurements."
+      },
+      "calculation": "75 pounds / 0.25 pound = 300 quarter-pound patties."
+    },
+    {
+      "candidate": "longest flight distance",
+      "questionId": "q-new-york-singapore-flight-hours",
+      "decision": "original rejected; accessible duration replacement approved",
+      "resolution": "Retire the undefined longest-flight distance wording: flown track, great-circle distance, direction and scheduled duration differ. Ask for the approximate advertised duration of a named nonstop route, supported by the operating airline. No record superlative remains.",
+      "checks": {
+        "familiarity": "Familiar air travel between two major cities; no aircraft model or airport-code knowledge required.",
+        "guessability": "Use the scale of a transatlantic journey and an intuitive longer trip to Asia.",
+        "referenceQuality": "British Airways’ approximately seven-hour New York–London journey provides a relatable time benchmark.",
+        "surprise": "One journey occupies roughly four-fifths of a day.",
+        "fairness": "New York to Singapore direction and nonstop qualifier are explicit; advertised estimate with a stated scoring tolerance, not a distance record.",
+        "accessibility": "One number in hours; no miles-to-kilometers conversion or time-zone arithmetic.",
+        "originality": "No comparable long-haul flight-duration question exists in the bank; passenger capacity and early aviation are different estimation tasks."
+      },
+      "calculation": "19h 10m = 19 + 10/60 hours; /24 = approximately 0.80 of a day; rounded target 19 hours."
+    }
+  ]
+}

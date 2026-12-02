@@ -13,7 +13,7 @@ See the [question writing guide](QUESTION-GUIDE.md) for question types, categori
    - `status: "approved"` questions in the file are published automatically; drafts and `review` items are not.
 3. Each day, `lib/game/schedule.ts` fills any unscheduled date from the published pool. It picks never-used questions first, then the least recently used, one per category where possible, ordered easy to hard, and never reuses a question within seven days. Admin scheduling still works and takes precedence for any date it fills first.
 
-At five questions a day, the 142-question bank contains more than 28 lineups' worth of content. Category balancing and prior scheduling affect when an individual question repeats. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
+At five questions a day, the 145-question bank contains 29 lineups' worth of content. Category balancing and prior scheduling affect when an individual question repeats. Repeats then rotate oldest-first. Add questions regularly to keep repeats rare. A pool that can't supply five questions outside the seven-day window shows the controlled unavailable state and logs a warning.
 
 ## Writing questions (summary)
 
@@ -49,3 +49,11 @@ The 300-item brainstorm was a screening list, not a publication-ready bank. A re
 The review corrected the 2024 Oscars carpet to 700 feet, distinguished original Friends episodes from combined streaming entries, specified total Eras Tour attendance rather than unique fans, and replaced an outdated penguin endurance-record question with a typical 3–6 minute dive. London Eye timing remains on hold because official pages conflict; tiger meal size remains on hold because the primary fact-sheet URL no longer fetches.
 
 Player thumbs-up/down totals appear alongside each question in the private admin bank. Each anonymous identity has one editable vote per question, available only after its reveal; selecting the same vote again removes it. Treat this as self-selected editorial feedback, not a representative survey. Cookie resets permit a new identity, and ratings do not automatically approve or retire content.
+
+## Follow-up on the recorded holds
+
+The three saved holdovers were researched and resolved in [`content/reviews/2026-12-01-held-followup.json`](../content/reviews/2026-12-01-held-followup.json). Three questions were approved, bringing the live bank to **145**: London Eye rotation duration, a tiger’s heavy feeding night and the approximate New York–Singapore nonstop flight duration. The flight-distance superlative was replaced with a clearer duration estimate supported by the airline. All targets, reference facts and derived comparisons have cited sources; scoring tolerances are editorial and displayed answers remain single reported benchmarks.
+
+The first review’s London Eye hold is resolved: current official sources agree on approximately 30 minutes per rotation. The 25/28-person pod-capacity figures are a different measurement. The inaccessible tiger PDF was replaced with Smithsonian’s overnight feeding benchmark, rather than republishing an indexed snippet.
+
+This follow-up closes only the **three explicitly recorded holds**. The other **262 original entries have no saved text in the repository** and cannot be marked researched or rejected from this record. The owner has been asked to recover the original numbered message; the pasted follow-up transcript restores criteria and already-published questions, but not the missing candidates.

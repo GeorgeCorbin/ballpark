@@ -3261,6 +3261,91 @@
       "answerDisplay": "value",
       "low": "850",
       "high": "860"
+    },
+    {
+      "id": "q-london-eye-rotation-time",
+      "text": "How many minutes does one turn of the London Eye observation wheel take?",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "unit": "minutes",
+      "target": "30",
+      "low": "28",
+      "high": "32",
+      "reference": "It's taller than the Statue of Liberty, pedestal included.",
+      "explanation": "The London Eye advertises approximately 30 minutes for one full rotation. This is the ride itself, not queueing time. We accept 28–32 minutes as an editorial tolerance around that advertised duration, not a source-reported range.",
+      "fact": "The wheel usually keeps moving while people step on and off.",
+      "sources": [
+        {
+          "url": "https://www.londoneye.com/plan-your-visit/information-and-support/faqs/",
+          "description": "London Eye operator: approximately 30 minutes per rotation and height 135 meters."
+        },
+        {
+          "url": "https://www.londoneye.com/about-us/history/",
+          "description": "London Eye operator: full rotation 30 minutes; boarding and exit usually happen while the wheel turns."
+        },
+        {
+          "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+          "description": "National Park Service: Statue of Liberty ground-to-torch height 92.99 meters; the 135-meter London Eye is taller (reference comparison)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "London Eye",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-tiger-night-food",
+      "text": "About how many pounds of food can a tiger eat in one night?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "pounds",
+      "target": "75",
+      "low": "60",
+      "high": "90",
+      "reference": "A large male tiger can weigh more than 600 pounds.",
+      "explanation": "Smithsonian's National Zoo says a tiger can consume as much as 75 pounds of food in one night. This describes a heavy feeding night, not an average daily ration or a universal maximum. Our 60–90 pound scoring tolerance is editorial, reflecting variation between animals and feeding observations.",
+      "fact": "75 pounds is the weight of 300 quarter-pound patties.",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/tiger",
+          "description": "Smithsonian National Zoo: up to 75 pounds of food in one night; large male Amur tigers up to 660 pounds (reference)."
+        },
+        {
+          "url": "https://ielc.libguides.com/sdzg/factsheets/tiger/diet",
+          "description": "San Diego Zoo Wildlife Alliance literature summary: adult overnight feeding observations vary, including a 35-kg (77-pound) large male; not the same as an average daily ration. Patty comparison is arithmetic: 75 / 0.25 = 300."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Smithsonian's National Zoo",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-new-york-singapore-flight-hours",
+      "text": "About how many hours is a nonstop flight from New York to Singapore?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "hours",
+      "target": "19",
+      "low": "18",
+      "high": "20",
+      "reference": "A nonstop New York–London flight takes about 7 hours.",
+      "explanation": "Singapore Airlines' New York-to-Singapore route FAQ advertises approximately 19 hours 10 minutes. We use about 19 hours as the rounded benchmark, with an editorial 18–20 hour scoring tolerance. This is an approximate advertised journey time; schedules and actual timings vary. It is not a claim about the distance flown or the world's longest flight.",
+      "fact": "That's roughly four-fifths of a full day on one flight.",
+      "sources": [
+        {
+          "url": "https://www.singaporeair.com/us/en/plan-travel/destinations/flights-from-new-york-to-singapore/",
+          "description": "Singapore Airlines route FAQ: nonstop New York to Singapore approximately 19h 10m. Rounded target 19 hours; 19h 10m / 24h is approximately 80% of a day."
+        },
+        {
+          "url": "https://www.britishairways.com/content/en/us/flights/england/london",
+          "description": "British Airways London route information: a journey from New York takes approximately seven hours (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Singapore Airlines",
+      "answerDisplay": "value"
     }
   ]
 }

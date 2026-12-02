@@ -8,15 +8,24 @@
   "held": [
     {
       "candidate": 160,
-      "reason": "Tiger meal size: primary fact-sheet URL no longer fetches; do not publish an indexed snippet as a verified source."
+      "reason": "Tiger meal size: primary fact-sheet URL no longer fetches; do not publish an indexed snippet as a verified source.",
+      "status": "resolved",
+      "resolvedBy": "q-tiger-night-food",
+      "resolutionReview": "2026-12-01-held-followup.json"
     },
     {
       "candidate": "London Eye rotation",
-      "reason": "Official sources disagree about 25 versus 28 minutes; no stable fair answer."
+      "reason": "Official sources disagree about 25 versus 28 minutes; no stable fair answer.",
+      "status": "resolved",
+      "resolvedBy": "q-london-eye-rotation-time",
+      "resolutionReview": "2026-12-01-held-followup.json"
     },
     {
       "candidate": "longest flight distance",
-      "reason": "Need a verified primary definition of great-circle distance versus actual flight track."
+      "reason": "Need a verified primary definition of great-circle distance versus actual flight track.",
+      "status": "resolved",
+      "resolvedBy": "q-new-york-singapore-flight-hours",
+      "resolutionReview": "2026-12-01-held-followup.json"
     }
   ],
   "notAdvanced": "Other candidates remain unpublished: niche subjects, repetition of current or retired questions, weak surprise, arbitrary record size without a physical anchor, vague typical quantities, missing helpful references or unresolved sources. They were not all researched to publication standard.",

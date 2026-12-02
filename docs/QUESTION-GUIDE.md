@@ -34,6 +34,8 @@ Apply these checks before publication, not just after finding a source. Familiar
 
 **A failure of guessability, surprise or fairness normally rejects the question.** Do not average those failures away with strengths elsewhere. Any exception needs an explicit owner instruction. A promising but unresolved question stays unpublished; it does not become approved because a target number was found.
 
+Save the complete numbered candidate list before researching a batch, preserving its original wording and a stable candidate ID. Record a decision and evidence for every entry; a missing list is not evidence that its unseen entries were rejected.
+
 For each approved candidate, record the guessing path, why its reference helps, the interesting reveal, and any source calculations or scoring tolerance. The answer, reference and follow-up fact must all be source-backed. Every check needs a defensible pass before publication.
 
 ### Easier phrasing without easier trivia
@@ -79,20 +81,20 @@ Choose relatable, interesting questions first; category variety is a secondary g
 
 | Category | Current count | Good topics |
 | --- | --- | --- |
-| Animals | 25 | Speed, size, sleep, lifespan, odd anatomy |
-| Landmarks | 18 | Famous buildings, monuments, bridges |
+| Animals | 26 | Speed, size, sleep, lifespan, odd anatomy |
+| Landmarks | 19 | Famous buildings, monuments, bridges |
 | Sports | 15 | Baseball first (it's the game's theme), then other big sports and events |
 | Food | 17 | Snacks, fast food, food records, what a country eats |
 | Nature | 13 | Weather, geysers, trees, oceans, mountains |
 | Pop Culture | 18 | Toys, awards, holidays, famous objects |
 | Space | 6 | Vivid comparisons involving familiar subjects; avoid orbital-period and rotation-period quizzes |
-| Everyday Life | 11 | Money, home, daily habits |
+| Everyday Life | 12 | Money, home, daily habits |
 | History | 7 | Famous objects and art from the past |
 | Human Body | 12 | Heartbeats, hair, sleep, senses |
 
-Counts reflect the 142 active questions after the stricter shortlist review on 2026-12-01. Retired questions do not count toward the rotation. Improve variety only with questions that pass the relatability test.
+Counts reflect the 145 active questions after the shortlist and recorded-hold reviews on 2026-12-01. Retired questions do not count toward the rotation. Improve variety only with questions that pass the relatability test.
 
-Difficulty is currently 50 easy, 70 medium and 22 hard. Each day's five are shown easy to hard, so keep enough easy questions for a friendly opener. Aim for roughly a third easy, half medium and the rest hard.
+Difficulty is currently 51 easy, 72 medium and 22 hard. Each day's five are shown easy to hard, so keep enough easy questions for a friendly opener. Aim for roughly a third easy, half medium and the rest hard.
 
 ## Good vs. bad
 
@@ -205,6 +207,6 @@ To fix a question that has already been played, don't edit it: scores depend on 
 
 ## Keeping the bank fresh
 
-- At five a day, 142 questions provide more than 28 lineups' worth of content. Actual repeat timing depends on category balancing and prior scheduling. Adding even five a week keeps repeats rare.
+- At five a day, 145 questions provide 29 lineups' worth of content. Actual repeat timing depends on category balancing and prior scheduling. Adding even five a week keeps repeats rare.
 - Some answers change: contest records, yearly production figures, Old Faithful's interval, the Times Square Ball and Federal Reserve bill lifespans. Re-check them about once a year.
 - When adding questions, start with relatable ideas. Use category gaps only to choose between equally strong candidates.
