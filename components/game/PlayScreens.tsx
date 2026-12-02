@@ -47,6 +47,7 @@ export function QuestionCard({ round, remaining, guess, busy, onGuess, onReferen
 
 function QuestionRating({ vote, busy, onVote }: { vote: number | null; busy: boolean; onVote: (vote: number) => void }) {
   return <div className="question-rating" role="group" aria-label="Rate this question">
+    <span className="question-rating-label" aria-hidden="true">Rate this question</span>
     <button type="button" disabled={busy} aria-label="Like this question" aria-pressed={vote === 1} title="Like this question" onClick={() => onVote(vote === 1 ? 0 : 1)}><ThumbsUp size={17} /></button>
     <button type="button" disabled={busy} aria-label="Dislike this question" aria-pressed={vote === -1} title="Dislike this question" onClick={() => onVote(vote === -1 ? 0 : -1)}><ThumbsDown size={17} /></button>
     <span className="sr-only" role="status">{vote === 1 ? 'Liked. Select again to remove your rating.' : vote === -1 ? 'Disliked. Select again to remove your rating.' : 'No rating selected.'}</span>
