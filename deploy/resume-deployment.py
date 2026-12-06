@@ -147,6 +147,8 @@ if p.exists():
 else:print('No certificate log exists yet.',flush=True)
 """
             command(ssh,'sudo python3 -c '+shlex.quote(diagnostic)+' 2>&1')
+            # Send fixed, reviewed reporting code via stdin; never accept arbitrary workflow SQL.
+            command(ssh,'sudo /opt/ballpark-analytics/venv/bin/python -', (ROOT/'deploy/analytics-report.py').read_text())
             return
         if os.environ.get('BALLPARK_OPERATION')=='verify':
             verify_public_game(ssh,target_host,data.get("ANALYTICS_TEST_SECRET",""))
