@@ -115,3 +115,13 @@ model AnalyticsVisit {
   @@id([playerId,date])
   @@index([createdAt])
 }
+
+model QuestionSuggestion {
+ id String @id @default(cuid())
+ contentHash String @unique
+ question String
+ estimate String @default("")
+ sourceUrl String @default("")
+ createdAt DateTime @default(now())
+ @@index([createdAt])
+}

@@ -31,6 +31,9 @@ if not (root/'.git').exists():
     if any(root.iterdir()):raise SystemExit('Refusing to replace an unexpected nonempty application directory')
     run(['sudo','-u','ballpark','git','clone','--branch','main','/tmp/ballpark.bundle',str(root)])
 else:
+    # chmod changes must not block source updates; actual content edits still do.
+    run(['sudo','-u','ballpark','git','-C',str(root),'diff','--summary'])
+    run(['sudo','-u','ballpark','git','-C',str(root),'config','core.fileMode','false'])
     run(['sudo','-u','ballpark','git','-C',str(root),'fetch','/tmp/ballpark.bundle','main'])
     existing=subprocess.run(['sudo','-u','ballpark','git','-C',str(root),'show-ref','--verify','--quiet','refs/heads/main']).returncode==0
     if existing:
