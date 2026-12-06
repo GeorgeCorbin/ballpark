@@ -38,5 +38,10 @@ describe.sequential('authenticated content API',()=>{
   expect((await post({action:'login',password:123})).status).toBe(401);
   expect((await post({action:'login',password:'a'.repeat(301)})).status).toBe(401);
  });
+ it('lists stored suggestions only inside the authenticated admin response',async()=>{
+  const suggestion=await db.questionSuggestion.create({data:{question:prefix+' suggested question',contentHash:prefix,estimate:'42',sourceUrl:'https://example.com/source'}});
+  try{const response=await GET();const data=await response.json();expect(data.suggestions.find((s:{id:string})=>s.id===suggestion.id)).toMatchObject({question:suggestion.question,estimate:'42'});}
+  finally{await db.questionSuggestion.delete({where:{id:suggestion.id}});}
+ });
  it('invalidates access after logout',async()=>{expect((await post({action:'logout'})).status).toBe(200);expect((await GET()).status).toBe(401);});
 });

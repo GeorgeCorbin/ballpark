@@ -1,0 +1,559 @@
+{
+  "reviewedAt": "2026-12-01",
+  "screenedCandidateCount": 300,
+  "publishedCount": 35,
+  "priorBankCount": 107,
+  "newBankCount": 142,
+  "policy": "All seven checks required; guessability, surprise and fairness are rejection gates. Only this researched subset is approved. Screening is not verification of the remaining candidates.",
+  "held": [
+    {
+      "candidate": 160,
+      "reason": "Tiger meal size: primary fact-sheet URL no longer fetches; do not publish an indexed snippet as a verified source.",
+      "status": "resolved",
+      "resolvedBy": "q-tiger-night-food",
+      "resolutionReview": "2026-12-01-held-followup.json"
+    },
+    {
+      "candidate": "London Eye rotation",
+      "reason": "Official sources disagree about 25 versus 28 minutes; no stable fair answer.",
+      "status": "resolved",
+      "resolvedBy": "q-london-eye-rotation-time",
+      "resolutionReview": "2026-12-01-held-followup.json"
+    },
+    {
+      "candidate": "longest flight distance",
+      "reason": "Need a verified primary definition of great-circle distance versus actual flight track.",
+      "status": "resolved",
+      "resolvedBy": "q-new-york-singapore-flight-hours",
+      "resolutionReview": "2026-12-01-held-followup.json"
+    }
+  ],
+  "notAdvanced": "Other candidates remain unpublished: niche subjects, repetition of current or retired questions, weak surprise, arbitrary record size without a physical anchor, vague typical quantities, missing helpful references or unresolved sources. They were not all researched to publication standard.",
+  "approved": [
+    {
+      "candidate": 28,
+      "questionId": "q-paper-plane-distance-2025",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture a paper plane crossing a gym, then estimate how many court lengths a carefully designed one might reach.",
+        "referenceQuality": "An NBA basketball court is 94 feet long.",
+        "surprise": "A sheet of paper can fly farther than three basketball courts.",
+        "fairness": "Guinness records a 98.43-meter throw in Shanghai on December 28, 2025: 322 feet 11 inches, or about 323 feet. This is the record achieved on that date, not a claim that records never change.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": "322 + 11/12 = 322.9167 feet; rounded benchmark 323."
+    },
+    {
+      "candidate": 31,
+      "questionId": "q-friends-original-episodes",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Estimate a normal television season and how long the familiar sitcom ran.",
+        "referenceQuality": "Friends ran for 10 seasons.",
+        "surprise": "One familiar sitcom produced hundreds of episodes.",
+        "fairness": "Warner Bros. lists 236 original episodes across ten seasons. Some streaming libraries combine multipart broadcasts into fewer entries; we also give full accuracy for 234 to 236. The later unscripted cast reunion is separate.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 36,
+      "questionId": "q-harry-potter-film-hours",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Use a familiar movie length and imagine a marathon of the eight films.",
+        "referenceQuality": "Deathly Hallows Part 2 alone runs just over two hours.",
+        "surprise": "The original films nearly fill a day.",
+        "fairness": "Warner Home Video's eight-film collection is listed at 1,179 minutes, or 19 hours 39 minutes, including credits. We accept 19 to 21 hours for this approximate original-film marathon; extended editions, extras and spin-offs are excluded.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": "1179 / 60 = 19.65 hours."
+    },
+    {
+      "candidate": 47,
+      "questionId": "q-sulley-fur-hairs",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Compare the big furry character with the familiar amount of hair on a human head.",
+        "referenceQuality": "A human scalp has around 100,000 hairs.",
+        "surprise": "One animated monster has millions of individually modeled hairs.",
+        "fairness": "Disney's D23 says the animators gave Sulley 2,320,413 individual hairs: about 2.32 million. This describes the computer-generated character's fur, not a real animal. We accept 2.2 to 2.5 million.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": "2320413 / 1000000 = 2.320413 million."
+    },
+    {
+      "candidate": 49,
+      "questionId": "q-rapunzel-hair-length",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture the tower and the familiar character lowering her hair; compare with a basketball hoop.",
+        "referenceQuality": "A basketball hoop is 10 feet off the floor.",
+        "surprise": "Her hair is long enough to span several rooms.",
+        "fairness": "Disney describes Rapunzel's magical golden hair in Tangled as 70 feet long. This is the film's stated character detail, not a measurement of a real person's hair.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 59,
+      "questionId": "q-sesame-street-countries-2019",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Start with a familiar global children’s show and estimate what fraction of the world it reaches.",
+        "referenceQuality": "The United Nations has 193 member countries.",
+        "surprise": "A neighborhood on television reaches most of the world.",
+        "fairness": "Sesame Workshop's 50th-anniversary announcement in 2019 said the program reached children in 150 countries. The date matters: this is that reported reach, not a current count of countries or local productions.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 61,
+      "questionId": "q-oscars-red-carpet-2024",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture a long arrivals area and compare its length with a basketball court.",
+        "referenceQuality": "An NBA basketball court is 94 feet long.",
+        "surprise": "The famous carpet stretches farther than several courts.",
+        "fairness": "Associate producer Joe Lewis told ABC that the 2024 Oscars used 700 linear feet of carpet. Other years can differ, so this question names 2024. We accept 680 to 720 feet.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 69,
+      "questionId": "q-eras-tour-total-attendance",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Estimate a stadium crowd and the scale of a world tour; the reference supplies the show count, not capacity.",
+        "referenceQuality": "The Eras Tour ran for 149 shows.",
+        "surprise": "The audience total is on the scale of a large city.",
+        "fairness": "Guinness records 10,168,008 total attendances across the tour's 149 performances, about 10.17 million. These are admissions, not a count of different people: someone attending twice contributes twice. We accept 10 to 10.4 million.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": "10168008 / 1000000 = 10.168008 million attendances."
+    },
+    {
+      "candidate": 78,
+      "questionId": "q-cinderella-castle-height",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture the familiar theme-park castle beside people and compare its height with a basketball hoop.",
+        "referenceQuality": "A basketball hoop is 10 feet off the floor.",
+        "surprise": "The storybook castle is the height of a substantial building.",
+        "fairness": "Walt Disney World lists Cinderella Castle in Florida's Magic Kingdom at 189 feet. Naming Disney World avoids confusing it with castles at other Disney parks.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 119,
+      "questionId": "q-coke-sugar-teaspoons",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Imagine the sweetness of one familiar can expressed as spoonfuls; the reference calibrates a spoonful.",
+        "referenceQuality": "A teaspoon of sugar weighs about 4 grams.",
+        "surprise": "A small can contains about ten spoonfuls of sugar.",
+        "fairness": "Coca-Cola lists 39 grams of sugar in a U.S. 12-fluid-ounce can. Using the American Heart Association's approximate 4 grams per teaspoon gives 9.75 teaspoons, roughly ten. We accept 9 to 10.5; spoon measures are approximate.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": "39 grams / approximately 4 grams per teaspoon = approximately 9.75 teaspoons."
+    },
+    {
+      "candidate": 121,
+      "questionId": "q-dairy-cow-daily-milk",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Imagine how many familiar gallon jugs a cow could fill; a calf’s ration gives a useful lower scale.",
+        "referenceQuality": "A large-breed calf’s milk ration can be 1¼–1½ gallons daily.",
+        "surprise": "One cow can fill several household milk jugs in a day.",
+        "fairness": "American Dairy Association North East gives an average U.S. dairy cow's daily production as 6 to 7 gallons. It varies with breed, feed, health and stage of lactation. This is a published typical range, not a promise about every cow.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 125,
+      "questionId": "q-record-ice-cream-scoop-weight",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "The question supplies a human-sized width before guessing; compare that volume with gallon tubs.",
+        "referenceQuality": "A U.S. gallon of ice cream must weigh at least 4½ pounds.",
+        "surprise": "An ice cream scoop can weigh more than a small car.",
+        "fairness": "Guinness records Kemps' 2014 scoop at 3,010 pounds. It was 6 feet 2 inches wide and 5 feet 6 inches tall, so 'six-foot-wide' is a rounded scale clue. We accept 2,900 to 3,100 pounds. The question asks about that scoop, not an unspecified serving.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 145,
+      "questionId": "q-corn-ear-kernels",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture a familiar corn cob and estimate how many kernels cover its surface; rows give structure.",
+        "referenceQuality": "Corn kernels often grow in 16–18 rows around the cob.",
+        "surprise": "One small cob holds hundreds of individual kernels.",
+        "fairness": "Iowa Corn gives about 800 kernels on a typical ear in its corn-production facts. Ear size and variety vary; this is a field-corn benchmark, not a fixed count for every sweetcorn cob. Our 500–900 scoring tolerance is editorial, not a source-reported range.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 150,
+      "questionId": "q-apples-gallon-cider",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture familiar apples and a gallon jug; estimate the juice each fruit could contribute.",
+        "referenceQuality": "A U.S. gallon fills 16 measuring cups.",
+        "surprise": "A jug represents a surprisingly large pile of apples.",
+        "fairness": "UMass Extension gives approximately 36 apples for a gallon of cider. Apple size and juice yield vary, so we use 30–40 as an editorial scoring tolerance around that benchmark, not as a published biological range.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 155,
+      "questionId": "q-giraffe-tongue-length",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Compare the familiar animal’s mouth and feeding behavior with a dollar-bill length.",
+        "referenceQuality": "A U.S. dollar bill is just over 6 inches long.",
+        "surprise": "A tongue can be several dollar bills long.",
+        "fairness": "San Diego Zoo describes the giraffe's tongue as 18 inches long. Individuals vary; we accept 16 to 20 inches around this published benchmark. This is tongue length, not the animal's neck length.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 157,
+      "questionId": "q-kangaroo-leap-distance",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture a familiar hopping animal clearing a stretch of ground; compare with a known sporting height.",
+        "referenceQuality": "A basketball hoop is 10 feet off the floor.",
+        "surprise": "A single leap can cross the length of a room.",
+        "fairness": "National Geographic Kids describes kangaroo leaps reaching about 30 feet. This is a long leap, not the distance of every normal hop. We accept 28 to 32 feet around that rounded benchmark.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 161,
+      "questionId": "q-lion-roar-distance",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Imagine how far a very loud animal call could carry, then compare with a familiar walking distance.",
+        "referenceQuality": "A brisk hour-long walk covers about 3 miles.",
+        "surprise": "A roar can reach farther than an hour’s walk.",
+        "fairness": "Smithsonian's National Zoo says a lion's roar can be heard up to 5 miles away. Conditions affect sound travel, so this is a reported reach, not a guaranteed distance for every roar.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 173,
+      "questionId": "q-oldest-tortoise-age-2025",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Start with the familiar long lifespan of tortoises and estimate how far a record could extend it.",
+        "referenceQuality": "Giant tortoises can live for more than 100 years.",
+        "surprise": "One living animal spans almost two centuries.",
+        "fairness": "Guinness estimates Jonathan's birth at around 1832, making him about 193 in 2025. His birth was not recorded; the estimate uses evidence that he was already fully grown when he arrived on Saint Helena. We accept 190–200 as an editorial tolerance, not an exact birth-age claim.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": "2025 - approximately 1832 = approximately 193."
+    },
+    {
+      "candidate": 179,
+      "questionId": "q-emperor-penguin-typical-dive",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Compare a familiar swimming bird’s underwater hunt with the scale of a human breath hold.",
+        "referenceQuality": "For comparison, a person might hold a breath for 90 seconds.",
+        "surprise": "A routine hunt lasts multiple minutes on one breath.",
+        "fairness": "The Australian Antarctic Program reports typical emperor penguin dives of 3 to 6 minutes. This question deliberately asks about a typical dive, not an exceptional endurance record.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 181,
+      "questionId": "q-house-cat-sleep",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Use ordinary experience with pets and compare their naps with a human night’s sleep.",
+        "referenceQuality": "Adult sleep guidelines usually recommend 7–9 hours.",
+        "surprise": "Cats can spend most of a day asleep.",
+        "fairness": "Cats Protection says cats usually sleep for 12 to 18 hours a day. Age, health and activity can change this; the published range describes typical sleeping, not a fixed requirement for every cat.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 187,
+      "questionId": "q-tallest-dog-shoulder-height",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture a very large familiar dog against a tennis net; the measurement point is explicit.",
+        "referenceQuality": "A tennis net is 36 inches high at its center.",
+        "surprise": "A dog’s shoulder can stand higher than a tennis net.",
+        "fairness": "Guinness measured Zeus, a Great Dane, at 44 inches from foot to withers in 2011. Withers means the shoulder area: this does not measure the head or the dog standing on its hind legs.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 190,
+      "questionId": "q-oldest-pet-goldfish",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Start with an ordinary pet lifespan, then estimate how far an exceptional goldfish could exceed it.",
+        "referenceQuality": "Goldfish commonly live for 10–15 years.",
+        "surprise": "A fairground fish can be a family pet for decades.",
+        "fairness": "Guinness credits Tish with 43 years after he was won at a fairground in 1956. His exact hatching date was not known, so this is the documented pet lifespan rather than a birth-certificate age.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 198,
+      "questionId": "q-adult-male-lung-capacity",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Imagine inflating familiar soda bottles with the air that fits in both lungs.",
+        "referenceQuality": "A large soda bottle commonly holds 2 liters.",
+        "surprise": "Both lungs can hold several large bottles of air.",
+        "fairness": "The American Lung Association gives about 6 liters for the average adult male's total lung capacity. Body size, age and health matter. We accept 5–7 liters as an editorial tolerance; this is a full-lung capacity, not the volume of each ordinary breath.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 217,
+      "questionId": "q-bic-pen-line-distance",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Think about how many pages a familiar ballpoint lasts, then imagine all those strokes as one long line.",
+        "referenceQuality": "A brisk 20-minute walk covers about a mile.",
+        "surprise": "One small ink tube can draw a line you could walk for half an hour.",
+        "fairness": "BIC advertises up to 3 kilometers of writing for its classic Cristal ballpoint: about 1.86 miles. This is the maker's advertised maximum, not a guarantee for every pen, surface or writing style. We accept 1.8–2 miles.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": "3 km / 1.609344 km per mile = 1.8641136 miles; 3 mph × 1/3 hour = 1-mile reference."
+    },
+    {
+      "candidate": 224,
+      "questionId": "q-energy-star-dishwasher-water-2025",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture the water filling familiar gallon jugs for a whole load of dishes, rather than recalling an appliance standard.",
+        "referenceQuality": "A kitchen faucet can use 2.2 gallons of water per minute.",
+        "surprise": "A whole load can use less water than a short faucet run.",
+        "fairness": "ENERGY STAR's 2025 criteria cap a standard-size dishwasher at 3.2 U.S. gallons per cycle. This is the program's per-load ceiling, not the average of all dishwashers; compact machines have a different limit.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 256,
+      "questionId": "q-bowling-pins-total-weight",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Estimate the weight of one familiar pin or compare the whole rack with a bowling ball.",
+        "referenceQuality": "A regulation bowling ball can weigh up to 16 pounds.",
+        "surprise": "The rack weighs more than two maximum-weight bowling balls.",
+        "fairness": "USBC permits a tenpin to weigh from 3 pounds 6 ounces to 3 pounds 10 ounces. Ten pins therefore total 33.75–36.25 pounds. About 35 pounds is our midpoint benchmark; the range is derived from the regulation weights, not a claim that all sets weigh exactly 35.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": "10 × (3 + 6/16) = 33.75 lb; 10 × (3 + 10/16) = 36.25 lb; midpoint 35 lb."
+    },
+    {
+      "candidate": 263,
+      "questionId": "q-nhl-slapshot-speed-2012",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Use the familiar speed of road traffic and an athlete’s sprint to estimate a very fast puck.",
+        "referenceQuality": "Usain Bolt’s top sprinting speed was about 28 mph.",
+        "surprise": "A puck can travel at highway-racing speed.",
+        "fairness": "The NHL's All-Star guide lists Zdeno Chara's 2012 hardest shot at 108.8 mph. We accept 108–110 mph. The question names the NHL event and year rather than mixing in records from other leagues or later competitions.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 269,
+      "questionId": "q-paris-gold-medal-gold-percent",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Think about a thin gold coating on a familiar medal rather than assume its name describes its whole mass.",
+        "referenceQuality": "The gold is a layer over a medal made mostly of silver.",
+        "surprise": "The gold fraction is close to one percent.",
+        "fairness": "Associated Press reported 6 grams of gold on a 529-gram Paris 2024 gold medal. That is about 1.13% by mass; we accept 1–1.3%. This is a calculation for these medals, not a universal Olympic percentage.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": "6 / 529 × 100 = 1.1342155% by mass."
+    },
+    {
+      "candidate": 270,
+      "questionId": "q-largest-cricket-stadium-seats",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture a familiar large stadium, then estimate how much bigger the largest cricket ground can be.",
+        "referenceQuality": "Wembley Stadium has 90,000 seats.",
+        "surprise": "One stadium can hold a small city’s worth of fans.",
+        "fairness": "The Gujarat Cricket Association gives the Ahmedabad stadium's capacity as 1.32 lakh: 132,000 seats. That is its seating capacity, not a claim that every match has that attendance. We accept 130,000–135,000.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 271,
+      "questionId": "q-eiffel-tower-total-height",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Compare the well-known Paris skyline with another familiar landmark.",
+        "referenceQuality": "The Statue of Liberty, ground to torch, is 305 feet tall.",
+        "surprise": "The familiar tower is several Statue-of-Liberty heights tall.",
+        "fairness": "The Eiffel Tower operator gives a total height of 330 meters including antennas after the 2022 addition. That is about 1,083 feet; we accept 1,080–1,085. The qualifier includes the antenna rather than only the older structural height.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": "330 / 0.3048 = 1082.677165 feet."
+    },
+    {
+      "candidate": 275,
+      "questionId": "q-big-ben-clock-face-diameter",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Imagine the familiar landmark clock as a disk beside people; a hoop provides a physical scale.",
+        "referenceQuality": "A basketball hoop is 10 feet off the floor.",
+        "surprise": "The clock face is larger than many living rooms.",
+        "fairness": "UK Parliament's Big Ben tour describes the clock dials as 23 feet across. This asks for one dial's diameter, not the bell, the tower's height or the length of a clock hand.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 285,
+      "questionId": "q-large-raindrop-fall-speed",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Compare ordinary falling rain with familiar walking and driving speeds; no atmospheric terminology is required.",
+        "referenceQuality": "A brisk walking pace is about 3 mph.",
+        "surprise": "An ordinary drop can move as fast as a slow-moving car.",
+        "fairness": "NASA gives large raindrops a maximum still-air fall speed near 10 meters per second, roughly 22 mph. We accept 20–23 mph around this rounded benchmark. Wind changes motion relative to the ground, and smaller drops fall more slowly.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": "10 m/s × 2.23693629 = 22.3693629 mph."
+    },
+    {
+      "candidate": 286,
+      "questionId": "q-us-record-hailstone-diameter-2010",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture a familiar ball and estimate how large a record piece of hail could grow.",
+        "referenceQuality": "A softball is roughly 4 inches across.",
+        "surprise": "A hailstone can be wider than a softball and weigh nearly two pounds.",
+        "fairness": "The National Weather Service measured the 2010 Vivian, South Dakota hailstone at 8 inches in diameter. This is the across-the-stone measurement, not its circumference. We accept 7.5–8.5 inches.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 293,
+      "questionId": "q-sunflower-head-seeds",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture the tightly packed center of a familiar sunflower and compare with a smaller seeded fruit.",
+        "referenceQuality": "An average strawberry has about 200 seeds.",
+        "surprise": "A single head can contain thousands of seeds.",
+        "fairness": "University of Missouri Extension reports that massive sunflower heads can contain up to 2,000 seeds. This is the scale of a large, well-filled head, not the average of every variety or a count of florets. We accept 1,800–2,200 around that approximate benchmark.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    },
+    {
+      "candidate": 296,
+      "questionId": "q-a380-maximum-passengers",
+      "decision": "approved",
+      "checks": {
+        "familiarity": "Recognizable subject; unfamiliar proper names are reserved for the reveal.",
+        "guessability": "Picture two long passenger decks and compare with the smaller single-aisle plane many people have boarded.",
+        "referenceQuality": "A typical single-aisle Airbus A320 seats about 150–180 people.",
+        "surprise": "An airliner can be certified to carry hundreds more people than an ordinary flight.",
+        "fairness": "Airbus lists the A380's maximum certified passenger capacity as 853. Real airline layouts usually have fewer seats because of cabin classes and amenities. The question asks for the maximum, not a typical flight's seating plan.",
+        "accessibility": "One quantity in familiar units; no specialist vocabulary or required multistep calculation.",
+        "originality": "Checked against the current bank and retired IDs; a different subject or different estimation task, not a cosmetic rewrite."
+      },
+      "calculation": null
+    }
+  ]
+}

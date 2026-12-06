@@ -42,7 +42,7 @@ def verify_backup(path):
  decrypt.wait()  # pg_restore --list may stop after the TOC; full decryption was verified above.
  if restore.returncode!=0:raise RuntimeError('Backup archive validation failed')
 def active_dir():
- processes=json.loads(subprocess.check_output([*PM2,'jlist'],stderr=subprocess.DEVNULL))
+ processes=json.loads(subprocess.check_output([*PM2,'jlist','--silent'],stderr=subprocess.DEVNULL))
  app=next(p for p in processes if p['name']=='ballpark')
  path=pathlib.Path(app['pm2_env']['pm_cwd']).resolve()
  if path!=ROOT and path.parent!=RELEASES:raise RuntimeError('Unexpected app directory')

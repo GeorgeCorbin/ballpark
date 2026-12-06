@@ -147,6 +147,8 @@ if p.exists():
 else:print('No certificate log exists yet.',flush=True)
 """
             command(ssh,'sudo python3 -c '+shlex.quote(diagnostic)+' 2>&1')
+            # Send fixed, reviewed reporting code via stdin; never accept arbitrary workflow SQL.
+            command(ssh,'sudo /opt/ballpark-analytics/venv/bin/python -', (ROOT/'deploy/analytics-report.py').read_text())
             return
         if os.environ.get('BALLPARK_OPERATION')=='verify':
             verify_public_game(ssh,target_host,data.get("ANALYTICS_TEST_SECRET",""))
@@ -209,7 +211,6 @@ with tempfile.TemporaryDirectory() as d:
             doppler('POST',updates);data.update(updates)
             appenv={k:data[k] for k in ['DATABASE_URL','APP_URL','SESSION_SECRET','ADMIN_PASSWORD_HASH']}
             appenv.update(RESET_TIME_ZONE=data['RESET_TIME_ZONE'],NEXT_PUBLIC_GA_ID='' if data.get('ANALYTICS_ENABLED')=='1' else data.get('NEXT_PUBLIC_GA_ID',''),PORT='3001',ANALYTICS_ENABLED=data.get('ANALYTICS_ENABLED','0'),ANALYTICS_TEST_SECRET=data.get('ANALYTICS_TEST_SECRET',''))
-            appenv.update({k:data.get(k,'') for k in ['SMTP_URL','SMTP_FROM']})
             with sftp.open('/tmp/ballpark-runtime.json','w') as f:
                 f.chmod(0o600)
                 f.write(json.dumps({'ip':ip,'env':appenv}))

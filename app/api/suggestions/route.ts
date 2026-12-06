@@ -1,7 +1,7 @@
 import {createHmac} from 'node:crypto';
 import {sameOrigin,limit} from '@/lib/security';
 import {suggestionSchema} from '@/lib/suggestions';
-import {sendSuggestion} from '@/lib/suggestion-mail';
+import {saveSuggestion} from '@/lib/suggestion-store';
 
 export const runtime='nodejs';
 const respond=(body:object,status:number,headers:Record<string,string>={})=>Response.json(body,{status,headers:{'Cache-Control':'no-store',...headers}});
@@ -32,6 +32,6 @@ export async function POST(req:Request){
   if(error instanceof Error&&error.message.startsWith('Too many requests.'))return respond({error:'Suggestion limit reached. Please try again later.'},429,{'Retry-After':String(retryAfter)});
   return respond({error:'Suggestions are temporarily unavailable. Please try again later.'},503);
  }
- try{await sendSuggestion(parsed.data);return respond({ok:true},200);}
- catch{console.error('Question suggestion email could not be sent.');return respond({error:'Couldn’t send your suggestion. Please try again later.'},503);}
+ try{await saveSuggestion(parsed.data);return respond({ok:true},200);}
+ catch{console.error('Question suggestion could not be saved.');return respond({error:'Couldn’t send your suggestion. Please try again later.'},503);}
 }

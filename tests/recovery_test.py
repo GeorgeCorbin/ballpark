@@ -28,6 +28,17 @@ class RecoveryTests(unittest.TestCase):
  def test_unrelated_runtime_is_never_snapshotted(self):
   with patch.object(m.subprocess,'check_output',return_value=json.dumps([{'name':'ballpark','pm2_env':{'pm_cwd':'/srv/other-app'}}]).encode()):
    with self.assertRaisesRegex(RuntimeError,'Unexpected'):m.active_dir()
+ def test_pm2_version_notice_does_not_break_runtime_discovery(self):
+  def pm2_output(args,**kwargs):
+   processes=json.dumps([{'name':'ballpark','pm2_env':{'pm_cwd':'/srv/ballpark'}}])
+   # PM2 writes this notice to stdout after its CLI package has been upgraded.
+   notice='\n>>>> In-memory PM2 is out-of-date, do:\n>>>> $ pm2 update\n'
+   return (processes if '--silent' in args else notice+processes).encode()
+  with patch.object(m.subprocess,'check_output',side_effect=pm2_output):
+   self.assertEqual(m.active_dir(),m.ROOT)
+ def test_invalid_pm2_output_still_stops_recovery(self):
+  with patch.object(m.subprocess,'check_output',return_value=b'not a process list'):
+   with self.assertRaises(json.JSONDecodeError):m.active_dir()
  def test_rollback_path_cannot_escape_release_directory(self):
   with tempfile.TemporaryDirectory() as tmp:
    state=pathlib.Path(tmp)/'state.json';state.write_text(json.dumps({'previous_runtime':'/srv/other-app'}))

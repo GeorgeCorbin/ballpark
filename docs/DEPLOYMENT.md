@@ -16,7 +16,6 @@ On `ballpark-prod`, releases, backups and rollback are automated; see [Automatic
 
 ## Operations
 
-Question-suggestion email requires server-only `SMTP_URL` and `SMTP_FROM` in Doppler before deployment. See [question-suggestion setup](QUESTION-SUGGESTIONS.md) for TLS, sender verification, limits and the local-only mail test sink. Normal production verification does not email the live inbox.
 
 - `/api/health` checks PostgreSQL and returns 503 if unavailable. Monitor it externally using tools you already operate.
 - `pm2 logs ballpark` contains timestamped Next/server errors. The game handler logs an error message, not guesses or cookies. Configure PM2 log rotation and disk usage alerts. Nginx access logs contain IPs: configure rotation and retention appropriately.
@@ -56,3 +55,5 @@ Automatic local encrypted backups and previous-runtime rollback are configured a
 - These backups and runtime snapshots use the existing Lightsail disk: no additional subscription or hardware is provisioned. They **do not protect against instance or disk loss**. Copy encrypted backups and their `.json` authentication manifests off-host when an independent storage destination is selected. No paid backup storage has been added.
 
 Check `systemctl status ballpark-backup.timer`, `journalctl -u ballpark-backup.service`, backup dates in `/var/backups/ballpark`, and `/var/lib/ballpark/recovery.json` for the prepared target. Files in runtime snapshots contain protected application secrets and must remain private. `sudo python3 /opt/ballpark-recovery/recovery.py verify-restore` repeats the safe disposable-database restore drill. The daily backup lock and production deployment lock serialize their respective operations.
+
+Question suggestions use the application database and private admin inbox; no mail credentials are required. The normal migration step creates the table. See [suggestion setup](QUESTION-SUGGESTIONS.md).

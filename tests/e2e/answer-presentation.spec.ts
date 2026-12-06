@@ -40,4 +40,9 @@ for (const variant of ['value','range','long-source']) test(`answer shows ${vari
   await expect(page.getByRole('dialog')).toContainText(range?'Answer: 18–22 months':'Answer: 1,480,000,000 wings');
   await expect(page.getByRole('dialog')).not.toContainText('Accepted range');
   await expect(page.getByRole('dialog')).toContainText('from '+source);
+  const outbound=page.getByRole('dialog').locator('a[target="_blank"]').first();
+  await expect(outbound.locator('svg.external-link-icon')).toBeVisible();
+  await expect(outbound.locator('svg')).toHaveAttribute('aria-hidden','true');
+  await expect(outbound).not.toContainText('↗');
+  await expect(outbound).toContainText('opens in a new tab');
 });

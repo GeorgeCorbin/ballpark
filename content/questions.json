@@ -5,7 +5,22 @@
     "candidate-6", "candidate-7", "candidate-8", "candidate-9", "candidate-10",
     "candidate-11", "candidate-12", "candidate-13", "candidate-14", "candidate-15",
     "candidate-16", "candidate-17", "candidate-18", "candidate-19", "candidate-20",
-    "candidate-21", "candidate-22", "candidate-23", "candidate-24", "candidate-25"
+    "candidate-21", "candidate-22", "candidate-23", "candidate-24", "candidate-25",
+    "q-hummingbird-wingbeats",
+    "q-rufous-migration",
+    "q-mercury-year",
+    "q-venus-spin",
+    "q-uranus-year",
+    "q-saturn-year",
+    "q-bayeux-length",
+    "q-model-t-speed",
+    "q-piano-keys",
+    "q-piano-moving-parts",
+    "q-saffron-flowers",
+    "q-pineapple-growing-time",
+    "q-barbie-soccer-height",
+    "q-nba-shot-clock",
+    "q-isner-mahut-duration"
   ],
   "questions": [
     {
@@ -992,6 +1007,3793 @@
       "status": "approved",
       "answerSource": "Rockefeller Center",
       "answerDisplay": "value"
+    },
+    {
+      "id": "q-newborn-bones",
+      "text": "About how many bones does a newborn baby have?",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "bones",
+      "target": "300",
+      "low": "280",
+      "high": "320",
+      "reference": "An adult skeleton usually has 206 bones.",
+      "explanation": "NIAMS puts the newborn count at about 300. Many bones join together as a child grows, leaving the usual adult total of 206. The newborn figure is approximate.",
+      "fact": "The marrow inside some bones makes new blood cells.",
+      "sources": [
+        {
+          "url": "https://www.niams.nih.gov/health-topics/educational-resources/health-lesson-learning-about-bones",
+          "description": "NIAMS: about 300 bones at birth, many later fuse into 206 adult bones; marrow produces blood cells."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "National Institutes of Health",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-newborn-taste-buds",
+      "text": "About how many taste buds does a newborn have?",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "unit": "taste buds",
+      "target": "10000",
+      "low": "9000",
+      "high": "11000",
+      "reference": "Many taste buds sit inside the tiny bumps on your tongue.",
+      "explanation": "NIDCD estimates about 10,000 taste buds at birth. This question asks about newborns rather than an adult count, which can change with age.",
+      "fact": "Taste buds also occur on the roof of your mouth and along your throat.",
+      "sources": [
+        {
+          "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+          "description": "NIDCD: about 10,000 taste buds at birth; buds occur in tongue bumps, the roof of the mouth and throat lining."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "National Institutes of Health",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-adult-blood-volume",
+      "text": "About how many liters of blood does an average adult have?",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "liters",
+      "target": "5",
+      "low": "4.5",
+      "high": "5.5",
+      "reference": "A standard NHS blood donation is nearly half a liter.",
+      "explanation": "Cleveland Clinic gives about 5 liters as the average adult blood volume. This is a general estimate, not a fixed amount for every body size.",
+      "fact": "The liquid part of blood, plasma, is more than 90% water.",
+      "sources": [
+        {
+          "url": "https://my.clevelandclinic.org/health/diagnostics/16793-blood-volume-testing",
+          "description": "Cleveland Clinic: average adult blood volume about 5 liters; plasma is over 90% water."
+        },
+        {
+          "url": "https://www.blood.co.uk/the-donation-process/after-your-donation/",
+          "description": "NHS Blood and Transplant: a whole-blood donation takes 470 ml, rounded in the reference to nearly half a liter."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Cleveland Clinic",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-blink-rate",
+      "text": "About how many times a minute do people usually blink?",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "blinks",
+      "target": "17.5",
+      "low": "15",
+      "high": "20",
+      "reference": "Babies blink only about twice a minute.",
+      "explanation": "The National Eye Institute gives an average rate of about 15–20 blinks a minute. Blinking varies with what you are doing, so we use that reported interval.",
+      "fact": "Every blink spreads tears across your eyes to keep them moist and clean.",
+      "sources": [
+        {
+          "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/visual-system",
+          "description": "National Eye Institute: average blinking rate about 15–20 times per minute."
+        },
+        {
+          "url": "https://aapos.org/browse/glossary/entry?GlossaryKey=97c46441-5775-46c6-a7a0-071cb00f1d62",
+          "description": "AAPOS: babies blink about twice per minute; blinking spreads tears and prevents dryness. Its adult estimate differs slightly from NEI, illustrating variation."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "National Eye Institute",
+      "answerDisplay": "range"
+    },
+    {
+      "id": "q-quarter-ridges",
+      "text": "How many ridges are on the edge of a U.S. quarter?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "ridges",
+      "target": "119",
+      "reference": "A quarter is just under an inch across.",
+      "explanation": "The U.S. Mint lists 119 reeds on a circulating quarter. Reeds are the little ridges around its edge.",
+      "fact": "Despite its silvery appearance, a circulating quarter is mostly copper.",
+      "sources": [
+        {
+          "url": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/quarter",
+          "description": "U.S. Mint: circulating quarter has 119 reeds, diameter 0.955 inches and composition 8.33% nickel with the balance copper."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "U.S. Mint",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-bath-water",
+      "text": "Up to how many gallons can a bath use, according to the EPA?",
+      "category": "Everyday Life",
+      "difficulty": "easy",
+      "unit": "gallons",
+      "target": "70",
+      "low": "65",
+      "high": "75",
+      "reference": "The EPA puts a shower at about 10–25 gallons.",
+      "explanation": "EPA WaterSense says a bath can use up to 70 gallons. That is its upper estimate for a bath, not the capacity of every bathtub.",
+      "fact": "The EPA suggests plugging the drain before you start filling the tub.",
+      "sources": [
+        {
+          "url": "https://www.epa.gov/watersense/watersense-kids",
+          "description": "EPA WaterSense: a shower uses 10–25 gallons, a bath up to 70; plug the drain immediately and adjust temperature while filling."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "U.S. Environmental Protection Agency",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-great-pyramid-blocks",
+      "text": "About how many stone blocks make up the Great Pyramid of Giza?",
+      "category": "History",
+      "difficulty": "hard",
+      "unit": "stone blocks",
+      "target": "2300000",
+      "low": "2200000",
+      "high": "2400000",
+      "reference": "Individual blocks weigh several tons.",
+      "explanation": "The Egypt Exploration Society describes about 2.3 million stone blocks in the Great Pyramid. It is a construction estimate, not a modern block-by-block inventory.",
+      "fact": "Its outer surface was once covered in smooth, polished white limestone.",
+      "sources": [
+        {
+          "url": "https://www.ees.ac.uk/resource/who-built-the-egyptian-pyramids.html",
+          "description": "Egypt Exploration Society: 2.3 million blocks, weights described as 2.5–15 tons; white limestone casing was cut and polished smooth."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Egypt Exploration Society",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-wright-first-flight",
+      "text": "About how many seconds did the Wrights' first powered flight last?",
+      "category": "History",
+      "difficulty": "easy",
+      "unit": "seconds",
+      "target": "12",
+      "low": "11",
+      "high": "13",
+      "reference": "That first flight covered just 120 feet.",
+      "explanation": "The National Park Service records the first powered flight at about 12 seconds on December 17, 1903. It was a brief hop, rather than a long journey.",
+      "fact": "Their fourth flight that day stayed aloft for 59 seconds.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/places/3-four-powered-flights.htm",
+          "description": "NPS: first powered flight on December 17, 1903 lasted 12 seconds and covered 120 feet; fourth flight lasted 59 seconds."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-milk-for-cheese",
+      "text": "About how many pounds of milk make one pound of cheese?",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "pounds of milk",
+      "target": "10",
+      "low": "9",
+      "high": "11",
+      "reference": "Cheesemaking drains away a liquid called whey.",
+      "explanation": "The American Farm Bureau Foundation for Agriculture gives about 10 pounds of whole milk for one pound of cheese. The yield depends on the kind of cheese.",
+      "fact": "Mild cheddar may age for just 2–3 months, while extra sharp can age a year.",
+      "sources": [
+        {
+          "url": "https://www.agfoundation.org/news/how-is-cheese-made",
+          "description": "Foundation: about 10 pounds of whole milk per pound of cheese; curds separate from liquid whey; mild cheddar ages 2–3 months, extra sharp up to a year."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "American Farm Bureau Foundation for Agriculture",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-maple-sap",
+      "text": "On average, how many gallons of sap make a gallon of maple syrup?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "gallons of sap",
+      "target": "40",
+      "low": "35",
+      "high": "45",
+      "reference": "Sap is mostly water; boiling it makes it thicker.",
+      "explanation": "The Vermont Maple Sugar Makers' Association gives an average of 40 gallons of sap per gallon of syrup. Actual batches vary widely, so this asks for the average.",
+      "fact": "Maple sap usually flows when freezing nights are followed by warmer days.",
+      "sources": [
+        {
+          "url": "https://vermontmaple.org/learn/how-its-made",
+          "description": "Association: average 40 gallons of sap per gallon of syrup, actual batches 20–100; sap mostly water, boiled down; freezing/thawing cycles cause sap flow."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Vermont Maple Sugar Makers' Association",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-strawberry-seeds",
+      "text": "About how many seeds does an average strawberry have?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "seeds",
+      "target": "200",
+      "low": "180",
+      "high": "220",
+      "reference": "Each outside speck holds a single seed.",
+      "explanation": "Kansas State University gives an average of 200 seeds per strawberry. Size and variety vary, so it is an estimate rather than an exact count for every berry.",
+      "fact": "The red part is swollen flower tissue; the little outside specks are the fruits.",
+      "sources": [
+        {
+          "url": "https://www.k-state.edu/news/you-asked-it/articles/2024/04/its-strawberry-season.html",
+          "description": "Kansas State University: an average strawberry has 200 seeds."
+        },
+        {
+          "url": "https://news.ncsu.edu/2016/05/strawberry-seeds-2016/",
+          "description": "NC State horticultural scientist: outside specks are dry fruits containing one seed each; red flesh is swollen receptacle tissue connecting flower to stem."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Kansas State University",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-cocoa-beans-chocolate",
+      "text": "About how many cocoa beans go into one pound of chocolate?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "cocoa beans",
+      "target": "400",
+      "low": "350",
+      "high": "450",
+      "reference": "A cacao pod can hold a few dozen beans.",
+      "explanation": "The Rainforest Alliance uses around 400 cocoa beans per pound of chocolate as a rule of thumb. Beans and recipes differ, so treat this as an approximate benchmark.",
+      "fact": "Cacao pods grow directly from the tree's trunk.",
+      "sources": [
+        {
+          "url": "https://www.rainforest-alliance.org/resource-item/chocolate-from-bean-to-bar/",
+          "description": "Rainforest Alliance: around 400 beans per pound of chocolate; pods hold tens of beans (page gives 20–60 and 20–40); pods grow directly from the trunk."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Rainforest Alliance",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-pro-v1-dimples-2025",
+      "text": "How many dimples are on a 2025 Titleist Pro V1 golf ball?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "dimples",
+      "target": "388",
+      "reference": "A regulation golf ball is at least 1.68 inches across.",
+      "explanation": "Titleist lists 388 dimples for the 2025 Pro V1. Dimple counts differ between golf ball designs, so the model and year matter.",
+      "fact": "Titleist designs the dimple pattern to shape the ball's flight.",
+      "sources": [
+        {
+          "url": "https://mediacenter.titleist.com/en-AU/245775-titleist-introduces-new-pro-v1-and-pro-v1x-golf-balls/",
+          "description": "Titleist 2025 launch: Pro V1 has a spherically tiled 388-dimple design for distance and consistent flight."
+        },
+        {
+          "url": "https://www.usga.org/equipment-standards/equipment-rules-2019/equipment-rules/part-4-rule-4.html",
+          "description": "USGA equipment rules: minimum golf ball diameter is 1.680 inches."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Titleist",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-badminton-shuttle-feathers",
+      "text": "How many feathers are in a regulation feather badminton shuttle?",
+      "category": "Sports",
+      "difficulty": "easy",
+      "unit": "feathers",
+      "target": "16",
+      "reference": "The feathers fan out from a small, rounded cork base.",
+      "explanation": "The Badminton World Federation specifies 16 feathers fixed in the base of a feathered shuttle. Synthetic shuttles are covered by separate rules.",
+      "fact": "The rules even specify that the feathers must be tied firmly together.",
+      "sources": [
+        {
+          "url": "https://badminton.dk/wp-content/uploads/2024/12/Section-4.1-Laws-of-Badminton-12-December-2024-V5.0-.pdf",
+          "description": "BWF Laws, hosted by Badminton Denmark: 2.1.1 natural feathered shuttle with cork base; 2.2.1 specifies 16 feathers; 2.2.4 feathers fastened firmly with thread or suitable material; base rounded."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Badminton World Federation",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-telstar-panels-1970",
+      "text": "How many panels were on the classic 1970 Telstar soccer ball?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "panels",
+      "target": "32",
+      "reference": "Picture the familiar black pentagons and white hexagons.",
+      "explanation": "Adidas lists 32 panels for the original 1970 Telstar: 12 black pentagons and 20 white hexagons. This is the classic design, not a later Telstar model.",
+      "fact": "Its black-and-white design helped the ball stand out on black-and-white TV.",
+      "sources": [
+        {
+          "url": "https://news.adidas.com/timeline/how-adidas-has-shaped-the-history-of-world-cup-balls-from-1970-to-the-present-day/s/012334d5-aee6-4153-a1dd-0fb0085c14a5",
+          "description": "Adidas history, 1970 Telstar section: 32 panels, 12 black pentagons and 20 white hexagons; design chosen for visibility on black-and-white television."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Adidas",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-jenga-blocks",
+      "text": "How many wooden blocks start a standard game of Jenga?",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "blocks",
+      "target": "54",
+      "reference": "Each complete layer starts with three blocks.",
+      "explanation": "Hasbro's classic Jenga instructions list 54 wooden blocks. Giant and other special editions can differ, so this asks about the standard game.",
+      "fact": "You may switch hands during a turn, but only use one at a time.",
+      "sources": [
+        {
+          "url": "https://www.hasbro.com/common/instruct/jenga.pdf",
+          "description": "Hasbro classic Jenga instructions: 54 hardwood blocks; layers of three; use one hand only, but switching hands is allowed."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Hasbro",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-monopoly-starting-money",
+      "text": "How many dollars does each player start with in classic Monopoly?",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "game dollars",
+      "target": "1500",
+      "reference": "Passing GO normally earns you $200.",
+      "explanation": "Hasbro's classic Monopoly rules start each player with $1,500 in game money. Special editions and house rules may use different setups.",
+      "fact": "If the bank runs out of cash, the rules let the banker make more on ordinary paper.",
+      "sources": [
+        {
+          "url": "https://www.hasbro.com/common/instruct/Monopoly.pdf",
+          "description": "Hasbro classic Monopoly instructions: each player gets $1,500; passing or landing on GO pays $200; bank never goes broke and may issue money on ordinary paper."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Hasbro",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-up-liftoff-balloons",
+      "text": "In Up, how many balloons appear as Carl's house first lifts off?",
+      "category": "Pop Culture",
+      "difficulty": "hard",
+      "unit": "balloons",
+      "target": "20622",
+      "reference": "Carl takes his whole house on a trip to South America.",
+      "explanation": "Disney gives 20,622 balloons for the liftoff scene in Up, versus 10,297 in floating scenes. These are animation counts, not a claim about real-world lifting power.",
+      "fact": "Pixar brought ostriches to the studio while designing Kevin, the bird.",
+      "sources": [
+        {
+          "url": "https://www.disney.ph/article-10-things-you-may-have-missed-about-disney-and-pixars-up",
+          "description": "Disney: 20,622 balloons when the house lifted off and 10,297 for floating scenes; ostriches brought to Pixar grounds as inspiration for Kevin."
+        },
+        {
+          "url": "https://www.pixar.com/upfilm",
+          "description": "Pixar film synopsis: Carl uses balloons to fly his house toward South America."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Disney",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-bamboo-growth",
+      "text": "About how many inches can the fastest-growing bamboo gain in a day?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "inches",
+      "target": "35",
+      "low": "35",
+      "high": "36",
+      "reference": "Bamboo belongs to the grass family, despite its woody stems.",
+      "explanation": "Guinness World Records reports up to 91 cm, roughly 35–36 inches, in a day for certain bamboo species. That is a peak growth rate, not what every bamboo does.",
+      "fact": "Kew once supplied bamboo to feed the pandas at London Zoo.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/fastest-growing-plant",
+          "description": "Guinness: certain bamboo species have grown up to 91 cm per day, rounded on its page to 35 inches; 91 cm is about 35.8 inches."
+        },
+        {
+          "url": "https://www.kew.org/read-and-watch/bamboo-kew-pandas",
+          "description": "Royal Botanic Gardens, Kew: bamboo is woody grass; Kew supplied bamboo canes to London Zoo when pandas were housed there in the 1970s and 1980s."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-danube-countries",
+      "text": "How many countries does the Danube flow through or border?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "countries",
+      "target": "10",
+      "reference": "Count the main river, which crosses much of central Europe.",
+      "explanation": "The International Commission for the Protection of the Danube River counts ten countries along the main river. Its wider drainage basin is a different, larger area.",
+      "fact": "Include its tributaries, and the full river basin reaches 19 countries.",
+      "sources": [
+        {
+          "url": "https://www.icpdr.org/danube-basin/danube-river-basin/danube-river-basin-overview-map",
+          "description": "ICPDR overview map: main river flows through ten countries, while its full basin and tributaries cover nine more. Count includes river-border countries; geography is central/southeastern Europe."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "International Commission for the Protection of the Danube River",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-burj-khalifa-glass",
+      "text": "About how many glass panels cover Dubai's Burj Khalifa?",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "unit": "glass panels",
+      "target": "26000",
+      "low": "25000",
+      "high": "27000",
+      "reference": "Cleaning its entire exterior normally takes 3–4 months.",
+      "explanation": "Burj Khalifa's official construction account says close to 26,000 glass panels were used in its exterior cladding. The published total is rounded.",
+      "fact": "Each panel was individually cut by hand.",
+      "sources": [
+        {
+          "url": "https://www.burjkhalifa.ae/the-tower/structures/",
+          "description": "Official Burj Khalifa: close to 26,000 exterior glass panels, each individually hand-cut; entire exterior normally takes three to four months to clean."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "Burj Khalifa",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-sydney-bridge-paint",
+      "text": "How many liters of paint gave Sydney Harbour Bridge its first 3 coats?",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "unit": "liters",
+      "target": "272000",
+      "low": "260000",
+      "high": "280000",
+      "reference": "The bridge is built with more than six million rivets.",
+      "explanation": "The New South Wales government lists 272,000 liters for the bridge's initial three coats. This is the original painting job, not a yearly maintenance total.",
+      "fact": "The bridge opened in 1932, and repainting it remains an ongoing job.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/ministerial-releases/four-shades-of-grey-painting-blitz-on-sydney-harbour-bridge-ahead-of-100th-anniversary",
+          "description": "NSW Government: 272,000 liters for initial three paint coats, more than six million hand-driven rivets; opened March 19, 1932; ongoing repainting program."
+        }
+      ],
+      "verifiedAt": "2026-11-17",
+      "status": "approved",
+      "answerSource": "New South Wales Government",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-ostrich-sprint",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "mph",
+      "target": "43",
+      "text": "How fast, in mph, can an ostrich sprint?",
+      "reference": "A single stride can stretch longer than a small room.",
+      "explanation": "San Diego Zoo Wildlife Alliance reports short bursts up to 43 mph, strides 10–16 feet long, and chicks approaching 35 mph at a month old. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Ostrich chicks can run surprisingly fast within a month of hatching.",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/ostrich",
+          "description": "short bursts up to 43 mph, strides 10–16 feet long, and chicks approaching 35 mph at a month old. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo Wildlife Alliance",
+      "answerDisplay": "value",
+      "low": "40",
+      "high": "45"
+    },
+    {
+      "id": "q-ostrich-egg-weight",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "3",
+      "text": "About how many pounds does an ostrich egg weigh?",
+      "reference": "An egg is about six inches long.",
+      "explanation": "San Diego Zoo Wildlife Alliance reports an average egg about 3 pounds and 6 inches long; females lay eggs in communal nests. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Ostriches can share communal nests.",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/ostrich",
+          "description": "an average egg about 3 pounds and 6 inches long; females lay eggs in communal nests. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo Wildlife Alliance",
+      "answerDisplay": "value",
+      "low": "2.8",
+      "high": "3.5"
+    },
+    {
+      "id": "q-flamingo-wild-lifespan",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "years",
+      "target": "25",
+      "text": "About how many years do flamingos live in the wild?",
+      "reference": "Their chicks start out gray, rather than pink.",
+      "explanation": "San Diego Zoo Wildlife Alliance reports 20–30 years in the wild; chicks hatch with gray down and are fed crop milk by their parents.",
+      "fact": "Flamingo parents feed chicks a secretion called crop milk.",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/flamingo",
+          "description": "20–30 years in the wild; chicks hatch with gray down and are fed crop milk by their parents. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo Wildlife Alliance",
+      "answerDisplay": "range",
+      "low": "20",
+      "high": "30"
+    },
+    {
+      "id": "q-polar-bear-fat",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "inches",
+      "target": "3",
+      "text": "How many inches thick can a polar bear's fat layer be?",
+      "reference": "Their fur is only part of their insulation.",
+      "explanation": "San Diego Zoo Wildlife Alliance reports a fat layer 2–4 inches thick; fat helps insulation and buoyancy; front feet paddle and back legs steer.",
+      "fact": "Polar bears paddle with their front feet and steer with their back legs.",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/polar-bear",
+          "description": "a fat layer 2–4 inches thick; fat helps insulation and buoyancy; front feet paddle and back legs steer. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo Wildlife Alliance",
+      "answerDisplay": "range",
+      "low": "2",
+      "high": "4"
+    },
+    {
+      "id": "q-panda-eating-hours",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "hours",
+      "target": "13",
+      "text": "How many hours a day do giant pandas spend foraging and eating?",
+      "reference": "Bamboo is hard for a panda to digest efficiently.",
+      "explanation": "Smithsonian's National Zoo reports 10–16 hours a day foraging and eating, inefficient digestion of bamboo, and much remaining time resting.",
+      "fact": "Pandas spend much of the rest of the day resting.",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/giant-panda",
+          "description": "10–16 hours a day foraging and eating, inefficient digestion of bamboo, and much remaining time resting. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Smithsonian's National Zoo",
+      "answerDisplay": "range",
+      "low": "10",
+      "high": "16"
+    },
+    {
+      "id": "q-panda-bamboo-weight",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "85",
+      "text": "How many pounds of bamboo can a giant panda eat each day?",
+      "reference": "A large wild male can weigh up to 250 pounds.",
+      "explanation": "Smithsonian's National Zoo reports 70–100 pounds of bamboo daily, males up to 250 pounds in the wild and a carnivore-like digestive system.",
+      "fact": "A panda's digestive system resembles a carnivore's more than a herbivore's.",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/giant-panda",
+          "description": "70–100 pounds of bamboo daily, males up to 250 pounds in the wild and a carnivore-like digestive system. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Smithsonian's National Zoo",
+      "answerDisplay": "range",
+      "low": "70",
+      "high": "100"
+    },
+    {
+      "id": "q-whale-shark-teeth",
+      "category": "Animals",
+      "difficulty": "hard",
+      "unit": "teeth",
+      "target": "3000",
+      "text": "Roughly how many tiny teeth does a whale shark have?",
+      "reference": "This giant shark feeds by filtering food from water.",
+      "explanation": "NOAA Fisheries reports more than 3,000 tiny teeth, filter feeding and teeth not used for feeding. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Those tiny teeth are not used for feeding.",
+      "sources": [
+        {
+          "url": "https://www.fisheries.noaa.gov/feature-story/new-publication-highlights-whale-shark-movements-gulf-mexico",
+          "description": "more than 3,000 tiny teeth, filter feeding and teeth not used for feeding. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NOAA Fisheries",
+      "answerDisplay": "value",
+      "low": "3000",
+      "high": "3500"
+    },
+    {
+      "id": "q-antarctic-blue-whale-length",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "110",
+      "text": "About how many feet long can an Antarctic blue whale grow?",
+      "reference": "These are the largest blue whales, not the smaller northern ones.",
+      "explanation": "NOAA Fisheries reports Antarctic blue whales up to about 110 feet long and over 330,000 pounds, larger than northern populations. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Antarctic blue whales can weigh more than 330,000 pounds.",
+      "sources": [
+        {
+          "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+          "description": "Antarctic blue whales up to about 110 feet long and over 330,000 pounds, larger than northern populations. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NOAA Fisheries",
+      "answerDisplay": "value",
+      "low": "100",
+      "high": "110"
+    },
+    {
+      "id": "q-neptune-winds",
+      "category": "Space",
+      "difficulty": "hard",
+      "unit": "mph",
+      "target": "1200",
+      "text": "About how fast, in mph, can Neptune's strongest winds blow?",
+      "reference": "The winds whip clouds of frozen methane around the planet.",
+      "explanation": "NASA reports winds exceeding 1,200 mph, frozen-methane clouds and the solar system's windiest planet. This is an approximate benchmark; individual examples can differ.",
+      "fact": "NASA calls Neptune the solar system's windiest world.",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/neptune/neptune-facts/",
+          "description": "winds exceeding 1,200 mph, frozen-methane clouds and the solar system's windiest planet. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value",
+      "low": "1200",
+      "high": "1400"
+    },
+    {
+      "id": "q-saturn-spin",
+      "category": "Space",
+      "difficulty": "medium",
+      "unit": "hours",
+      "target": "10.7",
+      "text": "About how many hours does Saturn take to spin around once?",
+      "reference": "NASA says it has the solar system's second-shortest day.",
+      "explanation": "NASA reports a rotation of 10.7 hours, the second-shortest planetary day, and density lower than water. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Saturn is less dense than water.",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/saturn/facts/",
+          "description": "a rotation of 10.7 hours, the second-shortest planetary day, and density lower than water. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value",
+      "low": "10",
+      "high": "11"
+    },
+    {
+      "id": "q-daily-saliva",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "unit": "liters",
+      "target": "1",
+      "text": "How many liters of saliva do most adults make in a day?",
+      "reference": "Saliva keeps food moist enough to swallow.",
+      "explanation": "Cleveland Clinic reports about 0.5–1.5 liters daily in most adults; saliva moistens food and production decreases at night.",
+      "fact": "Your salivary glands are less active at night.",
+      "sources": [
+        {
+          "url": "https://my.clevelandclinic.org/health/articles/saliva",
+          "description": "about 0.5–1.5 liters daily in most adults; saliva moistens food and production decreases at night. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Cleveland Clinic",
+      "answerDisplay": "range",
+      "low": "0.5",
+      "high": "1.5"
+    },
+    {
+      "id": "q-brain-weight",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "pounds",
+      "target": "3",
+      "text": "About how many pounds does an adult human brain weigh?",
+      "reference": "It fits inside your skull, rather than filling your whole head.",
+      "explanation": "Cleveland Clinic reports an average adult brain weight of about 3 pounds, its location within the skull, and its connection to the spinal cord. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Your brain and spinal cord form the central nervous system.",
+      "sources": [
+        {
+          "url": "https://my.clevelandclinic.org/health/articles/22638-brain",
+          "description": "an average adult brain weight of about 3 pounds, its location within the skull, and its connection to the spinal cord. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Cleveland Clinic",
+      "answerDisplay": "value",
+      "low": "2.6",
+      "high": "3.1"
+    },
+    {
+      "id": "q-small-intestine-length",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "22",
+      "text": "About how many feet long is an adult's small intestine?",
+      "reference": "It is coiled up beneath your stomach.",
+      "explanation": "Cleveland Clinic reports a small intestine about 22 feet long; location beneath the stomach, coiled structure and name referring to its narrower diameter. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Small refers to its width, rather than its length.",
+      "sources": [
+        {
+          "url": "https://my.clevelandclinic.org/health/body/22135-small-intestine",
+          "description": "a small intestine about 22 feet long; location beneath the stomach, coiled structure and name referring to its narrower diameter. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Cleveland Clinic",
+      "answerDisplay": "value",
+      "low": "20",
+      "high": "23"
+    },
+    {
+      "id": "q-nail-growth",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "unit": "millimeters",
+      "target": "3",
+      "text": "About how many millimeters do fingernails grow in a month?",
+      "reference": "They grow from living tissue at the base of the nail.",
+      "explanation": "Cleveland Clinic reports fingernail growth about 3 millimeters per month; growth from the matrix and a keratin nail plate. This is an approximate benchmark; individual examples can differ.",
+      "fact": "The visible nail plate is made of keratin.",
+      "sources": [
+        {
+          "url": "https://my.clevelandclinic.org/health/body/nail-anatomy",
+          "description": "fingernail growth about 3 millimeters per month; growth from the matrix and a keratin nail plate. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Cleveland Clinic",
+      "answerDisplay": "value",
+      "low": "2.5",
+      "high": "3.5"
+    },
+    {
+      "id": "q-enamel-mineral",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "unit": "percent",
+      "target": "96",
+      "text": "About what percent of tooth enamel is mineral?",
+      "reference": "Enamel is harder than bone.",
+      "explanation": "American Dental Association reports tooth enamel is 96 percent mineral and stronger than bone, the hardest body substance. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Enamel is the hardest substance in the human body.",
+      "sources": [
+        {
+          "url": "https://www.mouthhealthy.org/5-reasons-your-smile-is-stronger-than-you-think",
+          "description": "tooth enamel is 96 percent mineral and stronger than bone, the hardest body substance. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "American Dental Association",
+      "answerDisplay": "value",
+      "low": "95",
+      "high": "97"
+    },
+    {
+      "id": "q-model-t-price-1908",
+      "category": "History",
+      "difficulty": "medium",
+      "unit": "1908 dollars",
+      "target": "850",
+      "text": "How many dollars did Ford's Model T cost when introduced in 1908?",
+      "reference": "Ford wanted a car affordable to far more people.",
+      "explanation": "The Henry Ford reports an introductory 1908 price of $850, the goal of broad affordability, and dealer orders before production.",
+      "fact": "Dealers had orders before the factory had produced a single car.",
+      "sources": [
+        {
+          "url": "https://www.thehenryford.org/collections/explore/articles/fords-model-t",
+          "description": "an introductory 1908 price of $850, the goal of broad affordability, and dealer orders before production. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "The Henry Ford",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-bayeux-thread-colors",
+      "category": "History",
+      "difficulty": "medium",
+      "unit": "colors",
+      "target": "10",
+      "text": "How many colors of woolen thread form the Bayeux Tapestry?",
+      "reference": "Its pictures are stitched onto linen.",
+      "explanation": "Bayeux Museum reports ten hues of woolen thread on linen and a height of 50 centimeters.",
+      "fact": "The long embroidery is only about half a meter high.",
+      "sources": [
+        {
+          "url": "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/",
+          "description": "ten hues of woolen thread on linen and a height of 50 centimeters. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Bayeux Museum",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-terracotta-figures",
+      "category": "History",
+      "difficulty": "hard",
+      "unit": "warriors",
+      "target": "8000",
+      "text": "About how many warriors are in China's Terracotta Army?",
+      "reference": "These are clay figures, not tiny painted miniatures.",
+      "explanation": "Tokyo National Museum reports about 8,000 terracotta warriors; clay warrior figures and bronze chariots associated with the mausoleum. This is an estimated army total, not a count of figures already excavated. This is an approximate benchmark; individual examples can differ.",
+      "fact": "The figures were accompanied by bronze chariots.",
+      "sources": [
+        {
+          "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=1732&lang=en",
+          "description": "about 8,000 terracotta warriors; clay warrior figures and bronze chariots associated with the mausoleum. This is an estimated army total, not a count of figures already excavated. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Tokyo National Museum",
+      "answerDisplay": "value",
+      "low": "7500",
+      "high": "8500"
+    },
+    {
+      "id": "q-big-ben-weight",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "unit": "metric tons",
+      "target": "13.7",
+      "text": "About how many metric tons does Big Ben, the bell, weigh?",
+      "reference": "Its hammer alone weighs 200 kilograms.",
+      "explanation": "UK Parliament reports Big Ben weighs 13.7 tonnes, hammer 200 kg; distinction between Great Bell and Elizabeth Tower. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Big Ben is the Great Bell; the surrounding structure is Elizabeth Tower.",
+      "sources": [
+        {
+          "url": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/",
+          "description": "Big Ben weighs 13.7 tonnes, hammer 200 kg; distinction between Great Bell and Elizabeth Tower. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "UK Parliament",
+      "answerDisplay": "value",
+      "low": "13",
+      "high": "14"
+    },
+    {
+      "id": "q-golden-gate-wire",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "unit": "miles",
+      "target": "80000",
+      "text": "How many miles of wire are in the Golden Gate's two main cables?",
+      "reference": "Each main cable is made from thousands of smaller wires.",
+      "explanation": "Golden Gate Bridge District reports 80,000 miles of galvanized steel wire in both main cables, each consisting of many thousands of wires. This is an approximate benchmark; individual examples can differ.",
+      "fact": "The wires are galvanized steel.",
+      "sources": [
+        {
+          "url": "https://www.goldengate.org/exhibits/cross-section-of-a-main-cable/",
+          "description": "80,000 miles of galvanized steel wire in both main cables, each consisting of many thousands of wires. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Golden Gate Bridge District",
+      "answerDisplay": "value",
+      "low": "78000",
+      "high": "82000"
+    },
+    {
+      "id": "q-opera-roof-tiles",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "unit": "tiles",
+      "target": "1056006",
+      "text": "About how many tiles cover the Sydney Opera House's roof?",
+      "reference": "The sail-shaped roofs use small ceramic tiles.",
+      "explanation": "Sydney Opera House reports 1,056,006 roof tiles, small ceramic tiles developed by Höganäs in Sweden. This is an approximate benchmark; individual examples can differ.",
+      "fact": "The roof tiles were developed in Sweden.",
+      "sources": [
+        {
+          "url": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+          "description": "1,056,006 roof tiles, small ceramic tiles developed by Höganäs in Sweden. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Sydney Opera House",
+      "answerDisplay": "value",
+      "low": "1000000",
+      "high": "1100000"
+    },
+    {
+      "id": "q-liberty-crown-windows",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "unit": "windows",
+      "target": "25",
+      "text": "How many windows look out from the Statue of Liberty's crown?",
+      "reference": "They give visitors views across New York Harbor.",
+      "explanation": "National Park Service reports 25 crown windows, harbor views and access by a narrow staircase.",
+      "fact": "Visitors reach the crown by climbing a narrow staircase.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/stli/planyourvisit/visit-the-crown.htm",
+          "description": "25 crown windows, harbor views and access by a narrow staircase. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-louvre-build-years",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "unit": "years",
+      "target": "4",
+      "text": "How many years of work went into building the Louvre Pyramid?",
+      "reference": "Its glass entrance leads to an underground lobby.",
+      "explanation": "Musée du Louvre reports inauguration after four years of work, central underground lobby and two years of research for extra-clear glass.",
+      "fact": "Developing its exceptionally clear glass took two years of research.",
+      "sources": [
+        {
+          "url": "https://www.louvre.fr/en/explore/the-palace/a-pyramid-for-a-symbol",
+          "description": "inauguration after four years of work, central underground lobby and two years of research for extra-clear glass. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Musée du Louvre",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-nickel-weight",
+      "category": "Everyday Life",
+      "difficulty": "easy",
+      "unit": "grams",
+      "target": "5",
+      "text": "How many grams does a modern circulating U.S. nickel weigh?",
+      "reference": "The coin is a little under an inch across.",
+      "explanation": "U.S. Mint reports weight 5.00 grams, diameter 0.835 inches and composition 25% nickel with the balance copper.",
+      "fact": "A nickel contains more copper than nickel.",
+      "sources": [
+        {
+          "url": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/nickel",
+          "description": "weight 5.00 grams, diameter 0.835 inches and composition 25% nickel with the balance copper. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "U.S. Mint",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-usps-volume-2024",
+      "category": "Everyday Life",
+      "difficulty": "hard",
+      "unit": "billion pieces",
+      "target": "112.5",
+      "text": "How many billion mailpieces did USPS handle in fiscal 2024?",
+      "reference": "The total includes packages as well as ordinary letters.",
+      "explanation": "U.S. Postal Service reports approximately 112.5 billion pieces of mail and packages in fiscal year 2024. This is an approximate benchmark; individual examples can differ.",
+      "fact": "This is a full fiscal-year total, not the holiday season alone.",
+      "sources": [
+        {
+          "url": "https://news.usps.com/2024/12/27/usps-releases-yearly-report-to-congress/",
+          "description": "approximately 112.5 billion pieces of mail and packages in fiscal year 2024. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "U.S. Postal Service",
+      "answerDisplay": "value",
+      "low": "110",
+      "high": "115"
+    },
+    {
+      "id": "q-watermelon-water",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "percent",
+      "target": "92",
+      "text": "About what percent of a watermelon's weight is water?",
+      "reference": "Think of how juicy a freshly cut slice is.",
+      "explanation": "National Watermelon Promotion Board reports watermelon is 92% water by weight and belongs to the cucumber plant family. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Watermelon belongs to the same plant family as cucumbers.",
+      "sources": [
+        {
+          "url": "https://www.watermelon.org/watermelon-101/facts-faqs/",
+          "description": "watermelon is 92% water by weight and belongs to the cucumber plant family. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Watermelon Promotion Board",
+      "answerDisplay": "value",
+      "low": "90",
+      "high": "94"
+    },
+    {
+      "id": "q-coffee-cherry-beans",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "beans",
+      "target": "2",
+      "text": "How many coffee beans are usually inside one coffee cherry?",
+      "reference": "The beans are the seeds, hidden inside sweet fruit pulp.",
+      "explanation": "Alimentarium reports a coffee cherry consists of pulp and two beans wrapped in a film and husk; cherries grow on coffee shrubs.",
+      "fact": "Coffee cherries grow on shrubs.",
+      "sources": [
+        {
+          "url": "https://www.alimentarium.org/en/fact-sheet/coffee-cherries",
+          "description": "a coffee cherry consists of pulp and two beans wrapped in a film and husk; cherries grow on coffee shrubs. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Alimentarium",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-original-ipod-songs",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "songs",
+      "target": "1000",
+      "text": "Up to how many songs did Apple advertise for the first iPod?",
+      "reference": "It carried music on a hard drive, rather than streamed it.",
+      "explanation": "Apple reports up to 1,000 CD-quality songs on the original 2001 hard-drive iPod. This was an advertised capacity, dependent on encoding.",
+      "fact": "Apple launched the original iPod in 2001.",
+      "sources": [
+        {
+          "url": "https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/",
+          "description": "up to 1,000 CD-quality songs on the original 2001 hard-drive iPod. This was an advertised capacity, dependent on encoding. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Apple",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-connect-four-checkers",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "checkers",
+      "target": "42",
+      "text": "How many checkers come in a standard Connect 4 game?",
+      "reference": "Two players drop checkers into an upright grid.",
+      "explanation": "Hasbro reports 42 checkers plus an upright grid and checker-catcher base in the standard game.",
+      "fact": "The grid catches the checkers for the next game.",
+      "sources": [
+        {
+          "url": "https://instructions.hasbro.com/en-us/instruction/connect-4-game-instructions",
+          "description": "42 checkers plus an upright grid and checker-catcher base in the standard game. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Hasbro",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-scrabble-tiles",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "tiles",
+      "target": "100",
+      "text": "How many tiles come in a classic English-language Scrabble set?",
+      "reference": "The letter tiles are drawn from a bag.",
+      "explanation": "Hasbro reports 100 wooden letter tiles, a letter bag and wooden tile racks in its classic English-language set.",
+      "fact": "Players keep their tiles on small racks.",
+      "sources": [
+        {
+          "url": "https://instructions.hasbro.com/en-us/instruction/scrabble-board-game",
+          "description": "100 wooden letter tiles, a letter bag and wooden tile racks in its classic English-language set. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Hasbro",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-tennis-net-center",
+      "category": "Sports",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "3",
+      "text": "How many feet high is a tennis net at its center?",
+      "reference": "The middle dips lower than the net posts.",
+      "explanation": "International Tennis Federation reports net height 3 feet at center and 3.5 feet at the posts.",
+      "fact": "The posts hold the net half a foot higher than its center.",
+      "sources": [
+        {
+          "url": "https://www.itftennis.com/en/about-us/organisation/tennis-glossary/",
+          "description": "net height 3 feet at center and 3.5 feet at the posts. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "International Tennis Federation",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-hurdles-count",
+      "category": "Sports",
+      "difficulty": "easy",
+      "unit": "hurdles",
+      "target": "10",
+      "text": "How many hurdles must a runner clear in the men's 110 m hurdles?",
+      "reference": "The hurdles are spaced evenly along most of the race.",
+      "explanation": "World Athletics reports 10 hurdles in the men's 110 m race, spaced 9.14 meters (30 feet) apart.",
+      "fact": "The gaps between successive hurdles are 30 feet.",
+      "sources": [
+        {
+          "url": "https://worldathletics.org/disciplines/hurdles/110-metres-hurdles",
+          "description": "10 hurdles in the men's 110 m race, spaced 9.14 meters (30 feet) apart. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "World Athletics",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-grand-canyon-length",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "miles",
+      "target": "277",
+      "text": "How many river miles long is the Grand Canyon?",
+      "reference": "Measure along the Colorado River, not straight across the rim.",
+      "explanation": "National Park Service reports 277 river miles from Lees Ferry to the Grand Wash Cliffs.",
+      "fact": "The standard endpoints are Lees Ferry and the Grand Wash Cliffs.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/grca/faqs.htm",
+          "description": "277 river miles from Lees Ferry to the Grand Wash Cliffs. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-yellowstone-geysers",
+      "category": "Nature",
+      "difficulty": "hard",
+      "unit": "geysers",
+      "target": "500",
+      "text": "Roughly how many active geysers are in Yellowstone?",
+      "reference": "Count geysers, rather than all hot springs and steam vents.",
+      "explanation": "National Park Service reports more than 500 active geysers, more than half the world's total; geysers are distinct from other hydrothermal features. This is an approximate benchmark; individual examples can differ.",
+      "fact": "The park contains more than half of the world's geysers.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+          "description": "more than 500 active geysers, more than half the world's total; geysers are distinct from other hydrothermal features. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value",
+      "low": "500",
+      "high": "700"
+    },
+    {
+      "id": "q-redwood-lifespan",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "years",
+      "target": "2000",
+      "text": "About how many years can a coast redwood live?",
+      "reference": "The oldest trees were growing long before modern California.",
+      "explanation": "National Park Service reports coast redwoods living up to about 2,000 years; giant sequoias larger by volume and coast redwoods taller. This is an approximate benchmark; individual examples can differ.",
+      "fact": "Giant sequoias are bulkier, but coast redwoods grow taller.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/redw/faqs.htm",
+          "description": "coast redwoods living up to about 2,000 years; giant sequoias larger by volume and coast redwoods taller. Reference and follow-up facts are also drawn from this page."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value",
+      "low": "1900",
+      "high": "2100"
+    },
+    {
+      "id": "q-paper-plane-distance-2025",
+      "text": "How many feet did the record paper airplane fly in December 2025?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "323",
+      "reference": "An NBA basketball court is 94 feet long.",
+      "explanation": "Guinness records a 98.43-meter throw in Shanghai on December 28, 2025: 322 feet 11 inches, or about 323 feet. This is the record achieved on that date, not a claim that records never change.",
+      "fact": "That is longer than three NBA courts placed end to end.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/farthest-flight-by-a-paper-aircraft",
+          "description": "Guinness: 98.43 meters (322 feet 11 inches), achieved in Shanghai on December 28, 2025."
+        },
+        {
+          "url": "https://jr.nba.com/interactive-court/",
+          "description": "Jr. NBA court diagram: an NBA court is 94 feet long (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "320",
+      "high": "325"
+    },
+    {
+      "id": "q-friends-original-episodes",
+      "text": "How many original episodes of Friends were made?",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "episodes",
+      "target": "236",
+      "reference": "Friends ran for 10 seasons.",
+      "explanation": "Warner Bros. lists 236 original episodes across ten seasons. Some streaming libraries combine multipart broadcasts into fewer entries; we also give full accuracy for 234 to 236. The later unscripted cast reunion is separate.",
+      "fact": "The cast filmed at the famous opening-credits fountain only twice.",
+      "sources": [
+        {
+          "url": "https://press.wbd.com/us/media-release/one-where-they-got-back-together",
+          "description": "WarnerMedia announcement: all 236 original episodes, a ten-season run, and a separate unscripted cast reunion."
+        },
+        {
+          "url": "https://www.hulu.com/series/friends-5448d350-f8c7-4951-a4c1-1a580e738753",
+          "description": "Hulu lists ten seasons and 234 library entries; this is why the question specifies original episodes."
+        },
+        {
+          "url": "https://www.wbstudiotour.com/news/see-the-real-friends-fountain/",
+          "description": "Warner Bros. Studio Tour says the cast shot at the opening-credits fountain only twice."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Warner Bros.",
+      "answerDisplay": "value",
+      "low": "234",
+      "high": "236"
+    },
+    {
+      "id": "q-harry-potter-film-hours",
+      "text": "About how many hours do the eight original Harry Potter films total?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "hours",
+      "target": "19.65",
+      "reference": "Deathly Hallows Part 2 alone runs just over two hours.",
+      "explanation": "Warner Home Video's eight-film collection is listed at 1,179 minutes, or 19 hours 39 minutes, including credits. We accept 19 to 21 hours for this approximate original-film marathon; extended editions, extras and spin-offs are excluded.",
+      "fact": "The floating candles were first attempted with real flames suspended on wires, before the team turned to CGI.",
+      "sources": [
+        {
+          "url": "https://www.target.com/p/-/A-13810603",
+          "description": "Warner Home Video eight-film collection at Target: total runtime 1,179 minutes."
+        },
+        {
+          "url": "https://www.bbfc.co.uk/release/harry-potter-and-the-deathly-hallows-part-2-q29sbgvjdglvbjpwwc00njc5ntm",
+          "description": "BBFC: 2011 2D cinema version of Deathly Hallows Part 2 runs 130 minutes 16 seconds."
+        },
+        {
+          "url": "https://www.harrypotter.com/discover/films",
+          "description": "Official Harry Potter film list distinguishes the eight Harry Potter films from Fantastic Beasts."
+        },
+        {
+          "url": "https://www.wbstudiotour.co.uk/the-experience/explore-the-tour/sets/the-great-hall/",
+          "description": "Studio Tour: designers first tried candle-shaped tubes containing spirit oil suspended by wires, before using CGI."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Warner Home Video / Target",
+      "answerDisplay": "value",
+      "low": "19",
+      "high": "21"
+    },
+    {
+      "id": "q-sulley-fur-hairs",
+      "text": "About how many million hairs cover Sulley in Monsters, Inc.?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "million hairs",
+      "target": "2.320413",
+      "reference": "A human scalp has around 100,000 hairs.",
+      "explanation": "Disney's D23 says the animators gave Sulley 2,320,413 individual hairs: about 2.32 million. This describes the computer-generated character's fur, not a real animal. We accept 2.2 to 2.5 million.",
+      "fact": "The animation team studied imitation llama and gorilla fur.",
+      "sources": [
+        {
+          "url": "https://d23.com/this-day/monsters-inc-premieres/",
+          "description": "Disney D23: Sulley had 2,320,413 individual hairs; animators studied imitation llama and gorilla fur."
+        },
+        {
+          "url": "https://medlineplus.gov/ency/article/003246.htm",
+          "description": "MedlinePlus: the average scalp contains about 100,000 hairs (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Disney D23",
+      "answerDisplay": "value",
+      "low": "2.2",
+      "high": "2.5"
+    },
+    {
+      "id": "q-rapunzel-hair-length",
+      "text": "How many feet long is Rapunzel’s hair in Tangled?",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "70",
+      "reference": "A basketball hoop is 10 feet off the floor.",
+      "explanation": "Disney describes Rapunzel's magical golden hair in Tangled as 70 feet long. This is the film's stated character detail, not a measurement of a real person's hair.",
+      "fact": "Animators gave Rapunzel more than 100,000 strands of hair to bring to life.",
+      "sources": [
+        {
+          "url": "https://www.disneyanimation.com/films/tangled/",
+          "description": "Walt Disney Animation Studios describes Rapunzel as having 70 feet of magical golden hair."
+        },
+        {
+          "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/",
+          "description": "NBA Rule 1: the upper edge of the basket ring is 10 feet above the floor (reference)."
+        },
+        {
+          "url": "https://chipandco.com/a-chat-with-tangled-directors-byron-howard-and-nathan-greno-part-2-22666/",
+          "description": "First-hand interview: director Byron Howard says Rapunzel’s hair has over 100,000 strands."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Walt Disney Animation Studios",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-sesame-street-countries-2019",
+      "text": "By 2019, Sesame Street reached children in about how many countries?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "countries",
+      "target": "150",
+      "reference": "The United Nations has 193 member countries.",
+      "explanation": "Sesame Workshop's 50th-anniversary announcement in 2019 said the program reached children in 150 countries. The date matters: this is that reported reach, not a current count of countries or local productions.",
+      "fact": "By its 50th anniversary, Sesame Street reached children in more than 70 languages.",
+      "sources": [
+        {
+          "url": "https://sesameworkshop.org/about-us/press-room/sesame-street-celebrates-50-years-and-counting/",
+          "description": "Sesame Workshop 2019 anniversary announcement: 150 countries and more than 70 languages. Fun fact: Sesame Workshop’s 50th-anniversary release: over 70 languages and 150 countries."
+        },
+        {
+          "url": "https://www.un.org/en/about-us",
+          "description": "United Nations: 193 member states (reference; not a claim that this is the only definition of a country)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Sesame Workshop",
+      "answerDisplay": "value",
+      "low": "145",
+      "high": "155"
+    },
+    {
+      "id": "q-oscars-red-carpet-2024",
+      "text": "How many feet long was the 2024 Oscars red carpet?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "700",
+      "reference": "An NBA basketball court is 94 feet long.",
+      "explanation": "Associate producer Joe Lewis told ABC that the 2024 Oscars used 700 linear feet of carpet. Other years can differ, so this question names 2024. We accept 680 to 720 feet.",
+      "fact": "The Oscars carpet was champagne-colored in 2023, then returned to red in 2024.",
+      "sources": [
+        {
+          "url": "https://abc13.com/post/oscars-2024-academy-awards-red-carpet-joe-lewis/14504657/",
+          "description": "ABC interview with Oscars associate producer Joe Lewis: 700 linear feet of carpet for the 2024 ceremony. Fun fact: ABC’s interview with the carpet producer describes the red carpet returning after the previous year’s champagne-colored carpet."
+        },
+        {
+          "url": "https://jr.nba.com/interactive-court/",
+          "description": "Jr. NBA court diagram: an NBA court is 94 feet long (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Oscars producer Joe Lewis / ABC",
+      "answerDisplay": "value",
+      "low": "680",
+      "high": "720"
+    },
+    {
+      "id": "q-eras-tour-total-attendance",
+      "text": "What was Taylor Swift’s Eras Tour total attendance, in millions?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "million visits",
+      "target": "10.168008",
+      "reference": "The Eras Tour ran for 149 shows.",
+      "explanation": "Guinness records 10,168,008 total attendances across the tour's 149 performances, about 10.17 million. These are admissions, not a count of different people: someone attending twice contributes twice. We accept 10 to 10.4 million.",
+      "fact": "A seismologist recorded shaking from Taylor’s Seattle concerts and dubbed it a “Swift Quake”.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/775987-highest-attendance-for-a-music-tour-by-a-female-artist",
+          "description": "Guinness: total attendance 10,168,008 across 149 performances in 21 countries, March 2023 to December 2024."
+        },
+        {
+          "url": "https://news.wwu.edu/wwu-seismologist-captures-swift-quake-story-goes-global",
+          "description": "WWU seismologist Jackie Caplan-Auerbach recorded concert-related signals near Lumen Field during the Seattle Eras Tour shows."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "10",
+      "high": "10.4"
+    },
+    {
+      "id": "q-cinderella-castle-height",
+      "text": "How many feet tall is Cinderella Castle at Disney World?",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "189",
+      "reference": "A basketball hoop is 10 feet off the floor.",
+      "explanation": "Walt Disney World lists Cinderella Castle in Florida's Magic Kingdom at 189 feet. Naming Disney World avoids confusing it with castles at other Disney parks.",
+      "fact": "The castle’s storybook mosaics include pieces made with real gold and silver.",
+      "sources": [
+        {
+          "url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/cinderella-castle/",
+          "description": "Walt Disney World: Cinderella Castle is 189 feet tall and has glass mosaics depicting the story."
+        },
+        {
+          "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/",
+          "description": "NBA Rule 1: the upper edge of the basket ring is 10 feet above the floor (reference)."
+        },
+        {
+          "url": "https://plandisney.disney.go.com/question/able-walk-cinderellas-castle-without-having-dinning-328904/",
+          "description": "Disney-hosted planDisney describes mosaic pieces made with 14-karat gold and silver."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Walt Disney World",
+      "answerDisplay": "value",
+      "low": "185",
+      "high": "195"
+    },
+    {
+      "id": "q-coke-sugar-teaspoons",
+      "text": "About how many teaspoons of sugar are in a U.S. 12-ounce Coke?",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "teaspoons",
+      "target": "9.75",
+      "reference": "A teaspoon of sugar weighs about 4 grams.",
+      "explanation": "Coca-Cola lists 39 grams of sugar in a U.S. 12-fluid-ounce can. Using the American Heart Association's approximate 4 grams per teaspoon gives 9.75 teaspoons, roughly ten. We accept 9 to 10.5; spoon measures are approximate.",
+      "fact": "Astronauts tested Coca-Cola in space using a specially designed can in 1985.",
+      "sources": [
+        {
+          "url": "https://www.coca-cola.com/us/en/about-us/faq/how-much-sugar-is-in-coca-cola",
+          "description": "Coca-Cola U.S. FAQ: 39 grams of sugar in a 12-ounce can."
+        },
+        {
+          "url": "https://www.heart.org/en/healthy-living/healthy-eating/healthy-food-facts",
+          "description": "American Heart Association: a teaspoon of sugar is about 4 grams (reference and conversion)."
+        },
+        {
+          "url": "https://www.si.edu/object/nasm_A19850814000",
+          "description": "Smithsonian’s STS 51-F Coca-Cola can record describes the 1985 carbonated-drink dispensing experiment."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Coca-Cola / American Heart Association",
+      "answerDisplay": "value",
+      "low": "9",
+      "high": "10.5"
+    },
+    {
+      "id": "q-dairy-cow-daily-milk",
+      "text": "How many gallons of milk does an average U.S. dairy cow make daily?",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "U.S. gallons",
+      "target": "6.5",
+      "reference": "A large-breed calf’s milk ration can be 1¼–1½ gallons daily.",
+      "explanation": "American Dairy Association North East gives an average U.S. dairy cow's daily production as 6 to 7 gallons. It varies with breed, feed, health and stage of lactation. This is a published typical range, not a promise about every cow.",
+      "fact": "A cow has one stomach with four compartments for processing its food.",
+      "sources": [
+        {
+          "url": "https://americandairy.com/dairy-farms/dairy-facts/",
+          "description": "American Dairy Association North East: an average U.S. dairy cow produces 6 to 7 gallons of milk daily; output varies."
+        },
+        {
+          "url": "https://extension.psu.edu/whole-milk-considerations",
+          "description": "Penn State Extension discusses 5–6 U.S. quarts of whole milk daily for large-breed calves, equivalent to 1.25–1.5 gallons (reference)."
+        },
+        {
+          "url": "https://extension.msstate.edu/sites/default/files/publications/P2503_web.pdf",
+          "description": "Mississippi State Extension: cattle are true ruminants with one stomach containing four compartments."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "American Dairy Association North East",
+      "answerDisplay": "range",
+      "low": "6",
+      "high": "7"
+    },
+    {
+      "id": "q-record-ice-cream-scoop-weight",
+      "text": "How many pounds did a six-foot-wide record ice cream scoop weigh?",
+      "category": "Food",
+      "difficulty": "hard",
+      "unit": "pounds",
+      "target": "3010",
+      "reference": "A U.S. gallon of ice cream must weigh at least 4½ pounds.",
+      "explanation": "Guinness records Kemps' 2014 scoop at 3,010 pounds. It was 6 feet 2 inches wide and 5 feet 6 inches tall, so 'six-foot-wide' is a rounded scale clue. We accept 2,900 to 3,100 pounds. The question asks about that scoop, not an unspecified serving.",
+      "fact": "Five snow sculptors helped shape the giant scoop from hundreds of ice-cream containers.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/largest-scoop-of-ice-cream",
+          "description": "Guinness: Kemps strawberry scoop weighed 3,010 pounds; width 6 feet 2 inches, height 5 feet 6 inches; June 2014; free festival servings."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/xhtml/CFR-2025-title21-vol2-part135.html",
+          "description": "FDA 21 CFR 135.110: ice cream weighs at least 4.5 pounds per U.S. gallon (reference)."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2014/7/grab-a-spoon-largest-ice-cream-scoop-record-broken-58853",
+          "description": "Guinness describes five nationally ranked snow sculptors assembling the record scoop from 733 containers."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "2900",
+      "high": "3100"
+    },
+    {
+      "id": "q-corn-ear-kernels",
+      "text": "About how many kernels are on a typical ear of corn?",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "kernels",
+      "target": "800",
+      "reference": "Corn kernels often grow in 16–18 rows around the cob.",
+      "explanation": "Iowa Corn gives about 800 kernels on a typical ear in its corn-production facts. Ear size and variety vary; this is a field-corn benchmark, not a fixed count for every sweetcorn cob. Our 500–900 scoring tolerance is editorial, not a source-reported range.",
+      "fact": "Corn usually grows an even number of rows of kernels.",
+      "sources": [
+        {
+          "url": "https://www.iowacorn.org/corn-facts-faq/",
+          "description": "Iowa Corn: a typical ear has about 800 kernels; agricultural corn-production context."
+        },
+        {
+          "url": "https://www.agry.purdue.edu/ext/corn/pubs/corn-06.htm",
+          "description": "Purdue Extension: harvested ears typically have 16–18 kernel rows (reference)."
+        },
+        {
+          "url": "https://extension.umn.edu/agriculture/crop-production/corn/pre-harvest-considerations-for-corn",
+          "description": "University of Minnesota’s corn yield instructions note that rows per ear are an even number."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Iowa Corn",
+      "answerDisplay": "value",
+      "low": "500",
+      "high": "900"
+    },
+    {
+      "id": "q-apples-gallon-cider",
+      "text": "About how many apples make one U.S. gallon of fresh cider?",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "apples",
+      "target": "36",
+      "reference": "A U.S. gallon fills 16 measuring cups.",
+      "explanation": "UMass Extension gives approximately 36 apples for a gallon of cider. Apple size and juice yield vary, so we use 30–40 as an editorial scoring tolerance around that benchmark, not as a published biological range.",
+      "fact": "Orchards copy favorite apple varieties by grafting branches, because seeds don’t reliably grow the same apples.",
+      "sources": [
+        {
+          "url": "https://www.umass.edu/agriculture-food-environment/nutrition/publications-resources/harvest-of-month/apples",
+          "description": "UMass Extension apple facts: approximately 36 apples are needed to make a gallon of cider."
+        },
+        {
+          "url": "https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies",
+          "description": "NIST household measure equivalencies: one U.S. gallon equals 16 cups (reference)."
+        },
+        {
+          "url": "https://www.fda.gov/media/144940/download",
+          "description": "FDA Science and Our Food Supply explains that apple seeds do not reproduce the same variety; growers graft buds or cuttings to preserve it."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "UMass Extension",
+      "answerDisplay": "value",
+      "low": "30",
+      "high": "40"
+    },
+    {
+      "id": "q-giraffe-tongue-length",
+      "text": "About how many inches long is a giraffe’s tongue?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "inches",
+      "target": "18",
+      "reference": "A U.S. dollar bill is just over 6 inches long.",
+      "explanation": "San Diego Zoo describes the giraffe's tongue as 18 inches long. Individuals vary; we accept 16 to 20 inches around this published benchmark. This is tongue length, not the animal's neck length.",
+      "fact": "Giraffes have thick, sticky saliva that coats thorns they might swallow.",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/giraffe",
+          "description": "San Diego Zoo: an 18-inch tongue and prehensile lips help giraffes feed around thorns. Fun fact: San Diego Zoo: giraffes’ thick, sticky saliva coats thorns they may swallow."
+        },
+        {
+          "url": "https://www.bep.gov/media/1081/download?inline=",
+          "description": "Bureau of Engraving and Printing currency facts: a U.S. note is 6.14 inches long (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo",
+      "answerDisplay": "value",
+      "low": "16",
+      "high": "20"
+    },
+    {
+      "id": "q-kangaroo-leap-distance",
+      "text": "About how many feet can a kangaroo cover in one long leap?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "30",
+      "reference": "A basketball hoop is 10 feet off the floor.",
+      "explanation": "National Geographic Kids describes kangaroo leaps reaching about 30 feet. This is a long leap, not the distance of every normal hop. We accept 28 to 32 feet around that rounded benchmark.",
+      "fact": "A kangaroo uses its muscular tail like a fifth leg when it walks slowly.",
+      "sources": [
+        {
+          "url": "https://kids.nationalgeographic.com/animals/mammals/facts/kangaroo",
+          "description": "National Geographic Kids: kangaroos can leap 30 feet; groups are called mobs."
+        },
+        {
+          "url": "https://biology.indiana.edu/documents/outreach/lessons/You_Jump_I_Jump_Compare_Movement.pdf",
+          "description": "Indiana University outreach movement-comparison chart lists a kangaroo jump of 30 feet."
+        },
+        {
+          "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/",
+          "description": "NBA Rule 1: the upper edge of the basket ring is 10 feet above the floor (reference)."
+        },
+        {
+          "url": "https://www.unsw.edu.au/newsroom/news/2014/07/kangaroos-use-tail-as-fifth-leg",
+          "description": "Research co-authors at UNSW describe force measurements showing the tail propels and powers slow kangaroo walking like a fifth leg."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Geographic / Indiana University",
+      "answerDisplay": "value",
+      "low": "28",
+      "high": "32"
+    },
+    {
+      "id": "q-lion-roar-distance",
+      "text": "About how many miles can a lion’s roar carry?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "miles",
+      "target": "5",
+      "reference": "A brisk hour-long walk covers about 3 miles.",
+      "explanation": "Smithsonian's National Zoo says a lion's roar can be heard up to 5 miles away. Conditions affect sound travel, so this is a reported reach, not a guaranteed distance for every roar.",
+      "fact": "Lion cubs start life with spotty coats.",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/lion",
+          "description": "Smithsonian National Zoo: both male and female lions roar; roars may be heard up to five miles away."
+        },
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
+          "description": "NHS: a brisk walking pace is about 3 mph; one hour therefore covers about 3 miles (reference)."
+        },
+        {
+          "url": "https://animals.sandiegozoo.org/animals/lion",
+          "description": "San Diego Zoo describes newborn cubs with dark rosette-shaped spots, or sometimes stripes."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Smithsonian's National Zoo",
+      "answerDisplay": "value",
+      "low": "4.5",
+      "high": "5.5"
+    },
+    {
+      "id": "q-oldest-tortoise-age-2025",
+      "text": "In 2025, about how old was the oldest living tortoise?",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "years",
+      "target": "193",
+      "reference": "Giant tortoises can live for more than 100 years.",
+      "explanation": "Guinness estimates Jonathan's birth at around 1832, making him about 193 in 2025. His birth was not recorded; the estimate uses evidence that he was already fully grown when he arrived on Saint Helena. We accept 190–200 as an editorial tolerance, not an exact birth-age claim.",
+      "fact": "Jonathan celebrated his 190th birthday with a cake made from salad.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/781745-oldest-tortoise",
+          "description": "Guinness: Jonathan’s estimated birth circa 1832, arrival fully grown in 1882 and photographic age evidence; 193 in 2025 is derived, not a certified birth date."
+        },
+        {
+          "url": "https://animals.sandiegozoo.org/animals/galapagos-giant-tortoise",
+          "description": "San Diego Zoo: many giant tortoises have lived for well over 100 years (reference)."
+        },
+        {
+          "url": "https://www.ideastream.org/npr-news/2022-12-07/jonathan-the-worlds-oldest-tortoise-marks-his-190th-with-fanfare-and-salad-cake",
+          "description": "NPR’s December 2022 report describes Jonathan’s birthday celebration and tortoise-friendly salad cake."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "190",
+      "high": "200"
+    },
+    {
+      "id": "q-emperor-penguin-typical-dive",
+      "text": "How many minutes does a typical emperor penguin’s dive last?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "minutes",
+      "target": "4.5",
+      "reference": "For comparison, a person might hold a breath for 90 seconds.",
+      "explanation": "The Australian Antarctic Program reports typical emperor penguin dives of 3 to 6 minutes. This question deliberately asks about a typical dive, not an exceptional endurance record.",
+      "fact": "The father keeps the egg warm on his feet through the Antarctic winter.",
+      "sources": [
+        {
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/how-deep-can-they-dive/",
+          "description": "Australian Antarctic Program: typical dive duration 3–6 minutes; time-depth recording devices used to study diving."
+        },
+        {
+          "url": "https://health.osu.edu/health/general-health/what-happens-when-you-hold-your-breath",
+          "description": "Ohio State medical explanation uses a possible 90-second human breath hold for comparison; not a universal average or an instruction to try it."
+        },
+        {
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/",
+          "description": "Australian Antarctic Program: the female transfers the egg to the male’s feet, covered by a skin fold, while she leaves to forage over winter."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Australian Antarctic Program",
+      "answerDisplay": "range",
+      "low": "3",
+      "high": "6"
+    },
+    {
+      "id": "q-house-cat-sleep",
+      "text": "How many hours a day do house cats usually sleep?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "hours",
+      "target": "15",
+      "reference": "Adult sleep guidelines usually recommend 7–9 hours.",
+      "explanation": "Cats Protection says cats usually sleep for 12 to 18 hours a day. Age, health and activity can change this; the published range describes typical sleeping, not a fixed requirement for every cat.",
+      "fact": "Cats have a third eyelid—a pale membrane tucked into the inner corner of each eye.",
+      "sources": [
+        {
+          "url": "https://www.cats.org.uk/help-and-advice/cat-behaviour/cats-and-sleep",
+          "description": "Cats Protection: cats usually sleep 12–18 hours daily and often choose warm places, including laundry and radiators."
+        },
+        {
+          "url": "https://www.nhlbi.nih.gov/health/sleep/how-much-sleep",
+          "description": "U.S. National Heart, Lung, and Blood Institute: adults should generally get 7–9 hours of sleep (reference recommendation, not observed average)."
+        },
+        {
+          "url": "https://www.cats.org.uk/cats-blog/why-do-cats-slow-blink",
+          "description": "Cats Protection describes the third eyelid as a thin, pale membrane at the inner corner of the eye."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Cats Protection",
+      "answerDisplay": "range",
+      "low": "12",
+      "high": "18"
+    },
+    {
+      "id": "q-tallest-dog-shoulder-height",
+      "text": "How many inches tall was the tallest dog ever, at the shoulder?",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "inches",
+      "target": "44",
+      "reference": "A tennis net is 36 inches high at its center.",
+      "explanation": "Guinness measured Zeus, a Great Dane, at 44 inches from foot to withers in 2011. Withers means the shoulder area: this does not measure the head or the dog standing on its hind legs.",
+      "fact": "Zeus was tall enough to drink straight from a kitchen faucet.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2014/9/zeus-the-worlds-tallest-dog-passes-away-at-the-age-of-5-60340",
+          "description": "Guinness: Zeus measured 111.8 cm (44 inches) from foot to withers; Otsego, Michigan."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/tallest-dog-%28ever%29",
+          "description": "Guinness record listing: Zeus measured 1.118 m (44 inches) on October 4, 2011."
+        },
+        {
+          "url": "https://www.itftennis.com/en/about-us/organisation/tennis-glossary/",
+          "description": "International Tennis Federation: the net is 3 feet high at the center, equivalent to 36 inches (reference)."
+        },
+        {
+          "url": "https://www.nhregister.com/news/article/Zeus-3-year-old-Great-Dane-from-Michigan-is-11470901.php",
+          "description": "Associated Press report includes a Guinness-supplied photograph of Zeus drinking from a kitchen faucet."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "43",
+      "high": "45"
+    },
+    {
+      "id": "q-oldest-pet-goldfish",
+      "text": "About how many years did the oldest recorded pet goldfish live?",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "years",
+      "target": "43",
+      "reference": "Goldfish commonly live for 10–15 years.",
+      "explanation": "Guinness credits Tish with 43 years after he was won at a fairground in 1956. His exact hatching date was not known, so this is the documented pet lifespan rather than a birth-certificate age.",
+      "fact": "He was a fairground prize that stayed with the family for decades.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/70745-oldest-goldfish-ever",
+          "description": "Guinness: Tish lived for 43 years after being won at a fairground in 1956."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2023/8/oldest-goldfish-ever-lived-so-long-his-scales-turned-silver-756781",
+          "description": "Guinness history of Tish: 43-year lifespan; typical goldfish lifespan described as 10–15 years (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "42",
+      "high": "44"
+    },
+    {
+      "id": "q-adult-male-lung-capacity",
+      "text": "About how many liters can a healthy adult man’s lungs hold?",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "liters",
+      "target": "6",
+      "reference": "A large soda bottle commonly holds 2 liters.",
+      "explanation": "The American Lung Association gives about 6 liters for the average adult male's total lung capacity. Body size, age and health matter. We accept 5–7 liters as an editorial tolerance; this is a full-lung capacity, not the volume of each ordinary breath.",
+      "fact": "Your left lung is smaller than your right lung to leave room for your heart.",
+      "sources": [
+        {
+          "url": "https://www.lung.org/blog/how-your-lungs-work",
+          "description": "American Lung Association: average adult male lung capacity about 6 liters, compared with three large soda bottles; ordinary breaths use only part of capacity. Fun fact: American Lung Association: the left lung is smaller and has a notch to make room for the heart."
+        },
+        {
+          "url": "https://www.lung.org/lung-health-diseases/how-lungs-work/lung-capacity-and-aging",
+          "description": "American Lung Association: total lung capacity and its variation with age and health."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "American Lung Association",
+      "answerDisplay": "value",
+      "low": "5",
+      "high": "7"
+    },
+    {
+      "id": "q-bic-pen-line-distance",
+      "text": "About how many miles of line can BIC’s classic clear-barrel pen draw?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "miles",
+      "target": "1.864",
+      "reference": "A brisk 20-minute walk covers about a mile.",
+      "explanation": "BIC advertises up to 3 kilometers of writing for its classic Cristal ballpoint: about 1.86 miles. This is the maker's advertised maximum, not a guarantee for every pen, surface or writing style. We accept 1.8–2 miles.",
+      "fact": "The BIC Cristal is part of the Museum of Modern Art’s design collection in New York.",
+      "sources": [
+        {
+          "url": "https://eu.bic.com/en-gb/stationery/cristal-anniversary",
+          "description": "BIC Cristal anniversary page: writes up to 3 kilometers."
+        },
+        {
+          "url": "https://mediabic.bic.com/image/upload/v1758021347/Press_kit_BIC_Cristal_75_ans_EN_6d77fc7443.pdf",
+          "description": "BIC 75th-anniversary press kit: up to 3 km of writing and the transparent barrel."
+        },
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
+          "description": "NHS: a brisk walking pace is about 3 mph; one hour therefore covers about 3 miles (reference)."
+        },
+        {
+          "url": "https://www.moma.org/collection/works/82141",
+          "description": "MoMA collection record identifies the BIC Cristal ballpoint pen, designed in 1950, as a collection object."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "BIC",
+      "answerDisplay": "value",
+      "low": "1.8",
+      "high": "2"
+    },
+    {
+      "id": "q-energy-star-dishwasher-water-2025",
+      "text": "In 2025, what was a full-size ENERGY STAR dishwasher’s gallons/load limit?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "U.S. gallons",
+      "target": "3.2",
+      "reference": "A kitchen faucet can use 2.2 gallons of water per minute.",
+      "explanation": "ENERGY STAR's 2025 criteria cap a standard-size dishwasher at 3.2 U.S. gallons per cycle. This is the program's per-load ceiling, not the average of all dishwashers; compact machines have a different limit.",
+      "fact": "ENERGY STAR recommends skipping the pre-rinse: scrape food off, then load the dishwasher.",
+      "sources": [
+        {
+          "url": "https://www.energystar.gov/sites/default/files/2024-09/Dishwasher%20ENERGY%20STAR%20Most%20Efficient%202025%20Criteria.pdf",
+          "description": "ENERGY STAR Most Efficient 2025 dishwasher criteria: standard-size machines must also meet the ENERGY STAR specification’s water limit of 3.2 gallons per cycle."
+        },
+        {
+          "url": "https://www.energystar.gov/products/dishwashers/key_product_criteria",
+          "description": "ENERGY STAR specification criteria effective July 2023: standard-size water use <=3.2 gallons per cycle; compact <=2.0."
+        },
+        {
+          "url": "https://www.epa.gov/system/files/documents/2023-08/ws-homes-TRM-5-KitchenFaucetsTechSheet_0.pdf",
+          "description": "EPA WaterSense kitchen faucet technical sheet: federal maximum flow rate 2.2 gallons per minute at 60 psi (reference maximum)."
+        },
+        {
+          "url": "https://www.energystar.gov/products/dishwashers",
+          "description": "ENERGY STAR’s usage guidance says to scrape rather than pre-rinse and explains modern dishwashers can handle food soils."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "ENERGY STAR / U.S. EPA",
+      "answerDisplay": "value",
+      "low": "3",
+      "high": "3.5"
+    },
+    {
+      "id": "q-bowling-pins-total-weight",
+      "text": "Together, about how many pounds do ten regulation bowling pins weigh?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "35",
+      "reference": "A regulation bowling ball can weigh up to 16 pounds.",
+      "explanation": "USBC permits a tenpin to weigh from 3 pounds 6 ounces to 3 pounds 10 ounces. Ten pins therefore total 33.75–36.25 pounds. About 35 pounds is our midpoint benchmark; the range is derived from the regulation weights, not a claim that all sets weigh exactly 35.",
+      "fact": "Many familiar white bowling pins have a core made from hard maple wood.",
+      "sources": [
+        {
+          "url": "https://bowl.com/welcome/how-bowling-pins-are-made",
+          "description": "USBC: pin weight 3 lb 6 oz to 3 lb 10 oz; specifications include center of gravity."
+        },
+        {
+          "url": "https://images.bowl.com/bowl/media/legacy/internap/bowl/youthresourcecenter/scholastic/Ed/3-Academics-K-6.pdf",
+          "description": "USBC scholastic material: bowling balls range up to 16 pounds (reference)."
+        },
+        {
+          "url": "https://www.qubicaamfbowling.com/products/maintenance/pins",
+          "description": "QubicaAMF describes its regulation tenpins as made from kiln-dried hardwood maple; product images show the familiar white exterior."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "U.S. Bowling Congress",
+      "answerDisplay": "value",
+      "low": "33.75",
+      "high": "36.25"
+    },
+    {
+      "id": "q-nhl-slapshot-speed-2012",
+      "text": "How fast, in mph, was the 2012 NHL All-Star record slapshot?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "mph",
+      "target": "108.8",
+      "reference": "Usain Bolt’s top sprinting speed was about 28 mph.",
+      "explanation": "The NHL's All-Star guide lists Zdeno Chara's 2012 hardest shot at 108.8 mph. We accept 108–110 mph. The question names the NHL event and year rather than mixing in records from other leagues or later competitions.",
+      "fact": "During a shot, a hockey stick bends like a spring, storing energy before helping launch the puck.",
+      "sources": [
+        {
+          "url": "https://media.nhl.com/site/asset/public/ext/2022-23/2023AllStarGuide.pdf",
+          "description": "NHL official 2023 All-Star guide, hardest-shot results: 2012 Zdeno Chara 108.8 mph."
+        },
+        {
+          "url": "https://www.britannica.com/story/how-fast-is-the-worlds-fastest-human",
+          "description": "Britannica: Usain Bolt reached 27.33 mph in laser measurements, approximately 28 mph for the reference."
+        },
+        {
+          "url": "https://www.acs.psu.edu/drussell/publications/russell-hunt-tpt-formatted.pdf",
+          "description": "Russell and Hunt’s physics paper explains hockey-stick bending stores and releases elastic potential energy during shots."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Hockey League",
+      "answerDisplay": "value",
+      "low": "108",
+      "high": "110"
+    },
+    {
+      "id": "q-paris-gold-medal-gold-percent",
+      "text": "About what percent of a Paris 2024 gold medal was pure gold?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "percent",
+      "target": "1.13",
+      "reference": "The gold is a layer over a medal made mostly of silver.",
+      "explanation": "Associated Press reported 6 grams of gold on a 529-gram Paris 2024 gold medal. That is about 1.13% by mass; we accept 1–1.3%. This is a calculation for these medals, not a universal Olympic percentage.",
+      "fact": "Every Paris 2024 Olympic medal contains a small piece of the Eiffel Tower.",
+      "sources": [
+        {
+          "url": "https://apnews.com/article/333c751b65c7a2a70520b2d23f85692e",
+          "description": "AP medal unveiling report: Paris 2024 gold medals weighed 529 g and included 6 g of gold over silver."
+        },
+        {
+          "url": "https://www.olympics.com/ioc/news/paris-2024-olympic-paralympic-medals-reveal-eiffel-tower",
+          "description": "IOC Paris medal announcement: medal design, 529 g gold-medal mass and incorporated Eiffel Tower iron. Fun fact: IOC medal reveal: every Paris 2024 Olympic and Paralympic medal incorporates a piece of original Eiffel Tower iron."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Paris 2024 / Associated Press",
+      "answerDisplay": "value",
+      "low": "1",
+      "high": "1.3"
+    },
+    {
+      "id": "q-largest-cricket-stadium-seats",
+      "text": "About how many people can the world’s largest cricket stadium seat?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "people",
+      "target": "132000",
+      "reference": "Wembley Stadium has 90,000 seats.",
+      "explanation": "The Gujarat Cricket Association gives the Ahmedabad stadium's capacity as 1.32 lakh: 132,000 seats. That is its seating capacity, not a claim that every match has that attendance. We accept 130,000–135,000.",
+      "fact": "The stadium’s floodlighting comes from LEDs arranged along its roof.",
+      "sources": [
+        {
+          "url": "https://gujaratcricketassociation.com/commonwealth-games/",
+          "description": "Stadium owner Gujarat Cricket Association: Ahmedabad venue has capacity of 1.32 lakh (132,000)."
+        },
+        {
+          "url": "https://www.wembleystadium.com/about/stadium-facts-and-features",
+          "description": "Official Wembley Stadium facts: 90,000 seats (reference)."
+        },
+        {
+          "url": "https://aciexcellence.secure-platform.com/a/gallery/rounds/79/details/5083",
+          "description": "Construction project entry at the American Concrete Institute describes clusters of LED lights on the stadium’s steel roof."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Gujarat Cricket Association",
+      "answerDisplay": "value",
+      "low": "130000",
+      "high": "135000"
+    },
+    {
+      "id": "q-eiffel-tower-total-height",
+      "text": "How many feet tall is the Eiffel Tower, including its antenna?",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "1083",
+      "reference": "The Statue of Liberty, ground to torch, is 305 feet tall.",
+      "explanation": "The Eiffel Tower operator gives a total height of 330 meters including antennas after the 2022 addition. That is about 1,083 feet; we accept 1,080–1,085. The qualifier includes the antenna rather than only the older structural height.",
+      "fact": "The tower gets slightly taller in hot weather because its iron expands.",
+      "sources": [
+        {
+          "url": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size",
+          "description": "Eiffel Tower operator: total height 330 meters including antennas, with additions in 1957, 2000 and 2022. Fun fact: Eiffel Tower operator explains thermal expansion makes the monument taller in high temperatures."
+        },
+        {
+          "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+          "description": "National Park Service: Statue of Liberty ground to torch 305 feet 1 inch (rounded reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Eiffel Tower operator (SETE)",
+      "answerDisplay": "value",
+      "low": "1080",
+      "high": "1085"
+    },
+    {
+      "id": "q-big-ben-clock-face-diameter",
+      "text": "About how many feet across is a clock face on Big Ben’s tower?",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "23",
+      "reference": "A basketball hoop is 10 feet off the floor.",
+      "explanation": "UK Parliament's Big Ben tour describes the clock dials as 23 feet across. This asks for one dial's diameter, not the bell, the tower's height or the length of a clock hand.",
+      "fact": "The minute hand alone is 14 feet long.",
+      "sources": [
+        {
+          "url": "https://www.parliament.uk/visiting/online-tours/virtualtours/bigben-tour/big-ben-podcast/",
+          "description": "UK Parliament audio-tour transcript: clock dials 23 feet across, minute hand 14 feet, hour hand 9 feet."
+        },
+        {
+          "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/",
+          "description": "NBA Rule 1: the upper edge of the basket ring is 10 feet above the floor (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "UK Parliament",
+      "answerDisplay": "value",
+      "low": "22",
+      "high": "24"
+    },
+    {
+      "id": "q-large-raindrop-fall-speed",
+      "text": "About how fast, in mph, can large raindrops fall in still air?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "mph",
+      "target": "22",
+      "reference": "A brisk walking pace is about 3 mph.",
+      "explanation": "NASA gives large raindrops a maximum still-air fall speed near 10 meters per second, roughly 22 mph. We accept 20–23 mph around this rounded benchmark. Wind changes motion relative to the ground, and smaller drops fall more slowly.",
+      "fact": "Large raindrops flatten at the bottom into a shape like a hamburger bun.",
+      "sources": [
+        {
+          "url": "https://gpm.nasa.gov/resources/faq",
+          "description": "NASA Global Precipitation Measurement FAQ: large drops’ maximum still-air speed around 10 m/s (also rounded as 20 knots); drops flatten as they fall."
+        },
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
+          "description": "NHS: a brisk walking pace is about 3 mph; one hour therefore covers about 3 miles (reference)."
+        },
+        {
+          "url": "https://gpm.nasa.gov/resources/students-and-educators/the-shape-of-a-raindrop",
+          "description": "NASA explains that air resistance flattens larger drops into a rounded-top, flat-bottom shape like a hamburger bun."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NASA",
+      "answerDisplay": "value",
+      "low": "20",
+      "high": "23"
+    },
+    {
+      "id": "q-us-record-hailstone-diameter-2010",
+      "text": "How many inches across was the U.S.-record hailstone found in 2010?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "inches",
+      "target": "8",
+      "reference": "A softball is roughly 4 inches across.",
+      "explanation": "The National Weather Service measured the 2010 Vivian, South Dakota hailstone at 8 inches in diameter. This is the across-the-stone measurement, not its circumference. We accept 7.5–8.5 inches.",
+      "fact": "The record hailstone had already partly melted during a power outage before officials measured it.",
+      "sources": [
+        {
+          "url": "https://www.weather.gov/media/abr/vivian/073010RecordHailVivianSD.pdf",
+          "description": "NOAA July 30, 2010 release: Vivian hailstone diameter 8 inches, weight 1.9375 pounds, circumference 18.62 inches. Fun fact: NWS/NOAA report says a local power outage caused melting before the Vivian hailstone could be officially measured."
+        },
+        {
+          "url": "https://www.weather.gov/wrn/thunderstorm-sm",
+          "description": "National Weather Service hail-size comparison chart: softball about 4 inches in diameter (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NOAA / National Weather Service",
+      "answerDisplay": "value",
+      "low": "7.5",
+      "high": "8.5"
+    },
+    {
+      "id": "q-sunflower-head-seeds",
+      "text": "About how many seeds can one large sunflower head contain?",
+      "category": "Nature",
+      "difficulty": "easy",
+      "unit": "seeds",
+      "target": "2000",
+      "reference": "An average strawberry has about 200 seeds.",
+      "explanation": "University of Missouri Extension reports that massive sunflower heads can contain up to 2,000 seeds. This is the scale of a large, well-filled head, not the average of every variety or a count of florets. We accept 1,800–2,200 around that approximate benchmark.",
+      "fact": "A sunflower head is really a cluster of many tiny flowers.",
+      "sources": [
+        {
+          "url": "https://extension.missouri.edu/news/hannibal-startup-shines-during-sunflower-oil-shortage",
+          "description": "University of Missouri Extension: massive heads may contain up to 2,000 seeds; discusses oil production from seed."
+        },
+        {
+          "url": "https://www.k-state.edu/news/you-asked-it/articles/2024/04/its-strawberry-season.html",
+          "description": "Kansas State University: about 200 seeds on an average strawberry (reference)."
+        },
+        {
+          "url": "https://mdc.mo.gov/discover-nature/field-guide/sunflowers",
+          "description": "Missouri Department of Conservation describes sunflower heads as tiny ray florets and central disk florets."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "University of Missouri Extension",
+      "answerDisplay": "value",
+      "low": "1800",
+      "high": "2200"
+    },
+    {
+      "id": "q-a380-maximum-passengers",
+      "text": "How many passengers can the biggest double-decker airliner seat at most?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "passengers",
+      "target": "853",
+      "reference": "A typical single-aisle Airbus A320 seats about 150–180 people.",
+      "explanation": "Airbus lists the A380's maximum certified passenger capacity as 853. Real airline layouts usually have fewer seats because of cabin classes and amenities. The question asks for the maximum, not a typical flight's seating plan.",
+      "fact": "Emirates has fitted some A380s with showers for First Class passengers.",
+      "sources": [
+        {
+          "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380",
+          "description": "Airbus A380 specifications: maximum seating 853; two full-length passenger decks."
+        },
+        {
+          "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a320-family",
+          "description": "Airbus A320 family specifications: typical two-class A320 seating 150–180 (reference; not the maximum)."
+        },
+        {
+          "url": "https://www.emirates.com/english/experience/cabin-features/first-class/a380/",
+          "description": "Airline’s A380 First Class page describes its onboard Shower Spa; configurations vary."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Airbus",
+      "answerDisplay": "value",
+      "low": "850",
+      "high": "860"
+    },
+    {
+      "id": "q-london-eye-rotation-time",
+      "text": "How many minutes does one turn of the London Eye observation wheel take?",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "unit": "minutes",
+      "target": "30",
+      "low": "28",
+      "high": "32",
+      "reference": "It's taller than the Statue of Liberty, pedestal included.",
+      "explanation": "The London Eye advertises approximately 30 minutes for one full rotation. This is the ride itself, not queueing time. We accept 28–32 minutes as an editorial tolerance around that advertised duration, not a source-reported range.",
+      "fact": "The wheel usually keeps moving while people step on and off.",
+      "sources": [
+        {
+          "url": "https://www.londoneye.com/plan-your-visit/information-and-support/faqs/",
+          "description": "London Eye operator: approximately 30 minutes per rotation and height 135 meters."
+        },
+        {
+          "url": "https://www.londoneye.com/about-us/history/",
+          "description": "London Eye operator: full rotation 30 minutes; boarding and exit usually happen while the wheel turns."
+        },
+        {
+          "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+          "description": "National Park Service: Statue of Liberty ground-to-torch height 92.99 meters; the 135-meter London Eye is taller (reference comparison)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "London Eye",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-tiger-night-food",
+      "text": "About how many pounds of food can a tiger eat in one night?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "pounds",
+      "target": "75",
+      "low": "60",
+      "high": "90",
+      "reference": "A large male tiger can weigh more than 600 pounds.",
+      "explanation": "Smithsonian's National Zoo says a tiger can consume as much as 75 pounds of food in one night. This describes a heavy feeding night, not an average daily ration or a universal maximum. Our 60–90 pound scoring tolerance is editorial, reflecting variation between animals and feeding observations.",
+      "fact": "Each tiger has its own stripe pattern, as individual as a human fingerprint.",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/tiger",
+          "description": "Smithsonian National Zoo: up to 75 pounds of food in one night; large male Amur tigers up to 660 pounds (reference). Fun fact: Smithsonian’s tiger profile says no two tigers have the same coat-stripe pattern and compares this with human fingerprints."
+        },
+        {
+          "url": "https://ielc.libguides.com/sdzg/factsheets/tiger/diet",
+          "description": "San Diego Zoo Wildlife Alliance literature summary: adult overnight feeding observations vary, including a 35-kg (77-pound) large male; not the same as an average daily ration. Patty comparison is arithmetic: 75 / 0.25 = 300."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Smithsonian's National Zoo",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-new-york-singapore-flight-hours",
+      "text": "About how many hours is a nonstop flight from New York to Singapore?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "hours",
+      "target": "19",
+      "low": "18",
+      "high": "20",
+      "reference": "A nonstop New York–London flight takes about 7 hours.",
+      "explanation": "Singapore Airlines' New York-to-Singapore route FAQ advertises approximately 19 hours 10 minutes. We use about 19 hours as the rounded benchmark, with an editorial 18–20 hour scoring tolerance. This is an approximate advertised journey time; schedules and actual timings vary. It is not a claim about the distance flown or the world's longest flight.",
+      "fact": "Singapore Airlines fitted its first ultra-long-range A350s with only Business and Premium Economy cabins.",
+      "sources": [
+        {
+          "url": "https://www.singaporeair.com/us/en/plan-travel/destinations/flights-from-new-york-to-singapore/",
+          "description": "Singapore Airlines route FAQ: nonstop New York to Singapore approximately 19h 10m. Rounded target 19 hours; 19h 10m / 24h is approximately 80% of a day."
+        },
+        {
+          "url": "https://www.britishairways.com/content/en/us/flights/england/london",
+          "description": "British Airways London route information: a journey from New York takes approximately seven hours (reference)."
+        },
+        {
+          "url": "https://www.singaporeair.com/en_UK/au/corporate/newsroom/press-release/2018/July-September/ne3218-180922/",
+          "description": "Airline’s 2018 first-A350-900ULR delivery release specifies a two-class layout: Business and Premium Economy."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Singapore Airlines",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-lego-falcon-piece-count",
+      "text": "How many pieces make up LEGO’s 33-inch-long Millennium Falcon?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "pieces",
+      "target": "7541",
+      "reference": "LEGO’s medium Classic brick box contains 484 pieces.",
+      "explanation": "LEGO lists 7,541 pieces for Millennium Falcon set 75192. Its catalog identifies this large model as over 33 inches long. Naming that size distinguishes it from the many smaller Falcon sets; we are not asking for a changing largest-set record.",
+      "fact": "The set includes both a younger Han Solo and an older Han Solo minifigure.",
+      "sources": [
+        {
+          "url": "https://www.lego.com/en-us/product/millennium-falcon-75192",
+          "description": "Manufacturer lists set 75192 at 7,541 pieces. Fun fact: LEGO describes interchangeable classic and sequel-era crews, including Han and older Han."
+        },
+        {
+          "url": "https://www.lego.com/cdn/cs/set/assets/blt76fdf09812507ef2/2019FallCatalog_US.pdf",
+          "description": "Official 2019 catalog: set 75192 has 7,541 pieces and measures over 33 inches long, with a detailed interior."
+        },
+        {
+          "url": "https://www.lego.com/en-us/product/lego-medium-creative-brick-box-10696",
+          "description": "Manufacturer medium Classic creative brick box 10696: 484 pieces (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "LEGO",
+      "answerDisplay": "value",
+      "low": "7500",
+      "high": "7600"
+    },
+    {
+      "id": "q-crayola-bluetiful-weight",
+      "text": "How many pounds does Crayola’s 15.6-foot giant blue crayon weigh?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "1352",
+      "reference": "A regulation bowling ball can weigh up to 16 pounds.",
+      "explanation": "Crayola Experience lists its giant Bluetiful crayon at 1,352 pounds and 15.6 feet long. This is the particular blue display crayon, not a claim about every giant crayon or the current all-brand record.",
+      "fact": "Its color was inspired by a blue pigment discovered in an Oregon State University chemistry lab.",
+      "sources": [
+        {
+          "url": "https://www.crayolaexperience.com/orlando/things-to-do/attractions/detail/bluetiful-fl",
+          "description": "Operator lists the Bluetiful display crayon at 1,352 pounds and 15.6 feet long."
+        },
+        {
+          "url": "https://images.bowl.com/bowl/media/legacy/internap/bowl/youthresourcecenter/scholastic/Ed/3-Academics-K-6.pdf",
+          "description": "USBC scholastic material: a regulation bowling ball can weigh up to 16 pounds (reference)."
+        },
+        {
+          "url": "https://science.oregonstate.edu/IMPACT/2017/09/bluetiful-crayola-names-new-yimmn-blue-inspired-crayon",
+          "description": "Oregon State’s College of Science describes Crayola’s Bluetiful as inspired by the university’s YInMn Blue discovery."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Crayola Experience",
+      "answerDisplay": "value",
+      "low": "1300",
+      "high": "1400"
+    },
+    {
+      "id": "q-disney-giant-jigsaw-pieces",
+      "text": "How many pieces make up Ravensburger’s 22-foot-wide Disney puzzle?",
+      "category": "Everyday Life",
+      "difficulty": "hard",
+      "unit": "pieces",
+      "target": "40320",
+      "reference": "Its picture is divided into ten Disney movie scenes.",
+      "explanation": "Ravensburger’s Unforgettable Disney Moments puzzle contains 40,320 pieces and measures 6.8 meters wide, about 22 feet. We identify this product rather than call it the largest puzzle, a title that can change.",
+      "fact": "Each of its ten scenes hides a Mickey Mouse symbol.",
+      "sources": [
+        {
+          "url": "https://www.ravensburger.org/ca-en/discover/40-320-pieces-unforgettable-disney-moments/index.html",
+          "description": "Manufacturer: 40,320 pieces; 6.8 by 1.9 meters; ten Disney scenes, each hiding a Mickey Mouse symbol."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Ravensburger",
+      "answerDisplay": "value",
+      "low": "40000",
+      "high": "41000"
+    },
+    {
+      "id": "q-playing-card-tower-2007-height",
+      "text": "How many feet tall was the glue-free 2007 playing-card tower?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "25.75",
+      "reference": "A basketball rim is 10 feet above the floor.",
+      "explanation": "Guinness records Bryan Berg’s 2007 Dallas playing-card structure at 25 feet 9 inches, or 25.75 feet. His construction method uses no glue, tape, folded cards or supporting framework. The question names that tower rather than mix different house-of-cards record classes.",
+      "fact": "The same builder once stacked a record card tower on a washing machine while it was running.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/tallest-house-of-cards",
+          "description": "Guinness: tallest playing-card structure, 7.86 meters / 25 feet 9 inches, built in Dallas on 16 October 2007."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2015/8/60/1992-tallest-house-of-cards-392889",
+          "description": "Guinness explains Berg’s self-supporting cells without folding cards, glue, tape or an external supporting structure; identifies the 2007 tower."
+        },
+        {
+          "url": "https://cdn.nba.com/manage/2026/01/Official-2025-26-NBA-Playing-Rules.pdf",
+          "description": "NBA official equipment specifications put the top of the basket ring 10 feet above the floor (reference)."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/press-release/2016/9/record-breaking-brands",
+          "description": "Guinness describes Bryan Berg’s card-tower record atop an operating LG washing machine."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "25.5",
+      "high": "26"
+    },
+    {
+      "id": "q-paper-airplane-flight-duration-2026",
+      "text": "How many seconds did the record paper-plane flight last in 2026?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "seconds",
+      "target": "31.2",
+      "reference": "An NBA shot clock normally starts at 24 seconds.",
+      "explanation": "Guinness verified a 31.2-second paper-aircraft flight in Kunshan, China, on February 11, 2026. This is time airborne, not flight distance. The dated question avoids treating an older duration record as the current one.",
+      "fact": "The Paper Wings world championships include a paper-plane aerobatics competition.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/longest-time-flying-a-paper-aircraft",
+          "description": "Guinness: flight duration 31.2 seconds, achieved by the seven-person Chinese team in Kunshan on 11 February 2026."
+        },
+        {
+          "url": "https://official.nba.com/rule-no-7-24-second-clock",
+          "description": "NBA Rule 7: shot clock normally starts at 24 seconds, with specified exceptions (reference)."
+        },
+        {
+          "url": "https://www.redbull.com/int-en/red-bull-paper-wings-world-final-results",
+          "description": "Organizer’s 2022 finals report lists Distance, Airtime and Aerobatics as the three championship categories."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "31",
+      "high": "32"
+    },
+    {
+      "id": "q-jurassic-park-dinosaur-screen-time",
+      "text": "About how many minutes of the first Jurassic Park show dinosaurs?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "minutes",
+      "target": "15",
+      "reference": "The whole film runs for 2 hours and 7 minutes.",
+      "explanation": "Crewmembers John Rosengrant and Matt Winston told ABC News that dinosaurs appear for about 15 minutes in the 127-minute film. That combines practical effects and computer animation; it is their estimate, not a frame-by-frame audit.",
+      "fact": "The T-rex prop wasn’t waterproof, even though its famous scene was filmed in the rain.",
+      "sources": [
+        {
+          "url": "https://abcnews.com/Entertainment/jurassic-park-turns-25-scenes-moments-iconic-summer/story?id=55332468",
+          "description": "2018 interviews with Rosengrant and Winston: approximately 15 minutes of dinosaurs in the 2-hour-7-minute film, using both practical effects and CGI. Fun fact: Crewmembers Winston and Rosengrant explain the T-rex was not waterproofed and had to be dried after rain scenes."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Jurassic Park crew, via ABC News",
+      "answerDisplay": "value",
+      "low": "13",
+      "high": "17"
+    },
+    {
+      "id": "q-jaws-mechanical-shark-length",
+      "text": "How many feet long was the mechanical shark designed for Jaws?",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "25",
+      "reference": "Its open jaws were nearly 5 feet wide.",
+      "explanation": "The Academy says art director Joe Alves designed a 25-foot mechanical shark for Jaws. Three rubber casts were used in production; the surviving museum shark is a later fiberglass promotional cast from the same mold.",
+      "fact": "Spielberg called the shark Bruce, after his lawyer.",
+      "sources": [
+        {
+          "url": "https://www.oscars.org/museum/only-surviving-jaws-shark-acquired-academy-museum",
+          "description": "Academy: designed body length 25 feet; jaws nearly five feet wide; three production casts and a fourth promotional cast; Bruce named after Spielberg’s lawyer."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Academy of Motion Picture Arts and Sciences",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-harry-potter-actor-wands",
+      "text": "About how many wands did Harry Potter’s actor use across the films?",
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "unit": "wands",
+      "target": "70",
+      "reference": "The series has eight films.",
+      "explanation": "Warner Bros. Studio Tour says Daniel Radcliffe went through around 70 wands while filming Harry Potter. This counts the actor’s prop wands, not every wand or wand-box prop made for the sets.",
+      "fact": "Daniel Radcliffe also went through about 160 pairs of Harry’s round glasses.",
+      "sources": [
+        {
+          "url": "https://www.wbstudiotour.co.uk/the-experience/about/",
+          "description": "Studio Tour: all eight Harry Potter films were produced at Leavesden; Radcliffe went through around 70 wands during filming. Fun fact: Warner Bros. Studio Tour reports Radcliffe used 160 pairs of glasses during the film series."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Warner Bros. Studio Tour",
+      "answerDisplay": "value",
+      "low": "65",
+      "high": "75"
+    },
+    {
+      "id": "q-original-godzilla-height",
+      "text": "How many feet tall is Godzilla in the original 1954 film?",
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "164",
+      "reference": "A basketball rim stands 10 feet above the floor.",
+      "explanation": "Toho’s official Godzilla site lists the original monster at 50 meters tall, about 164 feet. Later versions have different sizes; we ask specifically about the 1954 film.",
+      "fact": "A leather glove rubbed along a double bass’s strings helped create Godzilla’s classic roar.",
+      "sources": [
+        {
+          "url": "https://godzilla.com/en-gb/blogs/monsterpedia/godzilla-1954-1976",
+          "description": "Official Toho character profile: 1954 Godzilla stands 50 meters tall."
+        },
+        {
+          "url": "https://cdn.nba.com/manage/2026/01/Official-2025-26-NBA-Playing-Rules.pdf",
+          "description": "NBA official equipment specifications put the top of the basket ring 10 feet above the floor (reference)."
+        },
+        {
+          "url": "https://www.gamesradar.com/godzilla-interview-director-gareth-edwards-talks-big-lizards/",
+          "description": "In a first-hand interview, Godzilla director Gareth Edwards describes the original roar’s double bass and scraped leather glove."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Toho / Godzilla.com",
+      "answerDisplay": "value",
+      "low": "160",
+      "high": "170"
+    },
+    {
+      "id": "q-madonna-rio-2024-crowd",
+      "text": "About how many people attended Madonna’s free Rio show in 2024?",
+      "category": "Pop Culture",
+      "difficulty": "hard",
+      "unit": "people",
+      "target": "1600000",
+      "reference": "The crowd spread across Copacabana Beach, beyond a stadium.",
+      "explanation": "Rio’s municipal operations center reported about 1.6 million people at Madonna’s free Copacabana Beach concert on May 4, 2024. This is an official crowd estimate, not a ticket scan count or a record claim about later concerts.",
+      "fact": "An elevated walkway linked Madonna’s hotel directly to the beach stage.",
+      "sources": [
+        {
+          "url": "https://cor.rio/centro-de-oparacoes-rio-informa-show-de-madonna-rio-atrai-16-milhao-de-pessoas-a-praia-de-copacabana/",
+          "description": "City operations report dated 5 May 2024: 1.6 million attended Madonna’s beach concert the previous night; an open beach event, not stadium ticket admissions."
+        },
+        {
+          "url": "https://www.enca.com/lifestyle/giddy-rio-braces-huge-madonna-show-copacabana-beach",
+          "description": "AFP’s on-location concert report describes the raised walkway from Copacabana Palace hotel to the stage."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Rio de Janeiro municipal operations center",
+      "answerDisplay": "value",
+      "low": "1400000",
+      "high": "1800000"
+    },
+    {
+      "id": "q-epcot-aquarium-volume",
+      "text": "How many gallons fill Disney World’s giant EPCOT aquarium?",
+      "category": "Everyday Life",
+      "difficulty": "hard",
+      "unit": "U.S. gallons",
+      "target": "5700000",
+      "reference": "The main aquarium is about 27 feet deep.",
+      "explanation": "Walt Disney World describes EPCOT’s saltwater habitat as holding 5.7 million U.S. gallons. That is the giant habitat, not the combined volume of every small exhibit tank. The accepted scoring interval allows rounding.",
+      "fact": "You can eat dinner beside underwater windows looking directly into the aquarium.",
+      "sources": [
+        {
+          "url": "https://disneyworld.disney.go.com/attractions/animal-kingdom/disney-animals-reef-fish/",
+          "description": "Disney: giant habitat holds 5.7 million gallons / 21.6 million liters of seawater."
+        },
+        {
+          "url": "https://storage-cdn.touringplans.com/epcot/attractions/the-seas-main-tank-and-exhibits",
+          "description": "TouringPlans field guide describes the main aquarium as 200 feet across and 27 feet deep (depth reference)."
+        },
+        {
+          "url": "https://disneyworld.disney.go.com/dining/restaurants/coral-reef-restaurant/",
+          "description": "Disney’s Coral Reef Restaurant page describes panoramic windows into the Seas aquarium from its dining tables."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Walt Disney World",
+      "answerDisplay": "value",
+      "low": "5500000",
+      "high": "6000000"
+    },
+    {
+      "id": "q-oreo-reported-yearly-production",
+      "text": "In 2019, Oreo said it made about how many cookies each year?",
+      "category": "Food",
+      "difficulty": "hard",
+      "unit": "cookies",
+      "target": "40000000000",
+      "reference": "Its factories were spread across 18 countries.",
+      "explanation": "Mondelēz’s March 2019 Oreo facts page reported annual production of 40 billion cookies from factories in 18 countries. This is the maker’s historical production estimate, not verified 2024 sales or the number of packages.",
+      "fact": "The maker says making and baking an Oreo takes about two hours.",
+      "sources": [
+        {
+          "url": "https://www.mondelezinternational.com/news/oreo-little-known-facts/",
+          "description": "Manufacturer facts page dated 3 March 2019: 40 billion Oreo cookies produced annually; factories in 18 countries. Fun fact: Mondelēz’s Oreo facts page gives two hours for making and baking a cookie; this is not two hours of oven time alone."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Mondelēz International",
+      "answerDisplay": "value",
+      "low": "38000000000",
+      "high": "42000000000"
+    },
+    {
+      "id": "q-jelly-belly-making-time",
+      "text": "How many days can making a Jelly Belly jelly bean take?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "days",
+      "target": "14",
+      "reference": "The shell builds up in layers, with resting between stages.",
+      "explanation": "Jelly Belly’s current Spanish-language process page gives 7–21 days for one bean. The centers rest, the shell builds in stages, and the beans are polished. Its older 2018 release said 7–14 days; we use the current published range.",
+      "fact": "More than three tons of Jelly Belly beans were supplied for Reagan’s 1981 inauguration festivities.",
+      "sources": [
+        {
+          "url": "https://www.jellybelly.com/us/es/how-we-make-our-beans",
+          "description": "Current manufacturer process: 7–21 days; resting centers, layered shell, polishing and packing."
+        },
+        {
+          "url": "https://www.jellybelly.com/how-we-make-our-beans",
+          "description": "English manufacturer explanation of molding, resting, panning, polishing and packing; it does not currently state a total duration."
+        },
+        {
+          "url": "https://www.reaganlibrary.gov/reagans/ronald-reagan/jelly-bellyr-jelly-beans-and-ronald-reagan",
+          "description": "The presidential library records three and a half tons shipped for the 1981 inaugural festivities; it dates blueberry development to 1980."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Jelly Belly Candy Company",
+      "answerDisplay": "range",
+      "low": "7",
+      "high": "21"
+    },
+    {
+      "id": "q-big-mac-sesame-seeds",
+      "text": "About how many sesame seeds top an Australian Big Mac bun?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "sesame seeds",
+      "target": "400",
+      "reference": "A sesame seed is only about an eighth of an inch long.",
+      "explanation": "McDonald’s Australia’s June 2021 Big Mac media sheet gives 400 sesame seeds on a bun. Treat it as the brand’s approximate count for that market, not a promise that every individual bun has an identical number.",
+      "fact": "A young advertising assistant at McDonald’s headquarters came up with the name “Big Mac”.",
+      "sources": [
+        {
+          "url": "https://mcdonalds.com.au/sites/mcdonalds.com.au/files/McDonald%27s%20Australia%20-%2050c%20Big%20Mac%20-%20Media%20Alert_Jun2021_0.pdf",
+          "description": "June 2021 manufacturer media alert: 400 sesame seeds on a Big Mac bun."
+        },
+        {
+          "url": "https://extension.okstate.edu/fact-sheets/sesame-seed-oil-properties",
+          "description": "Oklahoma State oilseed specialist: sesame seeds are about 3–4 mm long; 1/8 inch is 3.175 mm, supporting the rounded size reference."
+        },
+        {
+          "url": "https://mcdonalds.bg/en/every-time-again/",
+          "description": "McDonald’s Bulgarian brand history credits advertising assistant Esther Glickstein Rose with the name."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "McDonald’s Australia",
+      "answerDisplay": "value",
+      "low": "350",
+      "high": "450"
+    },
+    {
+      "id": "q-coca-cola-daily-servings-2024",
+      "text": "In 2024, Coca-Cola’s brands: how many billion 8-oz servings a day?",
+      "category": "Food",
+      "difficulty": "hard",
+      "unit": "billion servings",
+      "target": "2.2",
+      "reference": "The world had about 8.2 billion people in 2024.",
+      "explanation": "Coca-Cola’s 2024 annual filing reports 2.2 billion daily servings across brands it owns or licenses, not just Coca-Cola soda. Management described the servings as 8 ounces. Our scoring tolerance allows rounding of that company-wide estimate.",
+      "fact": "The first Coca-Cola was sold for five cents a glass at a pharmacy soda fountain.",
+      "sources": [
+        {
+          "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-25-000011/ko-20241231.htm",
+          "description": "2024 filing: beverages with company-owned or licensed trademarks account for 2.2 billion daily servings worldwide."
+        },
+        {
+          "url": "https://investors.coca-colacompany.com/_assets/_ded9d9d5c173b51eb7bd88340b814060/cocacolacompany/db/857/10996/file/Corrected_Transcript_-_FactSet_6.20.24.pdf",
+          "description": "Company conference transcript, 20 June 2024: describes 2.2 billion daily servings as 8-ounce servings."
+        },
+        {
+          "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_wpp-2024_press-release_final_09_07_24.pdf",
+          "description": "UN World Population Prospects 2024 release: world population about 8.2 billion that year (reference)."
+        },
+        {
+          "url": "https://www.coca-colacompany.com/about-us/history/the-birth-of-a-refreshing-idea",
+          "description": "Company history: the first Coca-Cola was sold at Jacobs’ Pharmacy for five cents a glass."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "The Coca-Cola Company",
+      "answerDisplay": "value",
+      "low": "2",
+      "high": "2.4"
+    },
+    {
+      "id": "q-record-pumpkin-weight-2025",
+      "text": "How many pounds did the world-record pumpkin of 2025 weigh?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "2819.25",
+      "reference": "The same pumpkin measured over 21 feet around.",
+      "explanation": "Guinness records the Paton brothers’ October 2025 pumpkin at 2,819 pounds 4 ounces. This asks about the 2025 record specifically, not the heavier pumpkins weighed in 2026. We allow a small editorial rounding tolerance.",
+      "fact": "The growers nicknamed their giant pumpkin Muggle.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/657496-largest-pumpkin-by-circumference",
+          "description": "Guinness: 2025 Paton pumpkin weighed 2,819 pounds 4 ounces and measured 21 feet 3.8 inches around from stem to blossom."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2025/10/smashing-pumpkin-records-british-twins-first-to-bring-biggest-pumpkin-title-to-uk",
+          "description": "Dated account of the Paton brothers’ 2025 pumpkin record; distinguishes it from later records."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2026/10/pumpkinpalooza-how-the-worlds-biggest-pumpkin-record-fell-twice-in-one-week",
+          "description": "Guinness explicitly identifies the Paton brothers’ 2025 pumpkin as Muggle; later pumpkins broke its weight record."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "2800",
+      "high": "2850"
+    },
+    {
+      "id": "q-pineapple-fruitlets",
+      "text": "How many tiny fruits fuse together to make one pineapple?",
+      "category": "Food",
+      "difficulty": "medium",
+      "unit": "fruitlets",
+      "target": "150",
+      "reference": "Each diamond-shaped “eye” started as a flower.",
+      "explanation": "The International Tropical Fruits Network describes 100–200 flowers, each developing into a fruitlet or eye, joined into one pineapple. The count varies, so the displayed range is a botanical estimate rather than an exact count for every fruit.",
+      "fact": "You can grow a new pineapple plant from the leafy crown of a store-bought pineapple.",
+      "sources": [
+        {
+          "url": "https://www.itfnet.org/gfruit/Templates%20English/pineapple.flower.fruit.htm",
+          "description": "Technical profile: 100–200 flowers per cluster; each develops into a fruitlet or eye, forming a multiple fruit."
+        },
+        {
+          "url": "https://legacy.rma.usda.gov/pilots/feasible/PDF/pineappl.pdf",
+          "description": "USDA pineapple assessment: the compound fruit consists of 100–200 berry-like fruitlets around a central core."
+        },
+        {
+          "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/pineapple/",
+          "description": "UF/IFAS explains that the saved leafy top of a store-bought pineapple can be planted."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "International Tropical Fruits Network",
+      "answerDisplay": "range",
+      "low": "100",
+      "high": "200"
+    },
+    {
+      "id": "q-wine-bottle-grape-weight",
+      "text": "About how many pounds of grapes make a 750 mL bottle of dry wine?",
+      "category": "Food",
+      "difficulty": "easy",
+      "unit": "pounds of grapes",
+      "target": "2.6",
+      "reference": "One cluster of wine grapes can weigh about 0.2–1 pound.",
+      "explanation": "Cornell’s wine extension uses about 2.6 pounds of grapes per standard 750 mL bottle, based on a typical juice yield. Grape size and pressing method change the result; our 2–3 pound scoring interval is editorial tolerance.",
+      "fact": "Oak barrels can give wine vanilla and clove aromas.",
+      "sources": [
+        {
+          "url": "https://cals.cornell.edu/news/2011/12/grapes-101-conversion-factors",
+          "description": "Cornell wine extension: 2.6 pounds per 750 mL bottle at 150 gallons per ton; grape clusters range from 0.2 pound to a pound or more; yields vary."
+        },
+        {
+          "url": "https://rmi.ucdavis.edu/blog/what-makes-wine-distinctive",
+          "description": "UC Davis Robert Mondavi Institute describes vanilla and clove notes appearing after wine’s contact with oak."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Cornell University",
+      "answerDisplay": "value",
+      "low": "2",
+      "high": "3"
+    },
+    {
+      "id": "q-newborn-african-elephant-weight",
+      "text": "About how many pounds does a newborn African elephant weigh?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "pounds",
+      "target": "234",
+      "reference": "A newborn elephant can already stand about 3 feet tall.",
+      "explanation": "San Diego Zoo Safari Park gives a general birth-weight range of 200–268 pounds for its African elephant calves. Individual calves can be heavier; this is a typical published range, not an absolute maximum.",
+      "fact": "Baby elephants sometimes suck their trunks, a bit like babies sucking their thumbs.",
+      "sources": [
+        {
+          "url": "https://sandiegozoowildlifealliance.org/story-hub/2018/08/14/baby-elephant-born-world-elephant-day",
+          "description": "African elephant birth at Safari Park; newborn calves generally weigh 200–268 pounds."
+        },
+        {
+          "url": "https://animals.sandiegozoo.org/animals/elephant",
+          "description": "Zoo animal profile: a newborn calf may stand about three feet tall (reference)."
+        },
+        {
+          "url": "https://s3.amazonaws.com/ifaw-pantheon/sites/default/files/legacy/education-publications/uk/uk-aae-collection-animals-and-environment-ages-8-11.pdf",
+          "description": "IFAW Animals and Environment education resource describes baby elephants sucking their trunks like children suck thumbs."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "San Diego Zoo Wildlife Alliance",
+      "answerDisplay": "range",
+      "low": "200",
+      "high": "268"
+    },
+    {
+      "id": "q-wolf-daily-travel",
+      "text": "About how many miles can a hunting wolf cover in a day?",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "miles",
+      "target": "30",
+      "reference": "A person walking briskly covers about 3 miles an hour.",
+      "explanation": "The National Park Service gives travel as far as 30 miles in a day as a wolf benchmark. Distance depends on prey and territory; this is not a universal daily average or an absolute maximum for every dispersing wolf.",
+      "fact": "A typical wolf pack is a family: parents and their young.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/articles/life-of-a-wolf.htm",
+          "description": "NPS Wolf Ecology Basics: wolves may travel as far as 30 miles in a day; range depends on prey and territory. Fun fact: NPS describes natural wolf packs as family units of a mated pair and offspring, with occasional variations."
+        },
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
+          "description": "NHS: a brisk human walk is about three miles an hour (reference)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Park Service",
+      "answerDisplay": "value",
+      "low": "25",
+      "high": "35"
+    },
+    {
+      "id": "q-newborn-polar-bear-weight",
+      "text": "About how many pounds does a tiny newborn polar bear weigh?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "pounds",
+      "target": "1.1",
+      "reference": "A newborn cub is only about 12–14 inches long.",
+      "explanation": "Polar Bears International describes newborn cubs as little more than half a kilogram, roughly a pound. Our 1.1-pound target is a rounded benchmark and the 1–1.5 pound scoring interval is editorial tolerance; cubs vary.",
+      "fact": "Under that white fur, an adult polar bear has black skin.",
+      "sources": [
+        {
+          "url": "https://polarbearsinternational.org/polar-bears/polar-bear-facts/life-cycle/",
+          "description": "Newborns weigh little more than half a kilogram, are 12–14 inches long, and are blind, toothless and covered with soft white fur."
+        },
+        {
+          "url": "https://www.polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin/",
+          "description": "Polar Bears International states polar bears have black skin beneath their white-looking fur."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Polar Bears International",
+      "answerDisplay": "value",
+      "low": "1",
+      "high": "1.5"
+    },
+    {
+      "id": "q-wild-sloth-sleep-study",
+      "text": "In a rainforest study, how many hours a day did wild sloths sleep?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "hours",
+      "target": "9.63",
+      "reference": "Earlier captive-sloth recordings averaged about 16 hours.",
+      "explanation": "A 2008 EEG study of three wild brown-throated three-toed sloths measured about 9.63 hours of sleep daily, versus 15.85 hours in an earlier captive study. The small sample is important: this is a study result, not a rule for every wild sloth.",
+      "fact": "Algae can grow in sloths’ fur, giving it a greenish tint.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18482903/",
+          "description": "Original 2008 sleep study: wild sloths slept 9.63 hours per day, over six hours less than the earlier captive observations."
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610152/",
+          "description": "Full original paper: three wild sloths, EEG recording, 9.63 hours daily vs the earlier captive estimate of 15.85 hours."
+        },
+        {
+          "url": "https://animals.sandiegozoo.org/animals/two-toed-sloth",
+          "description": "San Diego Zoo describes algae growing in sloth fur and producing a greenish tint, particularly in the wet season."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Rattenborg and colleagues, Biology Letters",
+      "answerDisplay": "value",
+      "low": "9",
+      "high": "11"
+    },
+    {
+      "id": "q-alligator-lifetime-teeth",
+      "text": "About how many teeth can an American alligator use in its lifetime?",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "teeth",
+      "target": "3000",
+      "reference": "It has 74–80 teeth at once, and worn teeth are replaced.",
+      "explanation": "Smithsonian’s National Zoo says an American alligator can go through about 3,000 teeth over its life. That is a lifetime turnover benchmark, not the number in its mouth at once or a guarantee for every animal.",
+      "fact": "A mother alligator carries her hatchlings to the water inside her mouth.",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/american-alligator",
+          "description": "Zoo profile: 74–80 teeth present at once; worn teeth are replaced; an alligator can go through 3,000 in its lifetime."
+        },
+        {
+          "url": "https://www.nps.gov/ever/learn/nature/alligator.htm",
+          "description": "Everglades NPS species profile describes the female carrying hatchlings in her mouth down to the water."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Smithsonian’s National Zoo",
+      "answerDisplay": "value",
+      "low": "2800",
+      "high": "3200"
+    },
+    {
+      "id": "q-giant-tortoise-goliath-weight",
+      "text": "How many pounds did the 4-foot-5 record giant tortoise weigh?",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "919",
+      "reference": "Its body was also over 3 feet wide.",
+      "explanation": "Guinness describes the giant Galápagos tortoise Goliath at 919 pounds, 4 feet 5 inches long and 3 feet 4 inches wide when he died in 2002. This is one measured animal, not the average or an estimate of a typical pet tortoise.",
+      "fact": "Small birds help clean parasites from Galápagos tortoises’ skin.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2015/8/60/2002-largest-tortoise-392870",
+          "description": "Guinness historical account: Goliath, a Galápagos tortoise, weighed 417 kg / 919 pounds and measured 4 ft 5 in long by 3 ft 4 in wide in 2002."
+        },
+        {
+          "url": "https://library.iucn-isg.org/documents/1980/Christian_1980_The_Auk.pdf",
+          "description": "Peer-reviewed Galápagos bird/reptile study discusses cleaning symbiosis between Darwin’s finches and giant tortoises, citing the detailed tortoise field study."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "900",
+      "high": "940"
+    },
+    {
+      "id": "q-giant-octopus-sucker-count",
+      "text": "How many suckers can a female giant Pacific octopus have?",
+      "category": "Animals",
+      "difficulty": "hard",
+      "unit": "suckers",
+      "target": "2240",
+      "reference": "Each of its eight arms has two rows of suction cups.",
+      "explanation": "Point Defiance Zoo & Aquarium gives up to 2,240 suckers for a female giant Pacific octopus, also reported by Monterey Bay Aquarium. This is a published adult-female benchmark; counts vary with size and sex, and our scoring tolerance is editorial.",
+      "fact": "An octopus can taste with its suckers.",
+      "sources": [
+        {
+          "url": "https://www.pdza.org/new-octopus-habitat/",
+          "description": "Aquarist report: a female giant Pacific octopus can have up to 2,240 suckers; eight arms each carry two rows."
+        },
+        {
+          "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-pacific-octopus",
+          "description": "Aquarium reports 2,240 suckers in females, with fewer in males; not an identical count for all octopuses."
+        },
+        {
+          "url": "https://www.pdza.org/distracting-the-octopus/",
+          "description": "Point Defiance Zoo describes giant Pacific octopus suckers as helping it explore through taste and smell."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Point Defiance Zoo & Aquarium",
+      "answerDisplay": "value",
+      "low": "2100",
+      "high": "2300"
+    },
+    {
+      "id": "q-blue-whale-feeding-day-krill",
+      "text": "On feeding days, about how many pounds of krill can a blue whale eat?",
+      "category": "Animals",
+      "difficulty": "hard",
+      "unit": "pounds",
+      "target": "35274",
+      "reference": "The largest blue whales can weigh about 330,000 pounds.",
+      "explanation": "A 2021 study estimated 16 metric tons of krill per feeding-season day for an adult eastern North Pacific blue whale: about 35,274 pounds. This is a regional study benchmark, not a year-round daily ration for every whale.",
+      "fact": "Scientists can estimate a blue whale’s age by counting layers in its earwax.",
+      "sources": [
+        {
+          "url": "https://www.si.edu/newsdesk/releases/worlds-largest-whales-eat-more-previously-thought-amplifying-their-role-global",
+          "description": "Smithsonian on the 2021 feeding study: adult eastern North Pacific blue whale likely consumes 16 metric tons of krill daily during foraging season."
+        },
+        {
+          "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+          "description": "NOAA profile: largest Antarctic blue whales can reach about 330,000 pounds; other subspecies are generally smaller (reference). Fun fact: NOAA explains age estimates from layers in wax-like earplugs collected from deceased whales."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Smithsonian Institution",
+      "answerDisplay": "value",
+      "low": "30000",
+      "high": "38000"
+    },
+    {
+      "id": "q-record-puppy-litter",
+      "text": "How many puppies were born in the record litter set in 2004?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "puppies",
+      "target": "24",
+      "reference": "Across dogs, an average litter has around 5–6 puppies.",
+      "explanation": "Guinness records 24 puppies born to Tia, a Neapolitan mastiff, in November 2004. We ask about the number born in that particular litter, not a usual litter or the number surviving to adulthood.",
+      "fact": "Tia was a Neapolitan Mastiff—the breed used to play Hagrid’s dog Fang in the Harry Potter films.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/largest-litter-dog",
+          "description": "Guinness: Tia’s litter contained 24 puppies, born on 29 November 2004."
+        },
+        {
+          "url": "https://www.akc.org/expert-advice/dog-breeding/average-litter-size/",
+          "description": "AKC gives 5–6 puppies as the average across dogs; breed and other factors change typical litter size (reference)."
+        },
+        {
+          "url": "https://www.akc.org/expert-advice/lifestyle/meet-the-neapolitan-mastiff-formidable-with-intruders-loyal-and-loving-with/",
+          "description": "AKC describes Neapolitan Mastiffs playing Fang in the films; the existing Guinness litter source identifies Tia’s breed."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-longest-cat-stewie-length",
+      "text": "How many inches long was the record cat, nose to tail tip, in 2010?",
+      "category": "Animals",
+      "difficulty": "easy",
+      "unit": "inches",
+      "target": "48.5",
+      "reference": "A U.S. dollar bill is about 6 inches long.",
+      "explanation": "Guinness reports the Maine Coon Stewie at 48.5 inches from nose to tail tip, fully stretched, in 2010. That includes the tail; it is not a shoulder-height measurement or the length of an ordinary house cat.",
+      "fact": "Stewie was also a therapy cat who visited people in a senior centre.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/108492-longest-domestic-cat-ever",
+          "description": "Guinness: Stewie measured 123 cm / 48.5 inches in 2010."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2025/8/treemendous-worlds-tallest-cat-tests-out-scratching-post-worthy-of-his-stature",
+          "description": "Guinness historical comparison specifies Stewie’s 2010 nose-to-tail-tip measurement at full stretch."
+        },
+        {
+          "url": "https://www.uscurrency.gov/history",
+          "description": "U.S. Currency Education Program: modern Federal Reserve notes measure 6.14 by 2.61 inches, supporting the rounded six-inch reference."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2013/2/rip-stewie-worlds-longest-cat-passes-away-46912",
+          "description": "Guinness reports Stewie was a certified therapy animal that frequently visited a local senior centre."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "48",
+      "high": "49"
+    },
+    {
+      "id": "q-border-collie-object-names",
+      "text": "How many toy names did a border collie learn in a 2011 study?",
+      "category": "Animals",
+      "difficulty": "medium",
+      "unit": "toy names",
+      "target": "1022",
+      "reference": "The dog trained intensively for three years.",
+      "explanation": "Pilley and Reid’s 2011 paper reports that the border collie Chaser learned and retained names for 1,022 objects. The collection included stuffed toys, balls and other play objects. This was one intensively trained dog, not an average canine vocabulary.",
+      "fact": "Chaser could pick out an unfamiliar toy when asked for a name she had never heard before.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21145379/",
+          "description": "Original study abstract: Chaser retained names of 1,022 objects after three years of intensive training; paper published in February 2011. Fun fact: Pilley and Reid’s Experiment 4 demonstrated learning by exclusion: inferring a novel object’s name among familiar named objects."
+        },
+        {
+          "url": "https://doi.org/10.1016/j.beproc.2010.11.007",
+          "description": "Original Pilley and Reid research paper; distinguishes object names from commands and broader language claims."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Pilley & Reid, Behavioural Processes",
+      "answerDisplay": "value",
+      "low": "1000",
+      "high": "1050"
+    },
+    {
+      "id": "q-adult-skin-surface-area",
+      "text": "About how many square feet of skin cover an adult body?",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "unit": "square feet",
+      "target": "18.8",
+      "reference": "A square yard of fabric covers 9 square feet.",
+      "explanation": "The Skin Cancer Foundation gives an adult skin surface area of 16.1–21.5 square feet. Body size affects the area. The 18.8-square-foot target is the midpoint for comparisons; the displayed range comes from the source.",
+      "fact": "Goosebumps happen when tiny muscles pull your hairs upright.",
+      "sources": [
+        {
+          "url": "https://www.skincancer.org/wp-content/uploads/18x24-Skin-Cancer-101-Poster-3.2023.pdf",
+          "description": "Foundation educational poster: adult skin surface area 16.1–21.5 square feet; skin is the body’s largest organ."
+        },
+        {
+          "url": "https://www.nist.gov/system/files/documents/2025/12/23/2026_NIST_HB133_AppendixE-20251222.pdf",
+          "description": "NIST measurement tables: one yard is exactly three feet. A square yard therefore covers 3 × 3 = 9 square feet (derived reference)."
+        },
+        {
+          "url": "https://health.clevelandclinic.org/why-do-you-get-goosebumps",
+          "description": "Cleveland Clinic explains goosebumps result from contraction of small muscles attached to hair follicles."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "The Skin Cancer Foundation",
+      "answerDisplay": "range",
+      "low": "16.1",
+      "high": "21.5"
+    },
+    {
+      "id": "q-outer-skin-renewal-time",
+      "text": "About how many days do cells take to renew the outer skin layer?",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "days",
+      "target": "30",
+      "reference": "New cells form below and gradually push older cells outward.",
+      "explanation": "The British Association of Dermatologists gives about 30 days for average epidermal cell turnover. Cleveland Clinic gives the same rounded benchmark. This concerns the outer layer, not replacement of every skin structure; age and body site affect timing.",
+      "fact": "Tattoo ink sits in a deeper skin layer, below the surface that keeps renewing.",
+      "sources": [
+        {
+          "url": "https://cdn.bad.org.uk/uploads/2024/04/15113327/Derm_Handbook_3rd-Edition-_Nov_2020.pdf",
+          "description": "Dermatology handbook: average epidermal turnover from basal cells to the outer horny layer takes about 30 days."
+        },
+        {
+          "url": "https://my.clevelandclinic.org/health/body/10978-skin",
+          "description": "Clinic describes continuous epidermal cell production and replacement, using the rounded 30-day renewal benchmark."
+        },
+        {
+          "url": "https://blogs.bcm.edu/2024/04/23/prevent-trouble-with-your-tattoo/",
+          "description": "Baylor College of Medicine explains tattoo pigment is deposited in the dermis, beneath the epidermis; epidermal renewal is documented in the question’s original sources."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "British Association of Dermatologists",
+      "answerDisplay": "value",
+      "low": "25",
+      "high": "40"
+    },
+    {
+      "id": "q-hand-bones-including-wrist",
+      "text": "How many bones are in one adult hand, including its wrist?",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "unit": "bones",
+      "target": "27",
+      "reference": "The fingers and thumb alone contain 14 bones.",
+      "explanation": "Cleveland Clinic counts 27 bones: 14 in the fingers and thumb, five in the palm and eight in the wrist. This is the standard anatomical count, including the wrist; small variable extra bones are not part of that standard.",
+      "fact": "Long tendons let muscles in your forearm help move your fingers like puppet strings.",
+      "sources": [
+        {
+          "url": "https://my.clevelandclinic.org/departments/orthopaedics-rheumatology/depts/hand-wrist-elbow-shoulder-surgery",
+          "description": "Clinic: 27 hand bones, comprising eight wrist bones, five in the palm and 14 in the fingers and thumb."
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK547684/",
+          "description": "Anatomical overview: standard 27-bone hand count, with occasional variable sesamoid bones considered separately."
+        },
+        {
+          "url": "https://www.assh.org/handcare/servlet/servlet.FileDownload?file=00P0a00000obXKZEA2",
+          "description": "American Society for Surgery of the Hand explains finger movement via forearm muscles and flexor tendons; puppet strings is a clearly illustrative analogy."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Cleveland Clinic",
+      "answerDisplay": "value"
+    },
+    {
+      "id": "q-dripping-faucet-yearly-water",
+      "text": "One drip a second: about how many gallons can a tap waste yearly?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "U.S. gallons",
+      "target": "3000",
+      "reference": "One bath can use up to 70 gallons of water.",
+      "explanation": "EPA WaterSense says a faucet dripping once per second can waste more than 3,000 gallons in a year. We use 3,000 as its rounded illustrative benchmark, with editorial tolerance. Actual loss depends on drop size.",
+      "fact": "The EPA compares that waste with more than 180 showers.",
+      "sources": [
+        {
+          "url": "https://www.epa.gov/watersense/fix-leak-week",
+          "description": "EPA: a faucet leaking one drip per second can waste more than 3,000 gallons yearly; comparison exceeds 180 showers."
+        },
+        {
+          "url": "https://www.epa.gov/watersense/watersense-kids",
+          "description": "EPA WaterSense gives an upper estimate of 70 gallons for a bath (reference, not every bathtub's capacity)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "U.S. Environmental Protection Agency",
+      "answerDisplay": "value",
+      "low": "2800",
+      "high": "3500"
+    },
+    {
+      "id": "q-us-daily-waste-2018",
+      "text": "U.S. everyday waste: how many pounds per person per day in 2018?",
+      "category": "Everyday Life",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "4.9",
+      "reference": "The total includes materials sent for recycling and composting.",
+      "explanation": "EPA’s 2018 municipal solid-waste total works out to about 4.9 pounds per person per day. It includes homes, shops and institutions, plus recycling and composting. It does not mean each person put that weight into a home trash bin or landfill.",
+      "fact": "Food was the biggest single component of everyday waste sent to American landfills in 2018.",
+      "sources": [
+        {
+          "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/national-overview-facts-and-figures-materials",
+          "description": "EPA: 2018 municipal solid waste totaled 292.4 million U.S. tons, about 4.9 pounds per person daily, including recycled and composted material. Fun fact: EPA’s landfill section identifies food as the largest 2018 municipal landfill component at about 24 percent; this is not all waste generated."
+        },
+        {
+          "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/frequent-questions-regarding-epas-facts-and",
+          "description": "EPA explains the municipal solid-waste category includes everyday discards from households and commercial/institutional sources, rather than all industrial waste."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "U.S. Environmental Protection Agency",
+      "answerDisplay": "value",
+      "low": "4.5",
+      "high": "5.5"
+    },
+    {
+      "id": "q-aluminum-cans-per-pound",
+      "text": "About how many empty 12-ounce soda cans use a pound of aluminum?",
+      "category": "Everyday Life",
+      "difficulty": "easy",
+      "unit": "cans",
+      "target": "34",
+      "reference": "The metal is rolled into very thin sheets before shaping.",
+      "explanation": "The Can Manufacturers Institute uses about 34 beverage cans per pound of aluminum as a manufacturing benchmark. Can designs change and this is an industry estimate, not an exact count for every can size or a guaranteed scrap-yard weight.",
+      "fact": "A used aluminum can can return to a store as a new can in as little as 60 days.",
+      "sources": [
+        {
+          "url": "https://www.cancentral.com/wp-content/uploads/2023/01/ABCs_0.pdf",
+          "description": "Industry educational material: one pound of aluminum makes approximately 34 beverage cans; describes sheet rolling, shaping and lightweighting."
+        },
+        {
+          "url": "https://www.abcrc.com/bring-it-in/aluminum-cans/",
+          "description": "Alberta’s beverage-container recycling operator describes remanufactured cans returning to store shelves in as little as 60 days."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Can Manufacturers Institute",
+      "answerDisplay": "value",
+      "low": "32",
+      "high": "36"
+    },
+    {
+      "id": "q-mlb-longest-homer-2019",
+      "text": "How far, in feet, did MLB track 2019’s longest home run?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "feet",
+      "target": "505",
+      "reference": "New MLB parks must be at least 400 feet to center field.",
+      "explanation": "MLB’s Statcast record for 2019 puts Nomar Mazara’s longest home run at a projected 505 feet. Projected distance estimates where a ball would land without an obstruction, rather than where a fan or stadium structure stopped it.",
+      "fact": "Before games, baseballs get rubbed with special mud to take the shine off the leather.",
+      "sources": [
+        {
+          "url": "https://baseballsavant.mlb.com/savant-player/nomar-mazara-608577",
+          "description": "MLB Statcast player data: 2019 maximum home-run distance 505 feet, ranked first in MLB that year."
+        },
+        {
+          "url": "https://www.mlb.com/glossary/statcast/projected-home-run-distance",
+          "description": "MLB glossary defines projected home-run distance as estimated unobstructed landing distance."
+        },
+        {
+          "url": "https://www.mlb.com/glossary/rules/field-dimensions",
+          "description": "MLB: new parks must have at least 400 feet from home to center field; not a claim that every existing park has that distance."
+        },
+        {
+          "url": "https://abcnews.com/Sports/memo-mlb-require-teams-muddy-ball-exact-technique/story?id=85534018",
+          "description": "ESPN’s report on a league memo describes pre-game baseball preparation using rubbing mud to remove the glossy finish."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Major League Baseball / Statcast",
+      "answerDisplay": "value",
+      "low": "500",
+      "high": "510"
+    },
+    {
+      "id": "q-zamboni-snow-removal-weight",
+      "text": "About how many pounds of snow can a Zamboni remove in a resurfacing?",
+      "category": "Sports",
+      "difficulty": "medium",
+      "unit": "pounds",
+      "target": "2500",
+      "reference": "Its blade shaves only a thin layer off the rink’s surface.",
+      "explanation": "Zamboni’s manufacturer fact sheet says its machine is capable of removing close to 2,500 pounds of compacted snow while resurfacing. This is an approximate capability benchmark for a full resurfacing, not every load or a single straight pass.",
+      "fact": "The first Zamboni was built with surplus military parts, including its engine and axles.",
+      "sources": [
+        {
+          "url": "https://zamboni.com/about/fun-facts/",
+          "description": "Manufacturer fun facts: resurfacing machine capable of removing close to 2,500 pounds of compacted snow."
+        },
+        {
+          "url": "https://zamboni.com/about/frequently-asked-questions-2/",
+          "description": "Manufacturer describes the blade shaving a thin layer and augers moving the shavings into the snow tank (reference)."
+        },
+        {
+          "url": "https://zamboni.com/about/zamboni-archives/patents/",
+          "description": "Manufacturer’s Model A history describes a hand-built chassis using a war-surplus engine and axles."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Zamboni Company",
+      "answerDisplay": "value",
+      "low": "2300",
+      "high": "2700"
+    },
+    {
+      "id": "q-great-pyramid-original-height",
+      "text": "How many feet tall was the Great Pyramid when newly built?",
+      "category": "History",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "481",
+      "reference": "The Statue of Liberty, ground to torch, is 305 feet tall.",
+      "explanation": "Egypt’s Ministry of Tourism and Antiquities gives the Great Pyramid’s original height as 146.5 meters, about 481 feet. We ask about its completed ancient form, rather than its lower present-day height.",
+      "fact": "The pyramid once had a smooth white limestone covering polished to a shine.",
+      "sources": [
+        {
+          "url": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
+          "description": "Ministry: original height 146.5 meters; exterior originally covered in high-quality limestone casing."
+        },
+        {
+          "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+          "description": "NPS: Statue of Liberty ground-to-torch height is 305 feet 1 inch, including its pedestal (reference)."
+        },
+        {
+          "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza",
+          "description": "National Museums Scotland’s actual casing-stone collection account describes fine white limestone polished until it shone."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Egypt’s Ministry of Tourism and Antiquities",
+      "answerDisplay": "value",
+      "low": "475",
+      "high": "485"
+    },
+    {
+      "id": "q-great-wall-all-eras-length",
+      "text": "China’s Great Wall system, all eras: about how many miles in total?",
+      "category": "History",
+      "difficulty": "hard",
+      "unit": "miles",
+      "target": "13171",
+      "reference": "Earth is about 25,000 miles around at the equator.",
+      "explanation": "China’s 2012 national survey recorded 21,196.18 kilometers, about 13,171 miles, for the Great Wall system across eras. This includes branches and associated defensive sections, not one continuous masonry wall or only the Ming-era walls.",
+      "fact": "The Great Wall is too thin to see from the Moon with the naked eye.",
+      "sources": [
+        {
+          "url": "https://wwj.beijing.gov.cn/bjww/resource/cms/article/bjww_362762/10985749/2021051314333734528.pdf",
+          "description": "Beijing heritage bureau account of the national 2012 survey: total Great Wall heritage system 21,196.18 km across eras, including walls, trenches and associated defenses."
+        },
+        {
+          "url": "https://education.nationalgeographic.org/resource/equator/",
+          "description": "National Geographic: Earth’s equatorial circumference is 40,075 km / 24,901 miles, rounded to about 25,000 in the reference."
+        },
+        {
+          "url": "https://esrs.jsc.nasa.gov/FAQ/",
+          "description": "NASA’s astronaut-photography FAQ states the Great Wall is not visible with the naked eye from the Moon."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Beijing Municipal Cultural Heritage Bureau",
+      "answerDisplay": "value",
+      "low": "13000",
+      "high": "13400"
+    },
+    {
+      "id": "q-horseshoe-falls-water-flow",
+      "text": "About how many gallons flow over Niagara’s Horseshoe Falls each second?",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "unit": "U.S. gallons",
+      "target": "680000",
+      "reference": "One bath can use up to 70 gallons of water.",
+      "explanation": "Niagara Falls State Park quotes 681,750 gallons per second for Horseshoe Falls; we round that benchmark to about 680,000. Flow varies with season and power diversions. This is the Horseshoe section, not the combined flow of all three falls.",
+      "fact": "The falls used to be about seven miles farther downstream; erosion has slowly moved the brink upstream.",
+      "sources": [
+        {
+          "url": "https://www.niagarafallsstatepark.com/park-information/amazing-niagara-facts/",
+          "description": "Park facts: Horseshoe Falls flow benchmark 681,750 gallons each second, distinguished from American and Bridal Veil Falls. Fun fact: Niagara Falls State Park describes the falls’ former position seven miles downriver and upstream erosion over more than 12,000 years."
+        },
+        {
+          "url": "https://www.niagarafallsusa.com/the-source/american-horseshoe-and-bridal-veil-falls-a-primer/",
+          "description": "Destination Niagara USA explains the separate falls and that hydroelectric diversions affect flow."
+        },
+        {
+          "url": "https://www.epa.gov/watersense/watersense-kids",
+          "description": "EPA WaterSense gives an upper estimate of 70 gallons for a bath (reference, not every bathtub's capacity)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Niagara Falls State Park",
+      "answerDisplay": "value",
+      "low": "600000",
+      "high": "750000"
+    },
+    {
+      "id": "q-everest-above-sea-level-height",
+      "text": "How many feet above sea level is Mount Everest’s summit?",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "unit": "feet",
+      "target": "29032",
+      "reference": "Passenger jets often cruise at around 35,000 feet.",
+      "explanation": "Guinness reports the joint 2020 Nepal–China survey height as 8,848.86 meters, roughly 29,032 feet above sea level. This is elevation above sea level, not the climb from a particular base camp.",
+      "fact": "Rocks near Everest’s summit contain fossils of ancient sea creatures.",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/highest-mountain",
+          "description": "Guinness: joint 2020 survey height 8,848.86 meters / 29,031 feet 8 inches above sea level."
+        },
+        {
+          "url": "https://ntrs.nasa.gov/api/citations/20050170447/downloads/20050170447.pdf",
+          "description": "NASA contractor study describes conventional transport aircraft cruising at typically 35,000 feet (reference, not every flight)."
+        },
+        {
+          "url": "https://www.montana.edu/everest/resources/documents/lesson03/Lesson03_Sea_Floor_to_Summit.pdf",
+          "description": "Montana State’s Everest Education Expedition describes fossil-bearing marine limestones in the summit pyramid, deposited in the ancient Tethys Ocean."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Guinness World Records",
+      "answerDisplay": "value",
+      "low": "29000",
+      "high": "29100"
+    },
+    {
+      "id": "q-cumulus-cloud-water-model",
+      "text": "A cloud roughly 0.6 mile on each side holds how many pounds of water?",
+      "category": "Nature",
+      "difficulty": "hard",
+      "unit": "pounds",
+      "target": "1100000",
+      "reference": "Think of fog: tiny water droplets spread through lots of air.",
+      "explanation": "USGS models a fluffy cumulus cloud one kilometer wide, long and tall—roughly 0.6 mile per side—with about 0.5 gram of liquid droplets per cubic meter. That gives about 1.1 million pounds of water. This is an illustrative model, not the weight of every cloud or of all its air.",
+      "fact": "Clouds can hold tiny liquid droplets even when the air is below freezing.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh",
+          "description": "USGS illustrative model: 1 km³ cumulus cloud, 0.5 gram of droplets per m³, totaling 500,000 kg / about 1.1 million pounds of liquid water."
+        },
+        {
+          "url": "https://www.weather.gov/zme/safety_cigvis",
+          "description": "National Weather Service explains fog as tiny condensed droplets forming a cloud at ground level (reference)."
+        },
+        {
+          "url": "https://www.weather.gov/zme/safety_ice",
+          "description": "NWS explains supercooled cloud water: liquid droplets at below-freezing air temperatures, which can freeze onto aircraft surfaces."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "U.S. Geological Survey",
+      "answerDisplay": "value",
+      "low": "900000",
+      "high": "1300000"
+    },
+    {
+      "id": "q-colorado-1921-record-snowfall",
+      "text": "Colorado’s 1921 record snowfall: how many inches fell in 24 hours?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "inches",
+      "target": "75.8",
+      "reference": "A basketball rim is 120 inches above the floor.",
+      "explanation": "The National Weather Service’s weather-extremes table records 75.8 inches at Silver Lake, Colorado, in the 24 hours spanning April 14–15, 1921. This counts fresh snowfall across a full 24-hour period, not settled ground depth or just one calendar date.",
+      "fact": "Snow can turn straight into water vapor without melting first.",
+      "sources": [
+        {
+          "url": "https://www.weather.gov/media/wrh/online_publications/TMs/TM-28.pdf",
+          "description": "NWS Weather Extremes, Table 8: Colorado, Silver Lake, 75.8 inches during April 14/15, 1921; greatest snowfall in 24 hours."
+        },
+        {
+          "url": "https://cdn.nba.com/manage/2026/01/Official-2025-26-NBA-Playing-Rules.pdf",
+          "description": "NBA official equipment specifications put the top of the basket ring 10 feet above the floor (reference)."
+        },
+        {
+          "url": "https://www.usgs.gov/water-science-school/science/sublimation-and-water-cycle",
+          "description": "USGS explains sublimation as snow or ice changing directly to water vapor without first becoming liquid."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "National Weather Service",
+      "answerDisplay": "value",
+      "low": "75",
+      "high": "77"
+    },
+    {
+      "id": "q-global-lightning-flash-rate",
+      "text": "About how many lightning flashes happen worldwide each second?",
+      "category": "Nature",
+      "difficulty": "medium",
+      "unit": "flashes",
+      "target": "44",
+      "reference": "As many as 2,000 thunderstorms can be active worldwide at once.",
+      "explanation": "NASA’s Optical Transient Detector study estimated 44 ± 5 lightning flashes per second worldwide. It combines flashes within clouds and between clouds and ground. Our scoring interval follows that reported uncertainty; a flash is not each individual return stroke.",
+      "fact": "The air in lightning’s path can briefly be hotter than the surface of the Sun.",
+      "sources": [
+        {
+          "url": "https://ntrs.nasa.gov/search.jsp?R=20020051098",
+          "description": "Original global satellite study: 44 ± 5 lightning flashes per second, intracloud and cloud-to-ground combined; uncertainty primarily concerns detection efficiency."
+        },
+        {
+          "url": "https://www.noaa.gov/jetstream/lightning",
+          "description": "NOAA: as many as 2,000 thunderstorms at a time; global lightning rate rounded to about 40 flashes per second."
+        },
+        {
+          "url": "https://www.weather.gov/safety/lightning-temperature",
+          "description": "NWS explains lightning heats the surrounding air to temperatures above the Sun’s surface; the heated air, not electrical charge itself, has that temperature."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "NASA / Optical Transient Detector study",
+      "answerDisplay": "value",
+      "low": "39",
+      "high": "49"
+    },
+    {
+      "id": "q-large-oak-yearly-water",
+      "text": "About how many gallons can a large oak release into the air yearly?",
+      "category": "Nature",
+      "difficulty": "hard",
+      "unit": "U.S. gallons",
+      "target": "40000",
+      "reference": "One bath can use up to 70 gallons of water.",
+      "explanation": "USGS uses a large oak releasing 40,000 gallons in a year as an example of transpiration: water moving through a plant and evaporating from its leaves. Tree size, weather and growing season matter; our scoring tolerance is not a universal biological range.",
+      "fact": "Some oaks get their start from acorns squirrels buried but never came back for.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+          "description": "USGS: a large oak can transpire 40,000 gallons per year; transpiration varies with weather, plant characteristics and other conditions."
+        },
+        {
+          "url": "https://www.epa.gov/watersense/watersense-kids",
+          "description": "EPA WaterSense gives an upper estimate of 70 gallons for a bath (reference, not every bathtub's capacity)."
+        },
+        {
+          "url": "https://ask.extension.org/kb/faq.php?id=921601",
+          "description": "Cooperative Extension’s squirrel-caching explanation describes abandoned buried acorns helping establish native white oaks."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "U.S. Geological Survey",
+      "answerDisplay": "value",
+      "low": "30000",
+      "high": "50000"
+    },
+    {
+      "id": "q-a380-fuel-capacity",
+      "text": "How many gallons of fuel can the giant double-decker A380 hold?",
+      "category": "Everyday Life",
+      "difficulty": "hard",
+      "unit": "U.S. gallons",
+      "target": "85472",
+      "reference": "One road fuel tanker example holds 9,500 gallons.",
+      "explanation": "Airbus’s A380-800 airport-planning specifications list usable fuel capacity as 323,546 liters, or 85,472 U.S. gallons. This asks about capacity, not the fuel loaded for every journey. The scoring interval allows rounding.",
+      "fact": "The A380 rolls on 22 wheels, including two under its nose.",
+      "sources": [
+        {
+          "url": "https://www.airbus.com/sites/default/files/2021-11/Airbus-Aircraft-AC-A380.pdf",
+          "description": "Airbus A380-800 aircraft characteristics, general characteristics table: usable fuel capacity 323,546 liters / 85,472 U.S. gallons. Fun fact: Airbus landing-gear description: two four-wheel wing bogies, two six-wheel body bogies and a twin-wheel nose gear; 2×4 + 2×6 + 2 = 22."
+        },
+        {
+          "url": "https://www.eztrailer.net/pdf/Aluminum-Elliptical-Double-Taper1.pdf",
+          "description": "Heil manufacturer specification hosted by a trailer dealer: a full-size petroleum transport trailer configuration has nominal 9,500-gallon capacity (one reference example, not every tanker)."
+        }
+      ],
+      "verifiedAt": "2026-12-01",
+      "status": "approved",
+      "answerSource": "Airbus",
+      "answerDisplay": "value",
+      "low": "83000",
+      "high": "87000"
     }
   ]
 }

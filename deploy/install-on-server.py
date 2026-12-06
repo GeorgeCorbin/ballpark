@@ -31,6 +31,9 @@ if not (root/'.git').exists():
     if any(root.iterdir()):raise SystemExit('Refusing to replace an unexpected nonempty application directory')
     run(['sudo','-u','ballpark','git','clone','--branch','main','/tmp/ballpark.bundle',str(root)])
 else:
+    # chmod changes must not block source updates; actual content edits still do.
+    run(['sudo','-u','ballpark','git','-C',str(root),'diff','--summary'])
+    run(['sudo','-u','ballpark','git','-C',str(root),'config','core.fileMode','false'])
     run(['sudo','-u','ballpark','git','-C',str(root),'fetch','/tmp/ballpark.bundle','main'])
     existing=subprocess.run(['sudo','-u','ballpark','git','-C',str(root),'show-ref','--verify','--quiet','refs/heads/main']).returncode==0
     if existing:
@@ -58,7 +61,9 @@ run(['npm','install','--global','--prefix','/usr/local','pm2'])
 pm2=['sudo','-u','ballpark','env','HOME=/var/lib/ballpark','PM2_HOME=/var/lib/ballpark/.pm2','BALLPARK_DIR=/srv/ballpark','PORT=3001','/usr/local/bin/pm2']
 # After recovery PM2 may serve an immutable snapshot. Recreate the named app
 # explicitly when changing cwd; PM2 reload alone can retain the old directory.
-apps=json.loads(subprocess.check_output([*pm2,'jlist']))
+# PM2 can print a CLI/daemon version notice before JSON after npm upgrades.
+# Quiet mode suppresses notices while jlist still writes its JSON payload.
+apps=json.loads(subprocess.check_output([*pm2,'jlist','--silent']))
 if any(app.get('name')=='ballpark' and app.get('pm2_env',{}).get('pm_cwd')!=str(root) for app in apps):
     run([*pm2,'delete','ballpark'])
 run([*pm2,'startOrReload','deploy/ecosystem.config.cjs','--update-env'],cwd=root)

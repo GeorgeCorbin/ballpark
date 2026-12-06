@@ -10,6 +10,8 @@ for (const [width,unit] of [[1440,'orbits'],[320,'orbits'],[320,'quadrillion ant
   });
   await page.goto('/');await page.getByRole('button',{name:'Play today’s game'}).click();
   const field=page.getByLabel('Your educated guess');await expect(field).toBeVisible();
+  const labels=await page.locator('.play-header>span,.play-at-bat>span,.play-input-caption,.play-reference-button strong,.play-reference-button>span,.play-question .play-primary').evaluateAll(els=>els.map(el=>({text:el.textContent,size:parseFloat(getComputedStyle(el).fontSize)})));
+  for(const label of labels)expect(label.size,label.text??'question label').toBeGreaterThanOrEqual(10);
   const unitField=page.locator('#guess-unit');
   const before=await unitField.evaluate(el=>{
    const s=getComputedStyle(el),r=el.getBoundingClientRect();

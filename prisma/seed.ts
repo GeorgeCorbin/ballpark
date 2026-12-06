@@ -10,7 +10,8 @@ import { autoScheduleEnabled, ensureChallenge } from '../lib/game/schedule';
  * Syncs the editorial question bank in content/questions.json into the database,
  * then makes sure today's challenge exists. Safe to re-run on every deploy:
  * - New questions are created; unscheduled questions are updated to match the file.
- * - Scheduled questions are never edited (scores depend on them). Change the id to revise one.
+ * - Scheduled questions keep their scoring and gameplay content. Post-answer
+ *   facts, source lists and answer presentation can be improved in place.
  * - Retired ids are deleted if never scheduled and still drafts; otherwise they
  *   are only removed from rotation, so past results keep their questions.
  * - Questions created in the admin studio (ids not in the file) are left alone.
@@ -20,7 +21,7 @@ const fileSchema = z.object({
   retired: z.array(z.string()),
   questions: z.array(questionSchema.safeExtend({ id: z.string().regex(/^[a-z0-9-]+$/) })),
 });
-const contentFields = ['text', 'category', 'difficulty', 'unit', 'target', 'low', 'high', 'reference', 'explanation', 'fact', 'sources', 'status', 'eligible'] as const;
+const contentFields = ['text', 'category', 'difficulty', 'unit', 'target', 'low', 'high', 'reference', 'explanation', 'status', 'eligible'] as const;
 
 function load() {
   const raw = JSON.parse(readFileSync(join(process.cwd(), 'content/questions.json'), 'utf8'));
@@ -49,9 +50,9 @@ async function main() {
       const existing = await tx.question.findUnique({ where: { id }, include: { _count: { select: { slots: true } } } });
       if (!existing) { await tx.question.create({ data: { id, ...data } }); created++; continue; }
       if (!existing._count.slots) { await tx.question.update({ where: { id }, data }); updated++; continue; }
-      // Presentation can improve on scheduled questions without changing their
-      // target, scoring bounds, or any recorded result.
-      await tx.question.update({where:{id},data:{answerDisplay:data.answerDisplay,answerSource:data.answerSource}});
+      // These fields are revealed only after submission and do not participate
+      // in scoring. Refresh them even when the question has already been played.
+      await tx.question.update({where:{id},data:{answerDisplay:data.answerDisplay,answerSource:data.answerSource,fact:data.fact,sources:data.sources}});
       const changed = contentFields.some(k => JSON.stringify(existing[k] ?? null) !== JSON.stringify(data[k] ?? null));
       if (changed) { console.warn(`Skipped ${id}: it has been scheduled, so its content is locked. Give the revision a new id.`); locked++; }
     }
@@ -59,7 +60,9 @@ async function main() {
       const q = await tx.question.findUnique({ where: { id }, include: { slots: { include: { challenge: { select: { date: true } } } } } });
       if (!q) continue;
       if (!q.slots.length && q.status === 'draft') { await tx.question.delete({ where: { id } }); deleted++; continue; }
-      if (q.slots.some(s => s.challenge.date >= today)) { console.warn(`Kept ${id} in rotation: it is scheduled for today or later.`); continue; }
+      // Eligibility controls future selection, not existing slots or scores.
+      // Retire immediately even when today's immutable lineup contains it.
+      if (q.slots.some(s => s.challenge.date >= today)) console.warn(`Retiring ${id} from future selection; its existing scheduled slots are preserved.`);
       if (q.eligible) { await tx.question.update({ where: { id }, data: { eligible: false } }); withdrawn++; }
     }
   }, {timeout: 15000});
