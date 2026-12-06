@@ -7,7 +7,7 @@ See the [question writing guide](QUESTION-GUIDE.md) for question types, categori
 1. Questions live in `content/questions.json`. Each has a stable `id` (lowercase letters, digits, hyphens), text, category, difficulty (`easy`, `medium`, `hard`), unit, target, optional `low`/`high` accepted range, reference, explanation, fact, sources, `verifiedAt` and `status`.
 2. `npm run db:seed` (run on every deploy) validates the file with the same rules as the admin studio and syncs it:
    - New ids are created. Unscheduled questions are updated to match the file.
-   - Scheduled questions are locked because scores depend on them. The `answerSource` publisher and `answerDisplay` presentation fields may still be updated without changing scoring. The seed warns and skips edits. To revise one, retire the old id and add the new version under a new id.
+   - Scheduled questions keep their gameplay and scoring content. Only post-answer `fact`, `sources`, `answerSource` and `answerDisplay` may be refreshed in place. The seed warns and skips edits to protected fields, including question text, target, range and reference. To revise those, retire the old id and add the new version under a new id. Improving a bonus fact does not alter saved guesses, scores or lineups.
    - Ids under `retired` are deleted if they were never scheduled and are still drafts. Otherwise they leave future selection immediately but stay in the database, so past results still display. Existing scheduled slots, including today's, are preserved.
    - Questions created in `/admin` (ids not in the file) are left alone.
    - `status: "approved"` questions in the file are published automatically; drafts and `review` items are not.
@@ -65,3 +65,9 @@ The owner supplied the original numbered brainstorm. It is now preserved unchang
 The 46 additions bring the approved bank from **145 to 191**, preserving every earlier record and scheduled lineup. The deployment seed adds them to the eligible, never-used-first pool for future unscheduled dates. The [readable review and complete additions table](ORIGINAL-300-REVIEW.md) includes final wording, answers and publisher links. Each new ledger entry records the seven checks, its research sources and any derived calculation.
 
 Important corrections include pinning the paper-plane duration to its new 2026 record, keeping the pumpkin record explicitly in 2025, identifying the giant Disney jigsaw without a stale largest-puzzle claim, replacing unsupported Oreo sales with dated manufacturer production, and defining Coca-Cola's brands and serving size before the guess. Conflicting album-sales totals, undefined package sizes and near-duplicate tasks remain excluded. Rejected candidates are review records, not fabricated database drafts or silently eligible questions.
+
+## Bonus-fact review of the recent additions
+
+All **84 retained questions** from the original 300 received a separate fun-fact review: **40 missing facts added, 36 weak facts replaced and 8 retained**. The bank still contains **191 questions**. Each fact offers a specific extra discovery, carries supporting evidence in the question’s sources, and fits the reveal in one sentence of at most 160 characters. See the [complete readable review](FUN-FACT-REVIEW.md) and [before/after audit](../content/reviews/fun-facts.json). Fact-review timestamps are recorded separately from the original answer-verification dates.
+
+The real-content tests also check that these reviewed facts are present, carry their evidence, and will not be cut short by the reveal’s first-sentence teaser. Automated checks enforce the presentation contract; they cannot judge whether a claim is true or interesting.

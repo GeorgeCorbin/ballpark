@@ -2339,7 +2339,7 @@
       "target": "236",
       "reference": "Friends ran for 10 seasons.",
       "explanation": "Warner Bros. lists 236 original episodes across ten seasons. Some streaming libraries combine multipart broadcasts into fewer entries; we also give full accuracy for 234 to 236. The later unscripted cast reunion is separate.",
-      "fact": "A streaming episode count can differ when two original parts are combined.",
+      "fact": "The cast filmed at the famous opening-credits fountain only twice.",
       "sources": [
         {
           "url": "https://press.wbd.com/us/media-release/one-where-they-got-back-together",
@@ -2348,6 +2348,10 @@
         {
           "url": "https://www.hulu.com/series/friends-5448d350-f8c7-4951-a4c1-1a580e738753",
           "description": "Hulu lists ten seasons and 234 library entries; this is why the question specifies original episodes."
+        },
+        {
+          "url": "https://www.wbstudiotour.com/news/see-the-real-friends-fountain/",
+          "description": "Warner Bros. Studio Tour says the cast shot at the opening-credits fountain only twice."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2366,7 +2370,7 @@
       "target": "19.65",
       "reference": "Deathly Hallows Part 2 alone runs just over two hours.",
       "explanation": "Warner Home Video's eight-film collection is listed at 1,179 minutes, or 19 hours 39 minutes, including credits. We accept 19 to 21 hours for this approximate original-film marathon; extended editions, extras and spin-offs are excluded.",
-      "fact": "That is almost an entire day of films before taking any breaks.",
+      "fact": "The floating candles were first attempted with real flames suspended on wires, before the team turned to CGI.",
       "sources": [
         {
           "url": "https://www.target.com/p/-/A-13810603",
@@ -2379,6 +2383,10 @@
         {
           "url": "https://www.harrypotter.com/discover/films",
           "description": "Official Harry Potter film list distinguishes the eight Harry Potter films from Fantastic Beasts."
+        },
+        {
+          "url": "https://www.wbstudiotour.co.uk/the-experience/explore-the-tour/sets/the-great-hall/",
+          "description": "Studio Tour: designers first tried candle-shaped tubes containing spirit oil suspended by wires, before using CGI."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2424,7 +2432,7 @@
       "target": "70",
       "reference": "A basketball hoop is 10 feet off the floor.",
       "explanation": "Disney describes Rapunzel's magical golden hair in Tangled as 70 feet long. This is the film's stated character detail, not a measurement of a real person's hair.",
-      "fact": "Imagine laying that tower-length hair along the ground.",
+      "fact": "Animators gave Rapunzel more than 100,000 strands of hair to bring to life.",
       "sources": [
         {
           "url": "https://www.disneyanimation.com/films/tangled/",
@@ -2433,6 +2441,10 @@
         {
           "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/",
           "description": "NBA Rule 1: the upper edge of the basket ring is 10 feet above the floor (reference)."
+        },
+        {
+          "url": "https://chipandco.com/a-chat-with-tangled-directors-byron-howard-and-nathan-greno-part-2-22666/",
+          "description": "First-hand interview: director Byron Howard says Rapunzel’s hair has over 100,000 strands."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2449,11 +2461,11 @@
       "target": "150",
       "reference": "The United Nations has 193 member countries.",
       "explanation": "Sesame Workshop's 50th-anniversary announcement in 2019 said the program reached children in 150 countries. The date matters: this is that reported reach, not a current count of countries or local productions.",
-      "fact": "The same announcement reported more than 70 languages.",
+      "fact": "By its 50th anniversary, Sesame Street reached children in more than 70 languages.",
       "sources": [
         {
           "url": "https://sesameworkshop.org/about-us/press-room/sesame-street-celebrates-50-years-and-counting/",
-          "description": "Sesame Workshop 2019 anniversary announcement: 150 countries and more than 70 languages."
+          "description": "Sesame Workshop 2019 anniversary announcement: 150 countries and more than 70 languages. Fun fact: Sesame Workshop’s 50th-anniversary release: over 70 languages and 150 countries."
         },
         {
           "url": "https://www.un.org/en/about-us",
@@ -2476,11 +2488,11 @@
       "target": "700",
       "reference": "An NBA basketball court is 94 feet long.",
       "explanation": "Associate producer Joe Lewis told ABC that the 2024 Oscars used 700 linear feet of carpet. Other years can differ, so this question names 2024. We accept 680 to 720 feet.",
-      "fact": "That is longer than seven NBA basketball courts.",
+      "fact": "The Oscars carpet was champagne-colored in 2023, then returned to red in 2024.",
       "sources": [
         {
           "url": "https://abc13.com/post/oscars-2024-academy-awards-red-carpet-joe-lewis/14504657/",
-          "description": "ABC interview with Oscars associate producer Joe Lewis: 700 linear feet of carpet for the 2024 ceremony."
+          "description": "ABC interview with Oscars associate producer Joe Lewis: 700 linear feet of carpet for the 2024 ceremony. Fun fact: ABC’s interview with the carpet producer describes the red carpet returning after the previous year’s champagne-colored carpet."
         },
         {
           "url": "https://jr.nba.com/interactive-court/",
@@ -2503,11 +2515,15 @@
       "target": "10.168008",
       "reference": "The Eras Tour ran for 149 shows.",
       "explanation": "Guinness records 10,168,008 total attendances across the tour's 149 performances, about 10.17 million. These are admissions, not a count of different people: someone attending twice contributes twice. We accept 10 to 10.4 million.",
-      "fact": "The tour visited 21 countries.",
+      "fact": "A seismologist recorded shaking from Taylor’s Seattle concerts and dubbed it a “Swift Quake”.",
       "sources": [
         {
           "url": "https://www.guinnessworldrecords.com/world-records/775987-highest-attendance-for-a-music-tour-by-a-female-artist",
           "description": "Guinness: total attendance 10,168,008 across 149 performances in 21 countries, March 2023 to December 2024."
+        },
+        {
+          "url": "https://news.wwu.edu/wwu-seismologist-captures-swift-quake-story-goes-global",
+          "description": "WWU seismologist Jackie Caplan-Auerbach recorded concert-related signals near Lumen Field during the Seattle Eras Tour shows."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2526,7 +2542,7 @@
       "target": "189",
       "reference": "A basketball hoop is 10 feet off the floor.",
       "explanation": "Walt Disney World lists Cinderella Castle in Florida's Magic Kingdom at 189 feet. Naming Disney World avoids confusing it with castles at other Disney parks.",
-      "fact": "Inside, glass mosaics tell Cinderella’s story.",
+      "fact": "The castle’s storybook mosaics include pieces made with real gold and silver.",
       "sources": [
         {
           "url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/cinderella-castle/",
@@ -2535,6 +2551,10 @@
         {
           "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/",
           "description": "NBA Rule 1: the upper edge of the basket ring is 10 feet above the floor (reference)."
+        },
+        {
+          "url": "https://plandisney.disney.go.com/question/able-walk-cinderellas-castle-without-having-dinning-328904/",
+          "description": "Disney-hosted planDisney describes mosaic pieces made with 14-karat gold and silver."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2553,7 +2573,7 @@
       "target": "9.75",
       "reference": "A teaspoon of sugar weighs about 4 grams.",
       "explanation": "Coca-Cola lists 39 grams of sugar in a U.S. 12-fluid-ounce can. Using the American Heart Association's approximate 4 grams per teaspoon gives 9.75 teaspoons, roughly ten. We accept 9 to 10.5; spoon measures are approximate.",
-      "fact": "That is a lot to picture spooning into one small drink.",
+      "fact": "Astronauts tested Coca-Cola in space using a specially designed can in 1985.",
       "sources": [
         {
           "url": "https://www.coca-cola.com/us/en/about-us/faq/how-much-sugar-is-in-coca-cola",
@@ -2562,6 +2582,10 @@
         {
           "url": "https://www.heart.org/en/healthy-living/healthy-eating/healthy-food-facts",
           "description": "American Heart Association: a teaspoon of sugar is about 4 grams (reference and conversion)."
+        },
+        {
+          "url": "https://www.si.edu/object/nasm_A19850814000",
+          "description": "Smithsonian’s STS 51-F Coca-Cola can record describes the 1985 carbonated-drink dispensing experiment."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2580,7 +2604,7 @@
       "target": "6.5",
       "reference": "A large-breed calf’s milk ration can be 1¼–1½ gallons daily.",
       "explanation": "American Dairy Association North East gives an average U.S. dairy cow's daily production as 6 to 7 gallons. It varies with breed, feed, health and stage of lactation. This is a published typical range, not a promise about every cow.",
-      "fact": "Daily production changes through a cow’s lactation.",
+      "fact": "A cow has one stomach with four compartments for processing its food.",
       "sources": [
         {
           "url": "https://americandairy.com/dairy-farms/dairy-facts/",
@@ -2589,6 +2613,10 @@
         {
           "url": "https://extension.psu.edu/whole-milk-considerations",
           "description": "Penn State Extension discusses 5–6 U.S. quarts of whole milk daily for large-breed calves, equivalent to 1.25–1.5 gallons (reference)."
+        },
+        {
+          "url": "https://extension.msstate.edu/sites/default/files/publications/P2503_web.pdf",
+          "description": "Mississippi State Extension: cattle are true ruminants with one stomach containing four compartments."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2607,7 +2635,7 @@
       "target": "3010",
       "reference": "A U.S. gallon of ice cream must weigh at least 4½ pounds.",
       "explanation": "Guinness records Kemps' 2014 scoop at 3,010 pounds. It was 6 feet 2 inches wide and 5 feet 6 inches tall, so 'six-foot-wide' is a rounded scale clue. We accept 2,900 to 3,100 pounds. The question asks about that scoop, not an unspecified serving.",
-      "fact": "The strawberry ice cream was served free to festival visitors.",
+      "fact": "Five snow sculptors helped shape the giant scoop from hundreds of ice-cream containers.",
       "sources": [
         {
           "url": "https://www.guinnessworldrecords.com/world-records/largest-scoop-of-ice-cream",
@@ -2616,6 +2644,10 @@
         {
           "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/xhtml/CFR-2025-title21-vol2-part135.html",
           "description": "FDA 21 CFR 135.110: ice cream weighs at least 4.5 pounds per U.S. gallon (reference)."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2014/7/grab-a-spoon-largest-ice-cream-scoop-record-broken-58853",
+          "description": "Guinness describes five nationally ranked snow sculptors assembling the record scoop from 733 containers."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2634,7 +2666,7 @@
       "target": "800",
       "reference": "Corn kernels often grow in 16–18 rows around the cob.",
       "explanation": "Iowa Corn gives about 800 kernels on a typical ear in its corn-production facts. Ear size and variety vary; this is a field-corn benchmark, not a fixed count for every sweetcorn cob. Our 500–900 scoring tolerance is editorial, not a source-reported range.",
-      "fact": "Those kernels are arranged in rows, rather than scattered randomly.",
+      "fact": "Corn usually grows an even number of rows of kernels.",
       "sources": [
         {
           "url": "https://www.iowacorn.org/corn-facts-faq/",
@@ -2643,6 +2675,10 @@
         {
           "url": "https://www.agry.purdue.edu/ext/corn/pubs/corn-06.htm",
           "description": "Purdue Extension: harvested ears typically have 16–18 kernel rows (reference)."
+        },
+        {
+          "url": "https://extension.umn.edu/agriculture/crop-production/corn/pre-harvest-considerations-for-corn",
+          "description": "University of Minnesota’s corn yield instructions note that rows per ear are an even number."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2661,7 +2697,7 @@
       "target": "36",
       "reference": "A U.S. gallon fills 16 measuring cups.",
       "explanation": "UMass Extension gives approximately 36 apples for a gallon of cider. Apple size and juice yield vary, so we use 30–40 as an editorial scoring tolerance around that benchmark, not as a published biological range.",
-      "fact": "The number depends on both apple size and how much juice is extracted.",
+      "fact": "Orchards copy favorite apple varieties by grafting branches, because seeds don’t reliably grow the same apples.",
       "sources": [
         {
           "url": "https://www.umass.edu/agriculture-food-environment/nutrition/publications-resources/harvest-of-month/apples",
@@ -2670,6 +2706,10 @@
         {
           "url": "https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies",
           "description": "NIST household measure equivalencies: one U.S. gallon equals 16 cups (reference)."
+        },
+        {
+          "url": "https://www.fda.gov/media/144940/download",
+          "description": "FDA Science and Our Food Supply explains that apple seeds do not reproduce the same variety; growers graft buds or cuttings to preserve it."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2688,11 +2728,11 @@
       "target": "18",
       "reference": "A U.S. dollar bill is just over 6 inches long.",
       "explanation": "San Diego Zoo describes the giraffe's tongue as 18 inches long. Individuals vary; we accept 16 to 20 inches around this published benchmark. This is tongue length, not the animal's neck length.",
-      "fact": "Its flexible lips and tongue help it reach leaves around thorns.",
+      "fact": "Giraffes have thick, sticky saliva that coats thorns they might swallow.",
       "sources": [
         {
           "url": "https://animals.sandiegozoo.org/animals/giraffe",
-          "description": "San Diego Zoo: an 18-inch tongue and prehensile lips help giraffes feed around thorns."
+          "description": "San Diego Zoo: an 18-inch tongue and prehensile lips help giraffes feed around thorns. Fun fact: San Diego Zoo: giraffes’ thick, sticky saliva coats thorns they may swallow."
         },
         {
           "url": "https://www.bep.gov/media/1081/download?inline=",
@@ -2715,7 +2755,7 @@
       "target": "30",
       "reference": "A basketball hoop is 10 feet off the floor.",
       "explanation": "National Geographic Kids describes kangaroo leaps reaching about 30 feet. This is a long leap, not the distance of every normal hop. We accept 28 to 32 feet around that rounded benchmark.",
-      "fact": "Kangaroo groups are called mobs.",
+      "fact": "A kangaroo uses its muscular tail like a fifth leg when it walks slowly.",
       "sources": [
         {
           "url": "https://kids.nationalgeographic.com/animals/mammals/facts/kangaroo",
@@ -2728,6 +2768,10 @@
         {
           "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/",
           "description": "NBA Rule 1: the upper edge of the basket ring is 10 feet above the floor (reference)."
+        },
+        {
+          "url": "https://www.unsw.edu.au/newsroom/news/2014/07/kangaroos-use-tail-as-fifth-leg",
+          "description": "Research co-authors at UNSW describe force measurements showing the tail propels and powers slow kangaroo walking like a fifth leg."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2746,7 +2790,7 @@
       "target": "5",
       "reference": "A brisk hour-long walk covers about 3 miles.",
       "explanation": "Smithsonian's National Zoo says a lion's roar can be heard up to 5 miles away. Conditions affect sound travel, so this is a reported reach, not a guaranteed distance for every roar.",
-      "fact": "Female lions roar too.",
+      "fact": "Lion cubs start life with spotty coats.",
       "sources": [
         {
           "url": "https://nationalzoo.si.edu/animals/lion",
@@ -2755,6 +2799,10 @@
         {
           "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
           "description": "NHS: a brisk walking pace is about 3 mph; one hour therefore covers about 3 miles (reference)."
+        },
+        {
+          "url": "https://animals.sandiegozoo.org/animals/lion",
+          "description": "San Diego Zoo describes newborn cubs with dark rosette-shaped spots, or sometimes stripes."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2773,7 +2821,7 @@
       "target": "193",
       "reference": "Giant tortoises can live for more than 100 years.",
       "explanation": "Guinness estimates Jonathan's birth at around 1832, making him about 193 in 2025. His birth was not recorded; the estimate uses evidence that he was already fully grown when he arrived on Saint Helena. We accept 190–200 as an editorial tolerance, not an exact birth-age claim.",
-      "fact": "Old photographs help support the age estimate.",
+      "fact": "Jonathan celebrated his 190th birthday with a cake made from salad.",
       "sources": [
         {
           "url": "https://www.guinnessworldrecords.com/world-records/781745-oldest-tortoise",
@@ -2782,6 +2830,10 @@
         {
           "url": "https://animals.sandiegozoo.org/animals/galapagos-giant-tortoise",
           "description": "San Diego Zoo: many giant tortoises have lived for well over 100 years (reference)."
+        },
+        {
+          "url": "https://www.ideastream.org/npr-news/2022-12-07/jonathan-the-worlds-oldest-tortoise-marks-his-190th-with-fanfare-and-salad-cake",
+          "description": "NPR’s December 2022 report describes Jonathan’s birthday celebration and tortoise-friendly salad cake."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2800,7 +2852,7 @@
       "target": "4.5",
       "reference": "For comparison, a person might hold a breath for 90 seconds.",
       "explanation": "The Australian Antarctic Program reports typical emperor penguin dives of 3 to 6 minutes. This question deliberately asks about a typical dive, not an exceptional endurance record.",
-      "fact": "Researchers use time-depth recorders to study these dives.",
+      "fact": "The father keeps the egg warm on his feet through the Antarctic winter.",
       "sources": [
         {
           "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/how-deep-can-they-dive/",
@@ -2809,6 +2861,10 @@
         {
           "url": "https://health.osu.edu/health/general-health/what-happens-when-you-hold-your-breath",
           "description": "Ohio State medical explanation uses a possible 90-second human breath hold for comparison; not a universal average or an instruction to try it."
+        },
+        {
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/",
+          "description": "Australian Antarctic Program: the female transfers the egg to the male’s feet, covered by a skin fold, while she leaves to forage over winter."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2827,7 +2883,7 @@
       "target": "15",
       "reference": "Adult sleep guidelines usually recommend 7–9 hours.",
       "explanation": "Cats Protection says cats usually sleep for 12 to 18 hours a day. Age, health and activity can change this; the published range describes typical sleeping, not a fixed requirement for every cat.",
-      "fact": "Warm spots such as radiators and fresh laundry are favorite nap sites.",
+      "fact": "Cats have a third eyelid—a pale membrane tucked into the inner corner of each eye.",
       "sources": [
         {
           "url": "https://www.cats.org.uk/help-and-advice/cat-behaviour/cats-and-sleep",
@@ -2836,6 +2892,10 @@
         {
           "url": "https://www.nhlbi.nih.gov/health/sleep/how-much-sleep",
           "description": "U.S. National Heart, Lung, and Blood Institute: adults should generally get 7–9 hours of sleep (reference recommendation, not observed average)."
+        },
+        {
+          "url": "https://www.cats.org.uk/cats-blog/why-do-cats-slow-blink",
+          "description": "Cats Protection describes the third eyelid as a thin, pale membrane at the inner corner of the eye."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2854,7 +2914,7 @@
       "target": "44",
       "reference": "A tennis net is 36 inches high at its center.",
       "explanation": "Guinness measured Zeus, a Great Dane, at 44 inches from foot to withers in 2011. Withers means the shoulder area: this does not measure the head or the dog standing on its hind legs.",
-      "fact": "The record holder was a Great Dane from Michigan.",
+      "fact": "Zeus was tall enough to drink straight from a kitchen faucet.",
       "sources": [
         {
           "url": "https://www.guinnessworldrecords.com/news/2014/9/zeus-the-worlds-tallest-dog-passes-away-at-the-age-of-5-60340",
@@ -2867,6 +2927,10 @@
         {
           "url": "https://www.itftennis.com/en/about-us/organisation/tennis-glossary/",
           "description": "International Tennis Federation: the net is 3 feet high at the center, equivalent to 36 inches (reference)."
+        },
+        {
+          "url": "https://www.nhregister.com/news/article/Zeus-3-year-old-Great-Dane-from-Michigan-is-11470901.php",
+          "description": "Associated Press report includes a Guinness-supplied photograph of Zeus drinking from a kitchen faucet."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2912,11 +2976,11 @@
       "target": "6",
       "reference": "A large soda bottle commonly holds 2 liters.",
       "explanation": "The American Lung Association gives about 6 liters for the average adult male's total lung capacity. Body size, age and health matter. We accept 5–7 liters as an editorial tolerance; this is a full-lung capacity, not the volume of each ordinary breath.",
-      "fact": "Ordinary breathing uses only part of the lungs’ total capacity.",
+      "fact": "Your left lung is smaller than your right lung to leave room for your heart.",
       "sources": [
         {
           "url": "https://www.lung.org/blog/how-your-lungs-work",
-          "description": "American Lung Association: average adult male lung capacity about 6 liters, compared with three large soda bottles; ordinary breaths use only part of capacity."
+          "description": "American Lung Association: average adult male lung capacity about 6 liters, compared with three large soda bottles; ordinary breaths use only part of capacity. Fun fact: American Lung Association: the left lung is smaller and has a notch to make room for the heart."
         },
         {
           "url": "https://www.lung.org/lung-health-diseases/how-lungs-work/lung-capacity-and-aging",
@@ -2939,7 +3003,7 @@
       "target": "1.864",
       "reference": "A brisk 20-minute walk covers about a mile.",
       "explanation": "BIC advertises up to 3 kilometers of writing for its classic Cristal ballpoint: about 1.86 miles. This is the maker's advertised maximum, not a guarantee for every pen, surface or writing style. We accept 1.8–2 miles.",
-      "fact": "The clear barrel lets you see the remaining ink.",
+      "fact": "The BIC Cristal is part of the Museum of Modern Art’s design collection in New York.",
       "sources": [
         {
           "url": "https://eu.bic.com/en-gb/stationery/cristal-anniversary",
@@ -2952,6 +3016,10 @@
         {
           "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
           "description": "NHS: a brisk walking pace is about 3 mph; one hour therefore covers about 3 miles (reference)."
+        },
+        {
+          "url": "https://www.moma.org/collection/works/82141",
+          "description": "MoMA collection record identifies the BIC Cristal ballpoint pen, designed in 1950, as a collection object."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -2970,7 +3038,7 @@
       "target": "3.2",
       "reference": "A kitchen faucet can use 2.2 gallons of water per minute.",
       "explanation": "ENERGY STAR's 2025 criteria cap a standard-size dishwasher at 3.2 U.S. gallons per cycle. This is the program's per-load ceiling, not the average of all dishwashers; compact machines have a different limit.",
-      "fact": "Two minutes from a faucet at 2.2 gallons per minute uses more water.",
+      "fact": "ENERGY STAR recommends skipping the pre-rinse: scrape food off, then load the dishwasher.",
       "sources": [
         {
           "url": "https://www.energystar.gov/sites/default/files/2024-09/Dishwasher%20ENERGY%20STAR%20Most%20Efficient%202025%20Criteria.pdf",
@@ -2983,6 +3051,10 @@
         {
           "url": "https://www.epa.gov/system/files/documents/2023-08/ws-homes-TRM-5-KitchenFaucetsTechSheet_0.pdf",
           "description": "EPA WaterSense kitchen faucet technical sheet: federal maximum flow rate 2.2 gallons per minute at 60 psi (reference maximum)."
+        },
+        {
+          "url": "https://www.energystar.gov/products/dishwashers",
+          "description": "ENERGY STAR’s usage guidance says to scrape rather than pre-rinse and explains modern dishwashers can handle food soils."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3001,7 +3073,7 @@
       "target": "35",
       "reference": "A regulation bowling ball can weigh up to 16 pounds.",
       "explanation": "USBC permits a tenpin to weigh from 3 pounds 6 ounces to 3 pounds 10 ounces. Ten pins therefore total 33.75–36.25 pounds. About 35 pounds is our midpoint benchmark; the range is derived from the regulation weights, not a claim that all sets weigh exactly 35.",
-      "fact": "Pin specifications even test the center of gravity.",
+      "fact": "Many familiar white bowling pins have a core made from hard maple wood.",
       "sources": [
         {
           "url": "https://bowl.com/welcome/how-bowling-pins-are-made",
@@ -3010,6 +3082,10 @@
         {
           "url": "https://images.bowl.com/bowl/media/legacy/internap/bowl/youthresourcecenter/scholastic/Ed/3-Academics-K-6.pdf",
           "description": "USBC scholastic material: bowling balls range up to 16 pounds (reference)."
+        },
+        {
+          "url": "https://www.qubicaamfbowling.com/products/maintenance/pins",
+          "description": "QubicaAMF describes its regulation tenpins as made from kiln-dried hardwood maple; product images show the familiar white exterior."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3028,7 +3104,7 @@
       "target": "108.8",
       "reference": "Usain Bolt’s top sprinting speed was about 28 mph.",
       "explanation": "The NHL's All-Star guide lists Zdeno Chara's 2012 hardest shot at 108.8 mph. We accept 108–110 mph. The question names the NHL event and year rather than mixing in records from other leagues or later competitions.",
-      "fact": "The puck moves several times faster than a human sprint.",
+      "fact": "During a shot, a hockey stick bends like a spring, storing energy before helping launch the puck.",
       "sources": [
         {
           "url": "https://media.nhl.com/site/asset/public/ext/2022-23/2023AllStarGuide.pdf",
@@ -3037,6 +3113,10 @@
         {
           "url": "https://www.britannica.com/story/how-fast-is-the-worlds-fastest-human",
           "description": "Britannica: Usain Bolt reached 27.33 mph in laser measurements, approximately 28 mph for the reference."
+        },
+        {
+          "url": "https://www.acs.psu.edu/drussell/publications/russell-hunt-tpt-formatted.pdf",
+          "description": "Russell and Hunt’s physics paper explains hockey-stick bending stores and releases elastic potential energy during shots."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3055,7 +3135,7 @@
       "target": "1.13",
       "reference": "The gold is a layer over a medal made mostly of silver.",
       "explanation": "Associated Press reported 6 grams of gold on a 529-gram Paris 2024 gold medal. That is about 1.13% by mass; we accept 1–1.3%. This is a calculation for these medals, not a universal Olympic percentage.",
-      "fact": "Most of its mass was silver, despite the name.",
+      "fact": "Every Paris 2024 Olympic medal contains a small piece of the Eiffel Tower.",
       "sources": [
         {
           "url": "https://apnews.com/article/333c751b65c7a2a70520b2d23f85692e",
@@ -3063,7 +3143,7 @@
         },
         {
           "url": "https://www.olympics.com/ioc/news/paris-2024-olympic-paralympic-medals-reveal-eiffel-tower",
-          "description": "IOC Paris medal announcement: medal design, 529 g gold-medal mass and incorporated Eiffel Tower iron."
+          "description": "IOC Paris medal announcement: medal design, 529 g gold-medal mass and incorporated Eiffel Tower iron. Fun fact: IOC medal reveal: every Paris 2024 Olympic and Paralympic medal incorporates a piece of original Eiffel Tower iron."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3082,7 +3162,7 @@
       "target": "132000",
       "reference": "Wembley Stadium has 90,000 seats.",
       "explanation": "The Gujarat Cricket Association gives the Ahmedabad stadium's capacity as 1.32 lakh: 132,000 seats. That is its seating capacity, not a claim that every match has that attendance. We accept 130,000–135,000.",
-      "fact": "The stadium is in Ahmedabad, India.",
+      "fact": "The stadium’s floodlighting comes from LEDs arranged along its roof.",
       "sources": [
         {
           "url": "https://gujaratcricketassociation.com/commonwealth-games/",
@@ -3091,6 +3171,10 @@
         {
           "url": "https://www.wembleystadium.com/about/stadium-facts-and-features",
           "description": "Official Wembley Stadium facts: 90,000 seats (reference)."
+        },
+        {
+          "url": "https://aciexcellence.secure-platform.com/a/gallery/rounds/79/details/5083",
+          "description": "Construction project entry at the American Concrete Institute describes clusters of LED lights on the stadium’s steel roof."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3109,11 +3193,11 @@
       "target": "1083",
       "reference": "The Statue of Liberty, ground to torch, is 305 feet tall.",
       "explanation": "The Eiffel Tower operator gives a total height of 330 meters including antennas after the 2022 addition. That is about 1,083 feet; we accept 1,080–1,085. The qualifier includes the antenna rather than only the older structural height.",
-      "fact": "Antennas have increased its height since it was first built.",
+      "fact": "The tower gets slightly taller in hot weather because its iron expands.",
       "sources": [
         {
           "url": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size",
-          "description": "Eiffel Tower operator: total height 330 meters including antennas, with additions in 1957, 2000 and 2022."
+          "description": "Eiffel Tower operator: total height 330 meters including antennas, with additions in 1957, 2000 and 2022. Fun fact: Eiffel Tower operator explains thermal expansion makes the monument taller in high temperatures."
         },
         {
           "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
@@ -3163,7 +3247,7 @@
       "target": "22",
       "reference": "A brisk walking pace is about 3 mph.",
       "explanation": "NASA gives large raindrops a maximum still-air fall speed near 10 meters per second, roughly 22 mph. We accept 20–23 mph around this rounded benchmark. Wind changes motion relative to the ground, and smaller drops fall more slowly.",
-      "fact": "Large falling drops flatten instead of keeping a cartoon teardrop shape.",
+      "fact": "Large raindrops flatten at the bottom into a shape like a hamburger bun.",
       "sources": [
         {
           "url": "https://gpm.nasa.gov/resources/faq",
@@ -3172,6 +3256,10 @@
         {
           "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
           "description": "NHS: a brisk walking pace is about 3 mph; one hour therefore covers about 3 miles (reference)."
+        },
+        {
+          "url": "https://gpm.nasa.gov/resources/students-and-educators/the-shape-of-a-raindrop",
+          "description": "NASA explains that air resistance flattens larger drops into a rounded-top, flat-bottom shape like a hamburger bun."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3190,11 +3278,11 @@
       "target": "8",
       "reference": "A softball is roughly 4 inches across.",
       "explanation": "The National Weather Service measured the 2010 Vivian, South Dakota hailstone at 8 inches in diameter. This is the across-the-stone measurement, not its circumference. We accept 7.5–8.5 inches.",
-      "fact": "It weighed just under two pounds.",
+      "fact": "The record hailstone had already partly melted during a power outage before officials measured it.",
       "sources": [
         {
           "url": "https://www.weather.gov/media/abr/vivian/073010RecordHailVivianSD.pdf",
-          "description": "NOAA July 30, 2010 release: Vivian hailstone diameter 8 inches, weight 1.9375 pounds, circumference 18.62 inches."
+          "description": "NOAA July 30, 2010 release: Vivian hailstone diameter 8 inches, weight 1.9375 pounds, circumference 18.62 inches. Fun fact: NWS/NOAA report says a local power outage caused melting before the Vivian hailstone could be officially measured."
         },
         {
           "url": "https://www.weather.gov/wrn/thunderstorm-sm",
@@ -3217,7 +3305,7 @@
       "target": "2000",
       "reference": "An average strawberry has about 200 seeds.",
       "explanation": "University of Missouri Extension reports that massive sunflower heads can contain up to 2,000 seeds. This is the scale of a large, well-filled head, not the average of every variety or a count of florets. We accept 1,800–2,200 around that approximate benchmark.",
-      "fact": "One flower head can hold a whole snack bag’s worth of seeds.",
+      "fact": "A sunflower head is really a cluster of many tiny flowers.",
       "sources": [
         {
           "url": "https://extension.missouri.edu/news/hannibal-startup-shines-during-sunflower-oil-shortage",
@@ -3226,6 +3314,10 @@
         {
           "url": "https://www.k-state.edu/news/you-asked-it/articles/2024/04/its-strawberry-season.html",
           "description": "Kansas State University: about 200 seeds on an average strawberry (reference)."
+        },
+        {
+          "url": "https://mdc.mo.gov/discover-nature/field-guide/sunflowers",
+          "description": "Missouri Department of Conservation describes sunflower heads as tiny ray florets and central disk florets."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3244,7 +3336,7 @@
       "target": "853",
       "reference": "A typical single-aisle Airbus A320 seats about 150–180 people.",
       "explanation": "Airbus lists the A380's maximum certified passenger capacity as 853. Real airline layouts usually have fewer seats because of cabin classes and amenities. The question asks for the maximum, not a typical flight's seating plan.",
-      "fact": "It has two full-length passenger decks.",
+      "fact": "Emirates has fitted some A380s with showers for First Class passengers.",
       "sources": [
         {
           "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380",
@@ -3253,6 +3345,10 @@
         {
           "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a320-family",
           "description": "Airbus A320 family specifications: typical two-class A320 seating 150–180 (reference; not the maximum)."
+        },
+        {
+          "url": "https://www.emirates.com/english/experience/cabin-features/first-class/a380/",
+          "description": "Airline’s A380 First Class page describes its onboard Shower Spa; configurations vary."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3304,11 +3400,11 @@
       "high": "90",
       "reference": "A large male tiger can weigh more than 600 pounds.",
       "explanation": "Smithsonian's National Zoo says a tiger can consume as much as 75 pounds of food in one night. This describes a heavy feeding night, not an average daily ration or a universal maximum. Our 60–90 pound scoring tolerance is editorial, reflecting variation between animals and feeding observations.",
-      "fact": "75 pounds is the weight of 300 quarter-pound patties.",
+      "fact": "Each tiger has its own stripe pattern, as individual as a human fingerprint.",
       "sources": [
         {
           "url": "https://nationalzoo.si.edu/animals/tiger",
-          "description": "Smithsonian National Zoo: up to 75 pounds of food in one night; large male Amur tigers up to 660 pounds (reference)."
+          "description": "Smithsonian National Zoo: up to 75 pounds of food in one night; large male Amur tigers up to 660 pounds (reference). Fun fact: Smithsonian’s tiger profile says no two tigers have the same coat-stripe pattern and compares this with human fingerprints."
         },
         {
           "url": "https://ielc.libguides.com/sdzg/factsheets/tiger/diet",
@@ -3331,7 +3427,7 @@
       "high": "20",
       "reference": "A nonstop New York–London flight takes about 7 hours.",
       "explanation": "Singapore Airlines' New York-to-Singapore route FAQ advertises approximately 19 hours 10 minutes. We use about 19 hours as the rounded benchmark, with an editorial 18–20 hour scoring tolerance. This is an approximate advertised journey time; schedules and actual timings vary. It is not a claim about the distance flown or the world's longest flight.",
-      "fact": "That's roughly four-fifths of a full day on one flight.",
+      "fact": "Singapore Airlines fitted its first ultra-long-range A350s with only Business and Premium Economy cabins.",
       "sources": [
         {
           "url": "https://www.singaporeair.com/us/en/plan-travel/destinations/flights-from-new-york-to-singapore/",
@@ -3340,6 +3436,10 @@
         {
           "url": "https://www.britishairways.com/content/en/us/flights/england/london",
           "description": "British Airways London route information: a journey from New York takes approximately seven hours (reference)."
+        },
+        {
+          "url": "https://www.singaporeair.com/en_UK/au/corporate/newsroom/press-release/2018/July-September/ne3218-180922/",
+          "description": "Airline’s 2018 first-A350-900ULR delivery release specifies a two-class layout: Business and Premium Economy."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3356,11 +3456,11 @@
       "target": "7541",
       "reference": "LEGO’s medium Classic brick box contains 484 pieces.",
       "explanation": "LEGO lists 7,541 pieces for Millennium Falcon set 75192. Its catalog identifies this large model as over 33 inches long. Naming that size distinguishes it from the many smaller Falcon sets; we are not asking for a changing largest-set record.",
-      "fact": "",
+      "fact": "The set includes both a younger Han Solo and an older Han Solo minifigure.",
       "sources": [
         {
           "url": "https://www.lego.com/en-us/product/millennium-falcon-75192",
-          "description": "Manufacturer lists set 75192 at 7,541 pieces."
+          "description": "Manufacturer lists set 75192 at 7,541 pieces. Fun fact: LEGO describes interchangeable classic and sequel-era crews, including Han and older Han."
         },
         {
           "url": "https://www.lego.com/cdn/cs/set/assets/blt76fdf09812507ef2/2019FallCatalog_US.pdf",
@@ -3387,7 +3487,7 @@
       "target": "1352",
       "reference": "A regulation bowling ball can weigh up to 16 pounds.",
       "explanation": "Crayola Experience lists its giant Bluetiful crayon at 1,352 pounds and 15.6 feet long. This is the particular blue display crayon, not a claim about every giant crayon or the current all-brand record.",
-      "fact": "",
+      "fact": "Its color was inspired by a blue pigment discovered in an Oregon State University chemistry lab.",
       "sources": [
         {
           "url": "https://www.crayolaexperience.com/orlando/things-to-do/attractions/detail/bluetiful-fl",
@@ -3396,6 +3496,10 @@
         {
           "url": "https://images.bowl.com/bowl/media/legacy/internap/bowl/youthresourcecenter/scholastic/Ed/3-Academics-K-6.pdf",
           "description": "USBC scholastic material: a regulation bowling ball can weigh up to 16 pounds (reference)."
+        },
+        {
+          "url": "https://science.oregonstate.edu/IMPACT/2017/09/bluetiful-crayola-names-new-yimmn-blue-inspired-crayon",
+          "description": "Oregon State’s College of Science describes Crayola’s Bluetiful as inspired by the university’s YInMn Blue discovery."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3437,7 +3541,7 @@
       "target": "25.75",
       "reference": "A basketball rim is 10 feet above the floor.",
       "explanation": "Guinness records Bryan Berg’s 2007 Dallas playing-card structure at 25 feet 9 inches, or 25.75 feet. His construction method uses no glue, tape, folded cards or supporting framework. The question names that tower rather than mix different house-of-cards record classes.",
-      "fact": "",
+      "fact": "The same builder once stacked a record card tower on a washing machine while it was running.",
       "sources": [
         {
           "url": "https://www.guinnessworldrecords.com/world-records/tallest-house-of-cards",
@@ -3450,6 +3554,10 @@
         {
           "url": "https://cdn.nba.com/manage/2026/01/Official-2025-26-NBA-Playing-Rules.pdf",
           "description": "NBA official equipment specifications put the top of the basket ring 10 feet above the floor (reference)."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/press-release/2016/9/record-breaking-brands",
+          "description": "Guinness describes Bryan Berg’s card-tower record atop an operating LG washing machine."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3468,7 +3576,7 @@
       "target": "31.2",
       "reference": "An NBA shot clock normally starts at 24 seconds.",
       "explanation": "Guinness verified a 31.2-second paper-aircraft flight in Kunshan, China, on February 11, 2026. This is time airborne, not flight distance. The dated question avoids treating an older duration record as the current one.",
-      "fact": "",
+      "fact": "The Paper Wings world championships include a paper-plane aerobatics competition.",
       "sources": [
         {
           "url": "https://www.guinnessworldrecords.com/world-records/longest-time-flying-a-paper-aircraft",
@@ -3477,6 +3585,10 @@
         {
           "url": "https://official.nba.com/rule-no-7-24-second-clock",
           "description": "NBA Rule 7: shot clock normally starts at 24 seconds, with specified exceptions (reference)."
+        },
+        {
+          "url": "https://www.redbull.com/int-en/red-bull-paper-wings-world-final-results",
+          "description": "Organizer’s 2022 finals report lists Distance, Airtime and Aerobatics as the three championship categories."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3495,11 +3607,11 @@
       "target": "15",
       "reference": "The whole film runs for 2 hours and 7 minutes.",
       "explanation": "Crewmembers John Rosengrant and Matt Winston told ABC News that dinosaurs appear for about 15 minutes in the 127-minute film. That combines practical effects and computer animation; it is their estimate, not a frame-by-frame audit.",
-      "fact": "",
+      "fact": "The T-rex prop wasn’t waterproof, even though its famous scene was filmed in the rain.",
       "sources": [
         {
           "url": "https://abcnews.com/Entertainment/jurassic-park-turns-25-scenes-moments-iconic-summer/story?id=55332468",
-          "description": "2018 interviews with Rosengrant and Winston: approximately 15 minutes of dinosaurs in the 2-hour-7-minute film, using both practical effects and CGI."
+          "description": "2018 interviews with Rosengrant and Winston: approximately 15 minutes of dinosaurs in the 2-hour-7-minute film, using both practical effects and CGI. Fun fact: Crewmembers Winston and Rosengrant explain the T-rex was not waterproofed and had to be dried after rain scenes."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3539,11 +3651,11 @@
       "target": "70",
       "reference": "The series has eight films.",
       "explanation": "Warner Bros. Studio Tour says Daniel Radcliffe went through around 70 wands while filming Harry Potter. This counts the actor’s prop wands, not every wand or wand-box prop made for the sets.",
-      "fact": "",
+      "fact": "Daniel Radcliffe also went through about 160 pairs of Harry’s round glasses.",
       "sources": [
         {
           "url": "https://www.wbstudiotour.co.uk/the-experience/about/",
-          "description": "Studio Tour: all eight Harry Potter films were produced at Leavesden; Radcliffe went through around 70 wands during filming."
+          "description": "Studio Tour: all eight Harry Potter films were produced at Leavesden; Radcliffe went through around 70 wands during filming. Fun fact: Warner Bros. Studio Tour reports Radcliffe used 160 pairs of glasses during the film series."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3562,7 +3674,7 @@
       "target": "164",
       "reference": "A basketball rim stands 10 feet above the floor.",
       "explanation": "Toho’s official Godzilla site lists the original monster at 50 meters tall, about 164 feet. Later versions have different sizes; we ask specifically about the 1954 film.",
-      "fact": "",
+      "fact": "A leather glove rubbed along a double bass’s strings helped create Godzilla’s classic roar.",
       "sources": [
         {
           "url": "https://godzilla.com/en-gb/blogs/monsterpedia/godzilla-1954-1976",
@@ -3571,6 +3683,10 @@
         {
           "url": "https://cdn.nba.com/manage/2026/01/Official-2025-26-NBA-Playing-Rules.pdf",
           "description": "NBA official equipment specifications put the top of the basket ring 10 feet above the floor (reference)."
+        },
+        {
+          "url": "https://www.gamesradar.com/godzilla-interview-director-gareth-edwards-talks-big-lizards/",
+          "description": "In a first-hand interview, Godzilla director Gareth Edwards describes the original roar’s double bass and scraped leather glove."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3589,11 +3705,15 @@
       "target": "1600000",
       "reference": "The crowd spread across Copacabana Beach, beyond a stadium.",
       "explanation": "Rio’s municipal operations center reported about 1.6 million people at Madonna’s free Copacabana Beach concert on May 4, 2024. This is an official crowd estimate, not a ticket scan count or a record claim about later concerts.",
-      "fact": "",
+      "fact": "An elevated walkway linked Madonna’s hotel directly to the beach stage.",
       "sources": [
         {
           "url": "https://cor.rio/centro-de-oparacoes-rio-informa-show-de-madonna-rio-atrai-16-milhao-de-pessoas-a-praia-de-copacabana/",
           "description": "City operations report dated 5 May 2024: 1.6 million attended Madonna’s beach concert the previous night; an open beach event, not stadium ticket admissions."
+        },
+        {
+          "url": "https://www.enca.com/lifestyle/giddy-rio-braces-huge-madonna-show-copacabana-beach",
+          "description": "AFP’s on-location concert report describes the raised walkway from Copacabana Palace hotel to the stage."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3612,7 +3732,7 @@
       "target": "5700000",
       "reference": "The main aquarium is about 27 feet deep.",
       "explanation": "Walt Disney World describes EPCOT’s saltwater habitat as holding 5.7 million U.S. gallons. That is the giant habitat, not the combined volume of every small exhibit tank. The accepted scoring interval allows rounding.",
-      "fact": "",
+      "fact": "You can eat dinner beside underwater windows looking directly into the aquarium.",
       "sources": [
         {
           "url": "https://disneyworld.disney.go.com/attractions/animal-kingdom/disney-animals-reef-fish/",
@@ -3621,6 +3741,10 @@
         {
           "url": "https://storage-cdn.touringplans.com/epcot/attractions/the-seas-main-tank-and-exhibits",
           "description": "TouringPlans field guide describes the main aquarium as 200 feet across and 27 feet deep (depth reference)."
+        },
+        {
+          "url": "https://disneyworld.disney.go.com/dining/restaurants/coral-reef-restaurant/",
+          "description": "Disney’s Coral Reef Restaurant page describes panoramic windows into the Seas aquarium from its dining tables."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3639,11 +3763,11 @@
       "target": "40000000000",
       "reference": "Its factories were spread across 18 countries.",
       "explanation": "Mondelēz’s March 2019 Oreo facts page reported annual production of 40 billion cookies from factories in 18 countries. This is the maker’s historical production estimate, not verified 2024 sales or the number of packages.",
-      "fact": "",
+      "fact": "The maker says making and baking an Oreo takes about two hours.",
       "sources": [
         {
           "url": "https://www.mondelezinternational.com/news/oreo-little-known-facts/",
-          "description": "Manufacturer facts page dated 3 March 2019: 40 billion Oreo cookies produced annually; factories in 18 countries."
+          "description": "Manufacturer facts page dated 3 March 2019: 40 billion Oreo cookies produced annually; factories in 18 countries. Fun fact: Mondelēz’s Oreo facts page gives two hours for making and baking a cookie; this is not two hours of oven time alone."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3662,7 +3786,7 @@
       "target": "14",
       "reference": "The shell builds up in layers, with resting between stages.",
       "explanation": "Jelly Belly’s current Spanish-language process page gives 7–21 days for one bean. The centers rest, the shell builds in stages, and the beans are polished. Its older 2018 release said 7–14 days; we use the current published range.",
-      "fact": "",
+      "fact": "More than three tons of Jelly Belly beans were supplied for Reagan’s 1981 inauguration festivities.",
       "sources": [
         {
           "url": "https://www.jellybelly.com/us/es/how-we-make-our-beans",
@@ -3671,6 +3795,10 @@
         {
           "url": "https://www.jellybelly.com/how-we-make-our-beans",
           "description": "English manufacturer explanation of molding, resting, panning, polishing and packing; it does not currently state a total duration."
+        },
+        {
+          "url": "https://www.reaganlibrary.gov/reagans/ronald-reagan/jelly-bellyr-jelly-beans-and-ronald-reagan",
+          "description": "The presidential library records three and a half tons shipped for the 1981 inaugural festivities; it dates blueberry development to 1980."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3689,7 +3817,7 @@
       "target": "400",
       "reference": "A sesame seed is only about an eighth of an inch long.",
       "explanation": "McDonald’s Australia’s June 2021 Big Mac media sheet gives 400 sesame seeds on a bun. Treat it as the brand’s approximate count for that market, not a promise that every individual bun has an identical number.",
-      "fact": "",
+      "fact": "A young advertising assistant at McDonald’s headquarters came up with the name “Big Mac”.",
       "sources": [
         {
           "url": "https://mcdonalds.com.au/sites/mcdonalds.com.au/files/McDonald%27s%20Australia%20-%2050c%20Big%20Mac%20-%20Media%20Alert_Jun2021_0.pdf",
@@ -3698,6 +3826,10 @@
         {
           "url": "https://extension.okstate.edu/fact-sheets/sesame-seed-oil-properties",
           "description": "Oklahoma State oilseed specialist: sesame seeds are about 3–4 mm long; 1/8 inch is 3.175 mm, supporting the rounded size reference."
+        },
+        {
+          "url": "https://mcdonalds.bg/en/every-time-again/",
+          "description": "McDonald’s Bulgarian brand history credits advertising assistant Esther Glickstein Rose with the name."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3716,7 +3848,7 @@
       "target": "2.2",
       "reference": "The world had about 8.2 billion people in 2024.",
       "explanation": "Coca-Cola’s 2024 annual filing reports 2.2 billion daily servings across brands it owns or licenses, not just Coca-Cola soda. Management described the servings as 8 ounces. Our scoring tolerance allows rounding of that company-wide estimate.",
-      "fact": "",
+      "fact": "The first Coca-Cola was sold for five cents a glass at a pharmacy soda fountain.",
       "sources": [
         {
           "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-25-000011/ko-20241231.htm",
@@ -3729,6 +3861,10 @@
         {
           "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_wpp-2024_press-release_final_09_07_24.pdf",
           "description": "UN World Population Prospects 2024 release: world population about 8.2 billion that year (reference)."
+        },
+        {
+          "url": "https://www.coca-colacompany.com/about-us/history/the-birth-of-a-refreshing-idea",
+          "description": "Company history: the first Coca-Cola was sold at Jacobs’ Pharmacy for five cents a glass."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3747,7 +3883,7 @@
       "target": "2819.25",
       "reference": "The same pumpkin measured over 21 feet around.",
       "explanation": "Guinness records the Paton brothers’ October 2025 pumpkin at 2,819 pounds 4 ounces. This asks about the 2025 record specifically, not the heavier pumpkins weighed in 2026. We allow a small editorial rounding tolerance.",
-      "fact": "",
+      "fact": "The growers nicknamed their giant pumpkin Muggle.",
       "sources": [
         {
           "url": "https://www.guinnessworldrecords.com/world-records/657496-largest-pumpkin-by-circumference",
@@ -3756,6 +3892,10 @@
         {
           "url": "https://www.guinnessworldrecords.com/news/2025/10/smashing-pumpkin-records-british-twins-first-to-bring-biggest-pumpkin-title-to-uk",
           "description": "Dated account of the Paton brothers’ 2025 pumpkin record; distinguishes it from later records."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2026/10/pumpkinpalooza-how-the-worlds-biggest-pumpkin-record-fell-twice-in-one-week",
+          "description": "Guinness explicitly identifies the Paton brothers’ 2025 pumpkin as Muggle; later pumpkins broke its weight record."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3774,7 +3914,7 @@
       "target": "150",
       "reference": "Each diamond-shaped “eye” started as a flower.",
       "explanation": "The International Tropical Fruits Network describes 100–200 flowers, each developing into a fruitlet or eye, joined into one pineapple. The count varies, so the displayed range is a botanical estimate rather than an exact count for every fruit.",
-      "fact": "",
+      "fact": "You can grow a new pineapple plant from the leafy crown of a store-bought pineapple.",
       "sources": [
         {
           "url": "https://www.itfnet.org/gfruit/Templates%20English/pineapple.flower.fruit.htm",
@@ -3783,6 +3923,10 @@
         {
           "url": "https://legacy.rma.usda.gov/pilots/feasible/PDF/pineappl.pdf",
           "description": "USDA pineapple assessment: the compound fruit consists of 100–200 berry-like fruitlets around a central core."
+        },
+        {
+          "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/pineapple/",
+          "description": "UF/IFAS explains that the saved leafy top of a store-bought pineapple can be planted."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3801,11 +3945,15 @@
       "target": "2.6",
       "reference": "One cluster of wine grapes can weigh about 0.2–1 pound.",
       "explanation": "Cornell’s wine extension uses about 2.6 pounds of grapes per standard 750 mL bottle, based on a typical juice yield. Grape size and pressing method change the result; our 2–3 pound scoring interval is editorial tolerance.",
-      "fact": "",
+      "fact": "Oak barrels can give wine vanilla and clove aromas.",
       "sources": [
         {
           "url": "https://cals.cornell.edu/news/2011/12/grapes-101-conversion-factors",
           "description": "Cornell wine extension: 2.6 pounds per 750 mL bottle at 150 gallons per ton; grape clusters range from 0.2 pound to a pound or more; yields vary."
+        },
+        {
+          "url": "https://rmi.ucdavis.edu/blog/what-makes-wine-distinctive",
+          "description": "UC Davis Robert Mondavi Institute describes vanilla and clove notes appearing after wine’s contact with oak."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3824,7 +3972,7 @@
       "target": "234",
       "reference": "A newborn elephant can already stand about 3 feet tall.",
       "explanation": "San Diego Zoo Safari Park gives a general birth-weight range of 200–268 pounds for its African elephant calves. Individual calves can be heavier; this is a typical published range, not an absolute maximum.",
-      "fact": "",
+      "fact": "Baby elephants sometimes suck their trunks, a bit like babies sucking their thumbs.",
       "sources": [
         {
           "url": "https://sandiegozoowildlifealliance.org/story-hub/2018/08/14/baby-elephant-born-world-elephant-day",
@@ -3833,6 +3981,10 @@
         {
           "url": "https://animals.sandiegozoo.org/animals/elephant",
           "description": "Zoo animal profile: a newborn calf may stand about three feet tall (reference)."
+        },
+        {
+          "url": "https://s3.amazonaws.com/ifaw-pantheon/sites/default/files/legacy/education-publications/uk/uk-aae-collection-animals-and-environment-ages-8-11.pdf",
+          "description": "IFAW Animals and Environment education resource describes baby elephants sucking their trunks like children suck thumbs."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3851,11 +4003,11 @@
       "target": "30",
       "reference": "A person walking briskly covers about 3 miles an hour.",
       "explanation": "The National Park Service gives travel as far as 30 miles in a day as a wolf benchmark. Distance depends on prey and territory; this is not a universal daily average or an absolute maximum for every dispersing wolf.",
-      "fact": "",
+      "fact": "A typical wolf pack is a family: parents and their young.",
       "sources": [
         {
           "url": "https://www.nps.gov/articles/life-of-a-wolf.htm",
-          "description": "NPS Wolf Ecology Basics: wolves may travel as far as 30 miles in a day; range depends on prey and territory."
+          "description": "NPS Wolf Ecology Basics: wolves may travel as far as 30 miles in a day; range depends on prey and territory. Fun fact: NPS describes natural wolf packs as family units of a mated pair and offspring, with occasional variations."
         },
         {
           "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
@@ -3878,11 +4030,15 @@
       "target": "1.1",
       "reference": "A newborn cub is only about 12–14 inches long.",
       "explanation": "Polar Bears International describes newborn cubs as little more than half a kilogram, roughly a pound. Our 1.1-pound target is a rounded benchmark and the 1–1.5 pound scoring interval is editorial tolerance; cubs vary.",
-      "fact": "The cubs are born blind and toothless.",
+      "fact": "Under that white fur, an adult polar bear has black skin.",
       "sources": [
         {
           "url": "https://polarbearsinternational.org/polar-bears/polar-bear-facts/life-cycle/",
           "description": "Newborns weigh little more than half a kilogram, are 12–14 inches long, and are blind, toothless and covered with soft white fur."
+        },
+        {
+          "url": "https://www.polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin/",
+          "description": "Polar Bears International states polar bears have black skin beneath their white-looking fur."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3901,7 +4057,7 @@
       "target": "9.63",
       "reference": "Earlier captive-sloth recordings averaged about 16 hours.",
       "explanation": "A 2008 EEG study of three wild brown-throated three-toed sloths measured about 9.63 hours of sleep daily, versus 15.85 hours in an earlier captive study. The small sample is important: this is a study result, not a rule for every wild sloth.",
-      "fact": "",
+      "fact": "Algae can grow in sloths’ fur, giving it a greenish tint.",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/18482903/",
@@ -3910,6 +4066,10 @@
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610152/",
           "description": "Full original paper: three wild sloths, EEG recording, 9.63 hours daily vs the earlier captive estimate of 15.85 hours."
+        },
+        {
+          "url": "https://animals.sandiegozoo.org/animals/two-toed-sloth",
+          "description": "San Diego Zoo describes algae growing in sloth fur and producing a greenish tint, particularly in the wet season."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3928,11 +4088,15 @@
       "target": "3000",
       "reference": "It has 74–80 teeth at once, and worn teeth are replaced.",
       "explanation": "Smithsonian’s National Zoo says an American alligator can go through about 3,000 teeth over its life. That is a lifetime turnover benchmark, not the number in its mouth at once or a guarantee for every animal.",
-      "fact": "",
+      "fact": "A mother alligator carries her hatchlings to the water inside her mouth.",
       "sources": [
         {
           "url": "https://nationalzoo.si.edu/animals/american-alligator",
           "description": "Zoo profile: 74–80 teeth present at once; worn teeth are replaced; an alligator can go through 3,000 in its lifetime."
+        },
+        {
+          "url": "https://www.nps.gov/ever/learn/nature/alligator.htm",
+          "description": "Everglades NPS species profile describes the female carrying hatchlings in her mouth down to the water."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3951,11 +4115,15 @@
       "target": "919",
       "reference": "Its body was also over 3 feet wide.",
       "explanation": "Guinness describes the giant Galápagos tortoise Goliath at 919 pounds, 4 feet 5 inches long and 3 feet 4 inches wide when he died in 2002. This is one measured animal, not the average or an estimate of a typical pet tortoise.",
-      "fact": "",
+      "fact": "Small birds help clean parasites from Galápagos tortoises’ skin.",
       "sources": [
         {
           "url": "https://www.guinnessworldrecords.com/news/2015/8/60/2002-largest-tortoise-392870",
           "description": "Guinness historical account: Goliath, a Galápagos tortoise, weighed 417 kg / 919 pounds and measured 4 ft 5 in long by 3 ft 4 in wide in 2002."
+        },
+        {
+          "url": "https://library.iucn-isg.org/documents/1980/Christian_1980_The_Auk.pdf",
+          "description": "Peer-reviewed Galápagos bird/reptile study discusses cleaning symbiosis between Darwin’s finches and giant tortoises, citing the detailed tortoise field study."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -3974,7 +4142,7 @@
       "target": "2240",
       "reference": "Each of its eight arms has two rows of suction cups.",
       "explanation": "Point Defiance Zoo & Aquarium gives up to 2,240 suckers for a female giant Pacific octopus, also reported by Monterey Bay Aquarium. This is a published adult-female benchmark; counts vary with size and sex, and our scoring tolerance is editorial.",
-      "fact": "The suckers help it sense taste and smell as well as grip.",
+      "fact": "An octopus can taste with its suckers.",
       "sources": [
         {
           "url": "https://www.pdza.org/new-octopus-habitat/",
@@ -3983,6 +4151,10 @@
         {
           "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-pacific-octopus",
           "description": "Aquarium reports 2,240 suckers in females, with fewer in males; not an identical count for all octopuses."
+        },
+        {
+          "url": "https://www.pdza.org/distracting-the-octopus/",
+          "description": "Point Defiance Zoo describes giant Pacific octopus suckers as helping it explore through taste and smell."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4001,7 +4173,7 @@
       "target": "35274",
       "reference": "The largest blue whales can weigh about 330,000 pounds.",
       "explanation": "A 2021 study estimated 16 metric tons of krill per feeding-season day for an adult eastern North Pacific blue whale: about 35,274 pounds. This is a regional study benchmark, not a year-round daily ration for every whale.",
-      "fact": "",
+      "fact": "Scientists can estimate a blue whale’s age by counting layers in its earwax.",
       "sources": [
         {
           "url": "https://www.si.edu/newsdesk/releases/worlds-largest-whales-eat-more-previously-thought-amplifying-their-role-global",
@@ -4009,7 +4181,7 @@
         },
         {
           "url": "https://www.fisheries.noaa.gov/species/blue-whale",
-          "description": "NOAA profile: largest Antarctic blue whales can reach about 330,000 pounds; other subspecies are generally smaller (reference)."
+          "description": "NOAA profile: largest Antarctic blue whales can reach about 330,000 pounds; other subspecies are generally smaller (reference). Fun fact: NOAA explains age estimates from layers in wax-like earplugs collected from deceased whales."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4028,7 +4200,7 @@
       "target": "24",
       "reference": "Across dogs, an average litter has around 5–6 puppies.",
       "explanation": "Guinness records 24 puppies born to Tia, a Neapolitan mastiff, in November 2004. We ask about the number born in that particular litter, not a usual litter or the number surviving to adulthood.",
-      "fact": "",
+      "fact": "Tia was a Neapolitan Mastiff—the breed used to play Hagrid’s dog Fang in the Harry Potter films.",
       "sources": [
         {
           "url": "https://www.guinnessworldrecords.com/world-records/largest-litter-dog",
@@ -4037,6 +4209,10 @@
         {
           "url": "https://www.akc.org/expert-advice/dog-breeding/average-litter-size/",
           "description": "AKC gives 5–6 puppies as the average across dogs; breed and other factors change typical litter size (reference)."
+        },
+        {
+          "url": "https://www.akc.org/expert-advice/lifestyle/meet-the-neapolitan-mastiff-formidable-with-intruders-loyal-and-loving-with/",
+          "description": "AKC describes Neapolitan Mastiffs playing Fang in the films; the existing Guinness litter source identifies Tia’s breed."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4053,7 +4229,7 @@
       "target": "48.5",
       "reference": "A U.S. dollar bill is about 6 inches long.",
       "explanation": "Guinness reports the Maine Coon Stewie at 48.5 inches from nose to tail tip, fully stretched, in 2010. That includes the tail; it is not a shoulder-height measurement or the length of an ordinary house cat.",
-      "fact": "",
+      "fact": "Stewie was also a therapy cat who visited people in a senior centre.",
       "sources": [
         {
           "url": "https://www.guinnessworldrecords.com/world-records/108492-longest-domestic-cat-ever",
@@ -4066,6 +4242,10 @@
         {
           "url": "https://www.uscurrency.gov/history",
           "description": "U.S. Currency Education Program: modern Federal Reserve notes measure 6.14 by 2.61 inches, supporting the rounded six-inch reference."
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/news/2013/2/rip-stewie-worlds-longest-cat-passes-away-46912",
+          "description": "Guinness reports Stewie was a certified therapy animal that frequently visited a local senior centre."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4084,11 +4264,11 @@
       "target": "1022",
       "reference": "The dog trained intensively for three years.",
       "explanation": "Pilley and Reid’s 2011 paper reports that the border collie Chaser learned and retained names for 1,022 objects. The collection included stuffed toys, balls and other play objects. This was one intensively trained dog, not an average canine vocabulary.",
-      "fact": "",
+      "fact": "Chaser could pick out an unfamiliar toy when asked for a name she had never heard before.",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/21145379/",
-          "description": "Original study abstract: Chaser retained names of 1,022 objects after three years of intensive training; paper published in February 2011."
+          "description": "Original study abstract: Chaser retained names of 1,022 objects after three years of intensive training; paper published in February 2011. Fun fact: Pilley and Reid’s Experiment 4 demonstrated learning by exclusion: inferring a novel object’s name among familiar named objects."
         },
         {
           "url": "https://doi.org/10.1016/j.beproc.2010.11.007",
@@ -4111,7 +4291,7 @@
       "target": "18.8",
       "reference": "A square yard of fabric covers 9 square feet.",
       "explanation": "The Skin Cancer Foundation gives an adult skin surface area of 16.1–21.5 square feet. Body size affects the area. The 18.8-square-foot target is the midpoint for comparisons; the displayed range comes from the source.",
-      "fact": "",
+      "fact": "Goosebumps happen when tiny muscles pull your hairs upright.",
       "sources": [
         {
           "url": "https://www.skincancer.org/wp-content/uploads/18x24-Skin-Cancer-101-Poster-3.2023.pdf",
@@ -4120,6 +4300,10 @@
         {
           "url": "https://www.nist.gov/system/files/documents/2025/12/23/2026_NIST_HB133_AppendixE-20251222.pdf",
           "description": "NIST measurement tables: one yard is exactly three feet. A square yard therefore covers 3 × 3 = 9 square feet (derived reference)."
+        },
+        {
+          "url": "https://health.clevelandclinic.org/why-do-you-get-goosebumps",
+          "description": "Cleveland Clinic explains goosebumps result from contraction of small muscles attached to hair follicles."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4138,7 +4322,7 @@
       "target": "30",
       "reference": "New cells form below and gradually push older cells outward.",
       "explanation": "The British Association of Dermatologists gives about 30 days for average epidermal cell turnover. Cleveland Clinic gives the same rounded benchmark. This concerns the outer layer, not replacement of every skin structure; age and body site affect timing.",
-      "fact": "",
+      "fact": "Tattoo ink sits in a deeper skin layer, below the surface that keeps renewing.",
       "sources": [
         {
           "url": "https://cdn.bad.org.uk/uploads/2024/04/15113327/Derm_Handbook_3rd-Edition-_Nov_2020.pdf",
@@ -4147,6 +4331,10 @@
         {
           "url": "https://my.clevelandclinic.org/health/body/10978-skin",
           "description": "Clinic describes continuous epidermal cell production and replacement, using the rounded 30-day renewal benchmark."
+        },
+        {
+          "url": "https://blogs.bcm.edu/2024/04/23/prevent-trouble-with-your-tattoo/",
+          "description": "Baylor College of Medicine explains tattoo pigment is deposited in the dermis, beneath the epidermis; epidermal renewal is documented in the question’s original sources."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4165,7 +4353,7 @@
       "target": "27",
       "reference": "The fingers and thumb alone contain 14 bones.",
       "explanation": "Cleveland Clinic counts 27 bones: 14 in the fingers and thumb, five in the palm and eight in the wrist. This is the standard anatomical count, including the wrist; small variable extra bones are not part of that standard.",
-      "fact": "",
+      "fact": "Long tendons let muscles in your forearm help move your fingers like puppet strings.",
       "sources": [
         {
           "url": "https://my.clevelandclinic.org/departments/orthopaedics-rheumatology/depts/hand-wrist-elbow-shoulder-surgery",
@@ -4174,6 +4362,10 @@
         {
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK547684/",
           "description": "Anatomical overview: standard 27-bone hand count, with occasional variable sesamoid bones considered separately."
+        },
+        {
+          "url": "https://www.assh.org/handcare/servlet/servlet.FileDownload?file=00P0a00000obXKZEA2",
+          "description": "American Society for Surgery of the Hand explains finger movement via forearm muscles and flexor tendons; puppet strings is a clearly illustrative analogy."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4217,11 +4409,11 @@
       "target": "4.9",
       "reference": "The total includes materials sent for recycling and composting.",
       "explanation": "EPA’s 2018 municipal solid-waste total works out to about 4.9 pounds per person per day. It includes homes, shops and institutions, plus recycling and composting. It does not mean each person put that weight into a home trash bin or landfill.",
-      "fact": "",
+      "fact": "Food was the biggest single component of everyday waste sent to American landfills in 2018.",
       "sources": [
         {
           "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/national-overview-facts-and-figures-materials",
-          "description": "EPA: 2018 municipal solid waste totaled 292.4 million U.S. tons, about 4.9 pounds per person daily, including recycled and composted material."
+          "description": "EPA: 2018 municipal solid waste totaled 292.4 million U.S. tons, about 4.9 pounds per person daily, including recycled and composted material. Fun fact: EPA’s landfill section identifies food as the largest 2018 municipal landfill component at about 24 percent; this is not all waste generated."
         },
         {
           "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/frequent-questions-regarding-epas-facts-and",
@@ -4244,11 +4436,15 @@
       "target": "34",
       "reference": "The metal is rolled into very thin sheets before shaping.",
       "explanation": "The Can Manufacturers Institute uses about 34 beverage cans per pound of aluminum as a manufacturing benchmark. Can designs change and this is an industry estimate, not an exact count for every can size or a guaranteed scrap-yard weight.",
-      "fact": "",
+      "fact": "A used aluminum can can return to a store as a new can in as little as 60 days.",
       "sources": [
         {
           "url": "https://www.cancentral.com/wp-content/uploads/2023/01/ABCs_0.pdf",
           "description": "Industry educational material: one pound of aluminum makes approximately 34 beverage cans; describes sheet rolling, shaping and lightweighting."
+        },
+        {
+          "url": "https://www.abcrc.com/bring-it-in/aluminum-cans/",
+          "description": "Alberta’s beverage-container recycling operator describes remanufactured cans returning to store shelves in as little as 60 days."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4267,7 +4463,7 @@
       "target": "505",
       "reference": "New MLB parks must be at least 400 feet to center field.",
       "explanation": "MLB’s Statcast record for 2019 puts Nomar Mazara’s longest home run at a projected 505 feet. Projected distance estimates where a ball would land without an obstruction, rather than where a fan or stadium structure stopped it.",
-      "fact": "",
+      "fact": "Before games, baseballs get rubbed with special mud to take the shine off the leather.",
       "sources": [
         {
           "url": "https://baseballsavant.mlb.com/savant-player/nomar-mazara-608577",
@@ -4280,6 +4476,10 @@
         {
           "url": "https://www.mlb.com/glossary/rules/field-dimensions",
           "description": "MLB: new parks must have at least 400 feet from home to center field; not a claim that every existing park has that distance."
+        },
+        {
+          "url": "https://abcnews.com/Sports/memo-mlb-require-teams-muddy-ball-exact-technique/story?id=85534018",
+          "description": "ESPN’s report on a league memo describes pre-game baseball preparation using rubbing mud to remove the glossy finish."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4298,7 +4498,7 @@
       "target": "2500",
       "reference": "Its blade shaves only a thin layer off the rink’s surface.",
       "explanation": "Zamboni’s manufacturer fact sheet says its machine is capable of removing close to 2,500 pounds of compacted snow while resurfacing. This is an approximate capability benchmark for a full resurfacing, not every load or a single straight pass.",
-      "fact": "",
+      "fact": "The first Zamboni was built with surplus military parts, including its engine and axles.",
       "sources": [
         {
           "url": "https://zamboni.com/about/fun-facts/",
@@ -4307,6 +4507,10 @@
         {
           "url": "https://zamboni.com/about/frequently-asked-questions-2/",
           "description": "Manufacturer describes the blade shaving a thin layer and augers moving the shavings into the snow tank (reference)."
+        },
+        {
+          "url": "https://zamboni.com/about/zamboni-archives/patents/",
+          "description": "Manufacturer’s Model A history describes a hand-built chassis using a war-surplus engine and axles."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4325,7 +4529,7 @@
       "target": "481",
       "reference": "The Statue of Liberty, ground to torch, is 305 feet tall.",
       "explanation": "Egypt’s Ministry of Tourism and Antiquities gives the Great Pyramid’s original height as 146.5 meters, about 481 feet. We ask about its completed ancient form, rather than its lower present-day height.",
-      "fact": "Its exterior was once covered in high-quality limestone casing.",
+      "fact": "The pyramid once had a smooth white limestone covering polished to a shine.",
       "sources": [
         {
           "url": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
@@ -4334,6 +4538,10 @@
         {
           "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
           "description": "NPS: Statue of Liberty ground-to-torch height is 305 feet 1 inch, including its pedestal (reference)."
+        },
+        {
+          "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza",
+          "description": "National Museums Scotland’s actual casing-stone collection account describes fine white limestone polished until it shone."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4352,7 +4560,7 @@
       "target": "13171",
       "reference": "Earth is about 25,000 miles around at the equator.",
       "explanation": "China’s 2012 national survey recorded 21,196.18 kilometers, about 13,171 miles, for the Great Wall system across eras. This includes branches and associated defensive sections, not one continuous masonry wall or only the Ming-era walls.",
-      "fact": "",
+      "fact": "The Great Wall is too thin to see from the Moon with the naked eye.",
       "sources": [
         {
           "url": "https://wwj.beijing.gov.cn/bjww/resource/cms/article/bjww_362762/10985749/2021051314333734528.pdf",
@@ -4361,6 +4569,10 @@
         {
           "url": "https://education.nationalgeographic.org/resource/equator/",
           "description": "National Geographic: Earth’s equatorial circumference is 40,075 km / 24,901 miles, rounded to about 25,000 in the reference."
+        },
+        {
+          "url": "https://esrs.jsc.nasa.gov/FAQ/",
+          "description": "NASA’s astronaut-photography FAQ states the Great Wall is not visible with the naked eye from the Moon."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4379,11 +4591,11 @@
       "target": "680000",
       "reference": "One bath can use up to 70 gallons of water.",
       "explanation": "Niagara Falls State Park quotes 681,750 gallons per second for Horseshoe Falls; we round that benchmark to about 680,000. Flow varies with season and power diversions. This is the Horseshoe section, not the combined flow of all three falls.",
-      "fact": "",
+      "fact": "The falls used to be about seven miles farther downstream; erosion has slowly moved the brink upstream.",
       "sources": [
         {
           "url": "https://www.niagarafallsstatepark.com/park-information/amazing-niagara-facts/",
-          "description": "Park facts: Horseshoe Falls flow benchmark 681,750 gallons each second, distinguished from American and Bridal Veil Falls."
+          "description": "Park facts: Horseshoe Falls flow benchmark 681,750 gallons each second, distinguished from American and Bridal Veil Falls. Fun fact: Niagara Falls State Park describes the falls’ former position seven miles downriver and upstream erosion over more than 12,000 years."
         },
         {
           "url": "https://www.niagarafallsusa.com/the-source/american-horseshoe-and-bridal-veil-falls-a-primer/",
@@ -4410,7 +4622,7 @@
       "target": "29032",
       "reference": "Passenger jets often cruise at around 35,000 feet.",
       "explanation": "Guinness reports the joint 2020 Nepal–China survey height as 8,848.86 meters, roughly 29,032 feet above sea level. This is elevation above sea level, not the climb from a particular base camp.",
-      "fact": "",
+      "fact": "Rocks near Everest’s summit contain fossils of ancient sea creatures.",
       "sources": [
         {
           "url": "https://www.guinnessworldrecords.com/world-records/highest-mountain",
@@ -4419,6 +4631,10 @@
         {
           "url": "https://ntrs.nasa.gov/api/citations/20050170447/downloads/20050170447.pdf",
           "description": "NASA contractor study describes conventional transport aircraft cruising at typically 35,000 feet (reference, not every flight)."
+        },
+        {
+          "url": "https://www.montana.edu/everest/resources/documents/lesson03/Lesson03_Sea_Floor_to_Summit.pdf",
+          "description": "Montana State’s Everest Education Expedition describes fossil-bearing marine limestones in the summit pyramid, deposited in the ancient Tethys Ocean."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4437,7 +4653,7 @@
       "target": "1100000",
       "reference": "Think of fog: tiny water droplets spread through lots of air.",
       "explanation": "USGS models a fluffy cumulus cloud one kilometer wide, long and tall—roughly 0.6 mile per side—with about 0.5 gram of liquid droplets per cubic meter. That gives about 1.1 million pounds of water. This is an illustrative model, not the weight of every cloud or of all its air.",
-      "fact": "",
+      "fact": "Clouds can hold tiny liquid droplets even when the air is below freezing.",
       "sources": [
         {
           "url": "https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh",
@@ -4446,6 +4662,10 @@
         {
           "url": "https://www.weather.gov/zme/safety_cigvis",
           "description": "National Weather Service explains fog as tiny condensed droplets forming a cloud at ground level (reference)."
+        },
+        {
+          "url": "https://www.weather.gov/zme/safety_ice",
+          "description": "NWS explains supercooled cloud water: liquid droplets at below-freezing air temperatures, which can freeze onto aircraft surfaces."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4464,7 +4684,7 @@
       "target": "75.8",
       "reference": "A basketball rim is 120 inches above the floor.",
       "explanation": "The National Weather Service’s weather-extremes table records 75.8 inches at Silver Lake, Colorado, in the 24 hours spanning April 14–15, 1921. This counts fresh snowfall across a full 24-hour period, not settled ground depth or just one calendar date.",
-      "fact": "",
+      "fact": "Snow can turn straight into water vapor without melting first.",
       "sources": [
         {
           "url": "https://www.weather.gov/media/wrh/online_publications/TMs/TM-28.pdf",
@@ -4473,6 +4693,10 @@
         {
           "url": "https://cdn.nba.com/manage/2026/01/Official-2025-26-NBA-Playing-Rules.pdf",
           "description": "NBA official equipment specifications put the top of the basket ring 10 feet above the floor (reference)."
+        },
+        {
+          "url": "https://www.usgs.gov/water-science-school/science/sublimation-and-water-cycle",
+          "description": "USGS explains sublimation as snow or ice changing directly to water vapor without first becoming liquid."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4491,7 +4715,7 @@
       "target": "44",
       "reference": "As many as 2,000 thunderstorms can be active worldwide at once.",
       "explanation": "NASA’s Optical Transient Detector study estimated 44 ± 5 lightning flashes per second worldwide. It combines flashes within clouds and between clouds and ground. Our scoring interval follows that reported uncertainty; a flash is not each individual return stroke.",
-      "fact": "",
+      "fact": "The air in lightning’s path can briefly be hotter than the surface of the Sun.",
       "sources": [
         {
           "url": "https://ntrs.nasa.gov/search.jsp?R=20020051098",
@@ -4500,6 +4724,10 @@
         {
           "url": "https://www.noaa.gov/jetstream/lightning",
           "description": "NOAA: as many as 2,000 thunderstorms at a time; global lightning rate rounded to about 40 flashes per second."
+        },
+        {
+          "url": "https://www.weather.gov/safety/lightning-temperature",
+          "description": "NWS explains lightning heats the surrounding air to temperatures above the Sun’s surface; the heated air, not electrical charge itself, has that temperature."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4518,7 +4746,7 @@
       "target": "40000",
       "reference": "One bath can use up to 70 gallons of water.",
       "explanation": "USGS uses a large oak releasing 40,000 gallons in a year as an example of transpiration: water moving through a plant and evaporating from its leaves. Tree size, weather and growing season matter; our scoring tolerance is not a universal biological range.",
-      "fact": "",
+      "fact": "Some oaks get their start from acorns squirrels buried but never came back for.",
       "sources": [
         {
           "url": "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
@@ -4527,6 +4755,10 @@
         {
           "url": "https://www.epa.gov/watersense/watersense-kids",
           "description": "EPA WaterSense gives an upper estimate of 70 gallons for a bath (reference, not every bathtub's capacity)."
+        },
+        {
+          "url": "https://ask.extension.org/kb/faq.php?id=921601",
+          "description": "Cooperative Extension’s squirrel-caching explanation describes abandoned buried acorns helping establish native white oaks."
         }
       ],
       "verifiedAt": "2026-12-01",
@@ -4545,11 +4777,11 @@
       "target": "85472",
       "reference": "One road fuel tanker example holds 9,500 gallons.",
       "explanation": "Airbus’s A380-800 airport-planning specifications list usable fuel capacity as 323,546 liters, or 85,472 U.S. gallons. This asks about capacity, not the fuel loaded for every journey. The scoring interval allows rounding.",
-      "fact": "",
+      "fact": "The A380 rolls on 22 wheels, including two under its nose.",
       "sources": [
         {
           "url": "https://www.airbus.com/sites/default/files/2021-11/Airbus-Aircraft-AC-A380.pdf",
-          "description": "Airbus A380-800 aircraft characteristics, general characteristics table: usable fuel capacity 323,546 liters / 85,472 U.S. gallons."
+          "description": "Airbus A380-800 aircraft characteristics, general characteristics table: usable fuel capacity 323,546 liters / 85,472 U.S. gallons. Fun fact: Airbus landing-gear description: two four-wheel wing bogies, two six-wheel body bogies and a twin-wheel nose gear; 2×4 + 2×6 + 2 = 22."
         },
         {
           "url": "https://www.eztrailer.net/pdf/Aluminum-Elliptical-Double-Taper1.pdf",

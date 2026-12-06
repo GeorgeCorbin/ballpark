@@ -1,0 +1,1020 @@
+{
+  "reviewedAt": "2026-12-06T16:32:15+00:00",
+  "scope": "All 84 questions retained from the original 300-candidate review: 38 earlier additions plus the latest 46.",
+  "standard": "One short, source-backed extra discovery, distinct from the answer/explanation/reference; no vague filler, unsupported trivia, or unnecessary scoring notes.",
+  "counts": {
+    "kept": 8,
+    "replaced": 36,
+    "added": 40
+  },
+  "questions": [
+    {
+      "questionId": "q-paper-plane-distance-2025",
+      "question": "How many feet did the record paper airplane fly in December 2025?",
+      "previousFact": "That is longer than three NBA courts placed end to end.",
+      "fact": "That is longer than three NBA courts placed end to end.",
+      "decision": "kept",
+      "factSource": {
+        "url": "https://jr.nba.com/interactive-court/",
+        "description": "NBA court length is 94 feet; three total 282 feet, below the question’s reported 322 feet 11 inches."
+      },
+      "editorialReason": "Keep a concrete physical comparison that helps players picture an otherwise surprising throw."
+    },
+    {
+      "questionId": "q-friends-original-episodes",
+      "question": "How many original episodes of Friends were made?",
+      "previousFact": "A streaming episode count can differ when two original parts are combined.",
+      "fact": "The cast filmed at the famous opening-credits fountain only twice.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.wbstudiotour.com/news/see-the-real-friends-fountain/",
+        "description": "Warner Bros. Studio Tour says the cast shot at the opening-credits fountain only twice."
+      },
+      "editorialReason": "A specific filming anecdote replaces a technical note about streaming episode counts."
+    },
+    {
+      "questionId": "q-harry-potter-film-hours",
+      "question": "About how many hours do the eight original Harry Potter films total?",
+      "previousFact": "That is almost an entire day of films before taking any breaks.",
+      "fact": "The floating candles were first attempted with real flames suspended on wires, before the team turned to CGI.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.wbstudiotour.co.uk/the-experience/explore-the-tour/sets/the-great-hall/",
+        "description": "Studio Tour: designers first tried candle-shaped tubes containing spirit oil suspended by wires, before using CGI."
+      },
+      "editorialReason": "A memorable practical-effects story replaces a conversion of the answer into a fraction of a day."
+    },
+    {
+      "questionId": "q-sulley-fur-hairs",
+      "question": "About how many million hairs cover Sulley in Monsters, Inc.?",
+      "previousFact": "The animation team studied imitation llama and gorilla fur.",
+      "fact": "The animation team studied imitation llama and gorilla fur.",
+      "decision": "kept",
+      "factSource": {
+        "url": "https://d23.com/this-day/monsters-inc-premieres/",
+        "description": "Disney D23 says faux llama and gorilla fur were studied when designing Sulley’s hair."
+      },
+      "editorialReason": "Keep a specific, amusing behind-the-scenes detail about a recognizable character."
+    },
+    {
+      "questionId": "q-rapunzel-hair-length",
+      "question": "How many feet long is Rapunzel’s hair in Tangled?",
+      "previousFact": "Imagine laying that tower-length hair along the ground.",
+      "fact": "Animators gave Rapunzel more than 100,000 strands of hair to bring to life.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://chipandco.com/a-chat-with-tangled-directors-byron-howard-and-nathan-greno-part-2-22666/",
+        "description": "First-hand interview: director Byron Howard says Rapunzel’s hair has over 100,000 strands."
+      },
+      "editorialReason": "A concrete production detail replaces an instruction to imagine the question’s answer."
+    },
+    {
+      "questionId": "q-sesame-street-countries-2019",
+      "question": "By 2019, Sesame Street reached children in about how many countries?",
+      "previousFact": "The same announcement reported more than 70 languages.",
+      "fact": "By its 50th anniversary, Sesame Street reached children in more than 70 languages.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://sesameworkshop.org/about-us/press-room/sesame-street-celebrates-50-years-and-counting/",
+        "description": "Sesame Workshop’s 50th-anniversary release: over 70 languages and 150 countries."
+      },
+      "editorialReason": "Keep the genuinely interesting international reach, but remove the report-about-a-report phrasing."
+    },
+    {
+      "questionId": "q-oscars-red-carpet-2024",
+      "question": "How many feet long was the 2024 Oscars red carpet?",
+      "previousFact": "That is longer than seven NBA basketball courts.",
+      "fact": "The Oscars carpet was champagne-colored in 2023, then returned to red in 2024.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://abc13.com/post/oscars-2024-academy-awards-red-carpet-joe-lewis/14504657/",
+        "description": "ABC’s interview with the carpet producer describes the red carpet returning after the previous year’s champagne-colored carpet."
+      },
+      "editorialReason": "A recognizable tradition briefly changed color; this adds more than another length conversion."
+    },
+    {
+      "questionId": "q-eras-tour-total-attendance",
+      "question": "What was Taylor Swift’s Eras Tour total attendance, in millions?",
+      "previousFact": "The tour visited 21 countries.",
+      "fact": "A seismologist recorded shaking from Taylor’s Seattle concerts and dubbed it a “Swift Quake”.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://news.wwu.edu/wwu-seismologist-captures-swift-quake-story-goes-global",
+        "description": "WWU seismologist Jackie Caplan-Auerbach recorded concert-related signals near Lumen Field during the Seattle Eras Tour shows."
+      },
+      "editorialReason": "A surprising physical effect replaces an ordinary itinerary count; no claim that a tectonic earthquake occurred."
+    },
+    {
+      "questionId": "q-cinderella-castle-height",
+      "question": "How many feet tall is Cinderella Castle at Disney World?",
+      "previousFact": "Inside, glass mosaics tell Cinderella’s story.",
+      "fact": "The castle’s storybook mosaics include pieces made with real gold and silver.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://plandisney.disney.go.com/question/able-walk-cinderellas-castle-without-having-dinning-328904/",
+        "description": "Disney-hosted planDisney describes mosaic pieces made with 14-karat gold and silver."
+      },
+      "editorialReason": "Real precious metals are a more distinctive discovery than simply noting there are pictures inside."
+    },
+    {
+      "questionId": "q-coke-sugar-teaspoons",
+      "question": "About how many teaspoons of sugar are in a U.S. 12-ounce Coke?",
+      "previousFact": "That is a lot to picture spooning into one small drink.",
+      "fact": "Astronauts tested Coca-Cola in space using a specially designed can in 1985.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.si.edu/object/nasm_A19850814000",
+        "description": "Smithsonian’s STS 51-F Coca-Cola can record describes the 1985 carbonated-drink dispensing experiment."
+      },
+      "editorialReason": "A recognizably unusual use of an everyday drink replaces a vague comment about its sugar."
+    },
+    {
+      "questionId": "q-dairy-cow-daily-milk",
+      "question": "How many gallons of milk does an average U.S. dairy cow make daily?",
+      "previousFact": "Daily production changes through a cow’s lactation.",
+      "fact": "A cow has one stomach with four compartments for processing its food.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://extension.msstate.edu/sites/default/files/publications/P2503_web.pdf",
+        "description": "Mississippi State Extension: cattle are true ruminants with one stomach containing four compartments."
+      },
+      "editorialReason": "A clear anatomical surprise replaces a generic caution about milk output."
+    },
+    {
+      "questionId": "q-record-ice-cream-scoop-weight",
+      "question": "How many pounds did a six-foot-wide record ice cream scoop weigh?",
+      "previousFact": "The strawberry ice cream was served free to festival visitors.",
+      "fact": "Five snow sculptors helped shape the giant scoop from hundreds of ice-cream containers.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.guinnessworldrecords.com/news/2014/7/grab-a-spoon-largest-ice-cream-scoop-record-broken-58853",
+        "description": "Guinness describes five nationally ranked snow sculptors assembling the record scoop from 733 containers."
+      },
+      "editorialReason": "The unexpected use of snow sculptors adds a memorable story beyond the answer’s weight."
+    },
+    {
+      "questionId": "q-corn-ear-kernels",
+      "question": "About how many kernels are on a typical ear of corn?",
+      "previousFact": "Those kernels are arranged in rows, rather than scattered randomly.",
+      "fact": "Corn usually grows an even number of rows of kernels.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://extension.umn.edu/agriculture/crop-production/corn/pre-harvest-considerations-for-corn",
+        "description": "University of Minnesota’s corn yield instructions note that rows per ear are an even number."
+      },
+      "editorialReason": "A pattern players can check themselves replaces the obvious observation that kernels sit in rows."
+    },
+    {
+      "questionId": "q-apples-gallon-cider",
+      "question": "About how many apples make one U.S. gallon of fresh cider?",
+      "previousFact": "The number depends on both apple size and how much juice is extracted.",
+      "fact": "Orchards copy favorite apple varieties by grafting branches, because seeds don’t reliably grow the same apples.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.fda.gov/media/144940/download",
+        "description": "FDA Science and Our Food Supply explains that apple seeds do not reproduce the same variety; growers graft buds or cuttings to preserve it."
+      },
+      "editorialReason": "A useful garden surprise replaces a caveat about juice yield."
+    },
+    {
+      "questionId": "q-giraffe-tongue-length",
+      "question": "About how many inches long is a giraffe’s tongue?",
+      "previousFact": "Its flexible lips and tongue help it reach leaves around thorns.",
+      "fact": "Giraffes have thick, sticky saliva that coats thorns they might swallow.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://animals.sandiegozoo.org/animals/giraffe",
+        "description": "San Diego Zoo: giraffes’ thick, sticky saliva coats thorns they may swallow."
+      },
+      "editorialReason": "A specific protective adaptation adds something beyond the reference about reaching between thorns."
+    },
+    {
+      "questionId": "q-kangaroo-leap-distance",
+      "question": "About how many feet can a kangaroo cover in one long leap?",
+      "previousFact": "Kangaroo groups are called mobs.",
+      "fact": "A kangaroo uses its muscular tail like a fifth leg when it walks slowly.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.unsw.edu.au/newsroom/news/2014/07/kangaroos-use-tail-as-fifth-leg",
+        "description": "Research co-authors at UNSW describe force measurements showing the tail propels and powers slow kangaroo walking like a fifth leg."
+      },
+      "editorialReason": "A familiar animal doing something unexpected is more vivid than another collective noun."
+    },
+    {
+      "questionId": "q-lion-roar-distance",
+      "question": "About how many miles can a lion’s roar carry?",
+      "previousFact": "Female lions roar too.",
+      "fact": "Lion cubs start life with spotty coats.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://animals.sandiegozoo.org/animals/lion",
+        "description": "San Diego Zoo describes newborn cubs with dark rosette-shaped spots, or sometimes stripes."
+      },
+      "editorialReason": "An unexpected visual detail about the familiar plain-coated adult animal."
+    },
+    {
+      "questionId": "q-oldest-tortoise-age-2025",
+      "question": "In 2025, about how old was the oldest living tortoise?",
+      "previousFact": "Old photographs help support the age estimate.",
+      "fact": "Jonathan celebrated his 190th birthday with a cake made from salad.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.ideastream.org/npr-news/2022-12-07/jonathan-the-worlds-oldest-tortoise-marks-his-190th-with-fanfare-and-salad-cake",
+        "description": "NPR’s December 2022 report describes Jonathan’s birthday celebration and tortoise-friendly salad cake."
+      },
+      "editorialReason": "A specific, warm birthday story replaces a dry comment about age-verification photos."
+    },
+    {
+      "questionId": "q-emperor-penguin-typical-dive",
+      "question": "How many minutes does a typical emperor penguin’s dive last?",
+      "previousFact": "Researchers use time-depth recorders to study these dives.",
+      "fact": "The father keeps the egg warm on his feet through the Antarctic winter.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/",
+        "description": "Australian Antarctic Program: the female transfers the egg to the male’s feet, covered by a skin fold, while she leaves to forage over winter."
+      },
+      "editorialReason": "A memorable parenting behavior replaces a description of research equipment."
+    },
+    {
+      "questionId": "q-house-cat-sleep",
+      "question": "How many hours a day do house cats usually sleep?",
+      "previousFact": "Warm spots such as radiators and fresh laundry are favorite nap sites.",
+      "fact": "Cats have a third eyelid—a pale membrane tucked into the inner corner of each eye.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.cats.org.uk/cats-blog/why-do-cats-slow-blink",
+        "description": "Cats Protection describes the third eyelid as a thin, pale membrane at the inner corner of the eye."
+      },
+      "editorialReason": "An unexpected, observable body feature replaces a generic comment about cozy sleeping spots."
+    },
+    {
+      "questionId": "q-tallest-dog-shoulder-height",
+      "question": "How many inches tall was the tallest dog ever, at the shoulder?",
+      "previousFact": "The record holder was a Great Dane from Michigan.",
+      "fact": "Zeus was tall enough to drink straight from a kitchen faucet.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.nhregister.com/news/article/Zeus-3-year-old-Great-Dane-from-Michigan-is-11470901.php",
+        "description": "Associated Press report includes a Guinness-supplied photograph of Zeus drinking from a kitchen faucet."
+      },
+      "editorialReason": "A vivid household-scale image adds personality beyond a breed and hometown."
+    },
+    {
+      "questionId": "q-oldest-pet-goldfish",
+      "question": "About how many years did the oldest recorded pet goldfish live?",
+      "previousFact": "He was a fairground prize that stayed with the family for decades.",
+      "fact": "He was a fairground prize that stayed with the family for decades.",
+      "decision": "kept",
+      "factSource": {
+        "url": "https://www.guinnessworldrecords.com/world-records/70745-oldest-goldfish-ever",
+        "description": "Guinness: Tish was won at a fairground stall in 1956 by the owners’ seven-year-old son and lived for 43 years."
+      },
+      "editorialReason": "Keep a distinctive human story about the record animal."
+    },
+    {
+      "questionId": "q-adult-male-lung-capacity",
+      "question": "About how many liters can a healthy adult man’s lungs hold?",
+      "previousFact": "Ordinary breathing uses only part of the lungs’ total capacity.",
+      "fact": "Your left lung is smaller than your right lung to leave room for your heart.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.lung.org/blog/how-your-lungs-work",
+        "description": "American Lung Association: the left lung is smaller and has a notch to make room for the heart."
+      },
+      "editorialReason": "A simple anatomical surprise replaces a general statement about unused capacity."
+    },
+    {
+      "questionId": "q-bic-pen-line-distance",
+      "question": "About how many miles of line can BIC’s classic clear-barrel pen draw?",
+      "previousFact": "The clear barrel lets you see the remaining ink.",
+      "fact": "The BIC Cristal is part of the Museum of Modern Art’s design collection in New York.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.moma.org/collection/works/82141",
+        "description": "MoMA collection record identifies the BIC Cristal ballpoint pen, designed in 1950, as a collection object."
+      },
+      "editorialReason": "A cheap everyday pen becoming a museum object is more surprising than its visibly transparent barrel."
+    },
+    {
+      "questionId": "q-energy-star-dishwasher-water-2025",
+      "question": "In 2025, what was a full-size ENERGY STAR dishwasher’s gallons/load limit?",
+      "previousFact": "Two minutes from a faucet at 2.2 gallons per minute uses more water.",
+      "fact": "ENERGY STAR recommends skipping the pre-rinse: scrape food off, then load the dishwasher.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.energystar.gov/products/dishwashers",
+        "description": "ENERGY STAR’s usage guidance says to scrape rather than pre-rinse and explains modern dishwashers can handle food soils."
+      },
+      "editorialReason": "A counterintuitive, useful household discovery replaces another arithmetic comparison."
+    },
+    {
+      "questionId": "q-bowling-pins-total-weight",
+      "question": "Together, about how many pounds do ten regulation bowling pins weigh?",
+      "previousFact": "Pin specifications even test the center of gravity.",
+      "fact": "Many familiar white bowling pins have a core made from hard maple wood.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.qubicaamfbowling.com/products/maintenance/pins",
+        "description": "QubicaAMF describes its regulation tenpins as made from kiln-dried hardwood maple; product images show the familiar white exterior."
+      },
+      "editorialReason": "The material hidden inside the pin is easier to picture than a reference to specification testing."
+    },
+    {
+      "questionId": "q-nhl-slapshot-speed-2012",
+      "question": "How fast, in mph, was the 2012 NHL All-Star record slapshot?",
+      "previousFact": "The puck moves several times faster than a human sprint.",
+      "fact": "During a shot, a hockey stick bends like a spring, storing energy before helping launch the puck.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.acs.psu.edu/drussell/publications/russell-hunt-tpt-formatted.pdf",
+        "description": "Russell and Hunt’s physics paper explains hockey-stick bending stores and releases elastic potential energy during shots."
+      },
+      "editorialReason": "An easy-to-picture mechanism adds insight beyond another speed comparison."
+    },
+    {
+      "questionId": "q-paris-gold-medal-gold-percent",
+      "question": "About what percent of a Paris 2024 gold medal was pure gold?",
+      "previousFact": "Most of its mass was silver, despite the name.",
+      "fact": "Every Paris 2024 Olympic medal contains a small piece of the Eiffel Tower.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.olympics.com/ioc/news/paris-2024-olympic-paralympic-medals-reveal-eiffel-tower",
+        "description": "IOC medal reveal: every Paris 2024 Olympic and Paralympic medal incorporates a piece of original Eiffel Tower iron."
+      },
+      "editorialReason": "A real piece of a famous monument is a stronger surprise than another statement about metal composition."
+    },
+    {
+      "questionId": "q-largest-cricket-stadium-seats",
+      "question": "About how many people can the world’s largest cricket stadium seat?",
+      "previousFact": "The stadium is in Ahmedabad, India.",
+      "fact": "The stadium’s floodlighting comes from LEDs arranged along its roof.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://aciexcellence.secure-platform.com/a/gallery/rounds/79/details/5083",
+        "description": "Construction project entry at the American Concrete Institute describes clusters of LED lights on the stadium’s steel roof."
+      },
+      "editorialReason": "A specific feature of how the huge venue works is more engaging than its city name."
+    },
+    {
+      "questionId": "q-eiffel-tower-total-height",
+      "question": "How many feet tall is the Eiffel Tower, including its antenna?",
+      "previousFact": "Antennas have increased its height since it was first built.",
+      "fact": "The tower gets slightly taller in hot weather because its iron expands.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size",
+        "description": "Eiffel Tower operator explains thermal expansion makes the monument taller in high temperatures."
+      },
+      "editorialReason": "A famous landmark changing physical size is more memorable than the history of its antennas."
+    },
+    {
+      "questionId": "q-big-ben-clock-face-diameter",
+      "question": "About how many feet across is a clock face on Big Ben’s tower?",
+      "previousFact": "The minute hand alone is 14 feet long.",
+      "fact": "The minute hand alone is 14 feet long.",
+      "decision": "kept",
+      "factSource": {
+        "url": "https://www.parliament.uk/visiting/online-tours/virtualtours/bigben-tour/big-ben-podcast/",
+        "description": "UK Parliament’s tour guide states that the minute hand is a 14-foot hollow copper tube."
+      },
+      "editorialReason": "Keep a surprising physical detail that adds to, rather than merely repeats, the face diameter."
+    },
+    {
+      "questionId": "q-large-raindrop-fall-speed",
+      "question": "About how fast, in mph, can large raindrops fall in still air?",
+      "previousFact": "Large falling drops flatten instead of keeping a cartoon teardrop shape.",
+      "fact": "Large raindrops flatten at the bottom into a shape like a hamburger bun.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://gpm.nasa.gov/resources/students-and-educators/the-shape-of-a-raindrop",
+        "description": "NASA explains that air resistance flattens larger drops into a rounded-top, flat-bottom shape like a hamburger bun."
+      },
+      "editorialReason": "Keep the strong misconception correction and make the shape comparison more visual."
+    },
+    {
+      "questionId": "q-us-record-hailstone-diameter-2010",
+      "question": "How many inches across was the U.S.-record hailstone found in 2010?",
+      "previousFact": "It weighed just under two pounds.",
+      "fact": "The record hailstone had already partly melted during a power outage before officials measured it.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.weather.gov/media/abr/vivian/073010RecordHailVivianSD.pdf",
+        "description": "NWS/NOAA report says a local power outage caused melting before the Vivian hailstone could be officially measured."
+      },
+      "editorialReason": "A specific twist in the record’s story is more memorable than a second size measurement."
+    },
+    {
+      "questionId": "q-sunflower-head-seeds",
+      "question": "About how many seeds can one large sunflower head contain?",
+      "previousFact": "One flower head can hold a whole snack bag’s worth of seeds.",
+      "fact": "A sunflower head is really a cluster of many tiny flowers.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/sunflowers",
+        "description": "Missouri Department of Conservation describes sunflower heads as tiny ray florets and central disk florets."
+      },
+      "editorialReason": "A familiar garden object turns out to be many flowers rather than one; no snack-bag claim without a defined bag."
+    },
+    {
+      "questionId": "q-a380-maximum-passengers",
+      "question": "How many passengers can the biggest double-decker airliner seat at most?",
+      "previousFact": "It has two full-length passenger decks.",
+      "fact": "Emirates has fitted some A380s with showers for First Class passengers.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.emirates.com/english/experience/cabin-features/first-class/a380/",
+        "description": "Airline’s A380 First Class page describes its onboard Shower Spa; configurations vary."
+      },
+      "editorialReason": "A shower aboard a passenger plane is an accessible surprise; this does not imply the maximum-capacity layout has showers."
+    },
+    {
+      "questionId": "q-london-eye-rotation-time",
+      "question": "How many minutes does one turn of the London Eye observation wheel take?",
+      "previousFact": "The wheel usually keeps moving while people step on and off.",
+      "fact": "The wheel usually keeps moving while people step on and off.",
+      "decision": "kept",
+      "factSource": {
+        "url": "https://www.londoneye.com/about-us/history/",
+        "description": "Operator says the wheel normally turns slowly enough for boarding and exit, with assistance for accessibility needs."
+      },
+      "editorialReason": "Keep a distinctive ride experience; usually avoids falsely implying it never stops."
+    },
+    {
+      "questionId": "q-tiger-night-food",
+      "question": "About how many pounds of food can a tiger eat in one night?",
+      "previousFact": "75 pounds is the weight of 300 quarter-pound patties.",
+      "fact": "Each tiger has its own stripe pattern, as individual as a human fingerprint.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://nationalzoo.si.edu/animals/tiger",
+        "description": "Smithsonian’s tiger profile says no two tigers have the same coat-stripe pattern and compares this with human fingerprints."
+      },
+      "editorialReason": "An independent, recognizable animal detail replaces a conversion of the food weight into burgers."
+    },
+    {
+      "questionId": "q-new-york-singapore-flight-hours",
+      "question": "About how many hours is a nonstop flight from New York to Singapore?",
+      "previousFact": "That's roughly four-fifths of a full day on one flight.",
+      "fact": "Singapore Airlines fitted its first ultra-long-range A350s with only Business and Premium Economy cabins.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.singaporeair.com/en_UK/au/corporate/newsroom/press-release/2018/July-September/ne3218-180922/",
+        "description": "Airline’s 2018 first-A350-900ULR delivery release specifies a two-class layout: Business and Premium Economy."
+      },
+      "editorialReason": "A surprising cabin choice replaces a fraction-of-a-day conversion; historical first aircraft wording survives future refits."
+    },
+    {
+      "questionId": "q-lego-falcon-piece-count",
+      "question": "How many pieces make up LEGO’s 33-inch-long Millennium Falcon?",
+      "previousFact": "",
+      "fact": "The set includes both a younger Han Solo and an older Han Solo minifigure.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.lego.com/en-us/product/millennium-falcon-75192",
+        "description": "LEGO describes interchangeable classic and sequel-era crews, including Han and older Han."
+      },
+      "editorialReason": "A recognizable character appears at two ages in one box, adding something beyond the piece count."
+    },
+    {
+      "questionId": "q-crayola-bluetiful-weight",
+      "question": "How many pounds does Crayola’s 15.6-foot giant blue crayon weigh?",
+      "previousFact": "",
+      "fact": "Its color was inspired by a blue pigment discovered in an Oregon State University chemistry lab.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://science.oregonstate.edu/IMPACT/2017/09/bluetiful-crayola-names-new-yimmn-blue-inspired-crayon",
+        "description": "Oregon State’s College of Science describes Crayola’s Bluetiful as inspired by the university’s YInMn Blue discovery."
+      },
+      "editorialReason": "Connects an everyday crayon color with a real laboratory discovery; inspired by does not falsely claim the crayon contains that pigment."
+    },
+    {
+      "questionId": "q-disney-giant-jigsaw-pieces",
+      "question": "How many pieces make up Ravensburger’s 22-foot-wide Disney puzzle?",
+      "previousFact": "Each of its ten scenes hides a Mickey Mouse symbol.",
+      "fact": "Each of its ten scenes hides a Mickey Mouse symbol.",
+      "decision": "kept",
+      "factSource": {
+        "url": "https://www.ravensburger.org/ca-en/discover/40-320-pieces-unforgettable-disney-moments/index.html",
+        "description": "Ravensburger describes a hidden Mickey symbol in each Disney scene and ten to find in total."
+      },
+      "editorialReason": "Keep the playful extra challenge, which is distinct from the puzzle’s piece count."
+    },
+    {
+      "questionId": "q-playing-card-tower-2007-height",
+      "question": "How many feet tall was the glue-free 2007 playing-card tower?",
+      "previousFact": "",
+      "fact": "The same builder once stacked a record card tower on a washing machine while it was running.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.guinnessworldrecords.com/news/press-release/2016/9/record-breaking-brands",
+        "description": "Guinness describes Bryan Berg’s card-tower record atop an operating LG washing machine."
+      },
+      "editorialReason": "A concrete, odd construction challenge is easy to picture and worth repeating to a friend."
+    },
+    {
+      "questionId": "q-paper-airplane-flight-duration-2026",
+      "question": "How many seconds did the record paper-plane flight last in 2026?",
+      "previousFact": "",
+      "fact": "The Paper Wings world championships include a paper-plane aerobatics competition.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.redbull.com/int-en/red-bull-paper-wings-world-final-results",
+        "description": "Organizer’s 2022 finals report lists Distance, Airtime and Aerobatics as the three championship categories."
+      },
+      "editorialReason": "The existence of competitive paper-plane aerobatics adds a playful extra discovery beyond airtime."
+    },
+    {
+      "questionId": "q-jurassic-park-dinosaur-screen-time",
+      "question": "About how many minutes of the first Jurassic Park show dinosaurs?",
+      "previousFact": "",
+      "fact": "The T-rex prop wasn’t waterproof, even though its famous scene was filmed in the rain.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://abcnews.com/Entertainment/jurassic-park-turns-25-scenes-moments-iconic-summer/story?id=55332468",
+        "description": "Crewmembers Winston and Rosengrant explain the T-rex was not waterproofed and had to be dried after rain scenes."
+      },
+      "editorialReason": "An amusing production problem involving a famous scene; T-rex avoids an abbreviation period truncating the teaser."
+    },
+    {
+      "questionId": "q-jaws-mechanical-shark-length",
+      "question": "How many feet long was the mechanical shark designed for Jaws?",
+      "previousFact": "Spielberg called the shark Bruce, after his lawyer.",
+      "fact": "Spielberg called the shark Bruce, after his lawyer.",
+      "decision": "kept",
+      "factSource": {
+        "url": "https://www.oscars.org/museum/only-surviving-jaws-shark-acquired-academy-museum",
+        "description": "The Academy attributes the mechanical shark’s Bruce nickname to Spielberg’s lawyer Bruce Ramer."
+      },
+      "editorialReason": "Keep a concise, specific behind-the-scenes joke."
+    },
+    {
+      "questionId": "q-harry-potter-actor-wands",
+      "question": "About how many wands did Harry Potter’s actor use across the films?",
+      "previousFact": "",
+      "fact": "Daniel Radcliffe also went through about 160 pairs of Harry’s round glasses.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.wbstudiotour.co.uk/the-experience/about/",
+        "description": "Warner Bros. Studio Tour reports Radcliffe used 160 pairs of glasses during the film series."
+      },
+      "editorialReason": "Another recognizable prop needed an unexpectedly large supply; this does not repeat the wand count."
+    },
+    {
+      "questionId": "q-original-godzilla-height",
+      "question": "How many feet tall is Godzilla in the original 1954 film?",
+      "previousFact": "",
+      "fact": "A leather glove rubbed along a double bass’s strings helped create Godzilla’s classic roar.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.gamesradar.com/godzilla-interview-director-gareth-edwards-talks-big-lizards/",
+        "description": "In a first-hand interview, Godzilla director Gareth Edwards describes the original roar’s double bass and scraped leather glove."
+      },
+      "editorialReason": "A surprising real sound-making technique involving two recognizable objects."
+    },
+    {
+      "questionId": "q-madonna-rio-2024-crowd",
+      "question": "About how many people attended Madonna’s free Rio show in 2024?",
+      "previousFact": "",
+      "fact": "An elevated walkway linked Madonna’s hotel directly to the beach stage.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.enca.com/lifestyle/giddy-rio-braces-huge-madonna-show-copacabana-beach",
+        "description": "AFP’s on-location concert report describes the raised walkway from Copacabana Palace hotel to the stage."
+      },
+      "editorialReason": "A vivid backstage detail of how a huge beach concert was arranged; not another crowd estimate."
+    },
+    {
+      "questionId": "q-epcot-aquarium-volume",
+      "question": "How many gallons fill Disney World’s giant EPCOT aquarium?",
+      "previousFact": "",
+      "fact": "You can eat dinner beside underwater windows looking directly into the aquarium.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://disneyworld.disney.go.com/dining/restaurants/coral-reef-restaurant/",
+        "description": "Disney’s Coral Reef Restaurant page describes panoramic windows into the Seas aquarium from its dining tables."
+      },
+      "editorialReason": "A relatable experience inside a huge aquarium is more engaging than its volume alone."
+    },
+    {
+      "questionId": "q-oreo-reported-yearly-production",
+      "question": "In 2019, Oreo said it made about how many cookies each year?",
+      "previousFact": "",
+      "fact": "The maker says making and baking an Oreo takes about two hours.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.mondelezinternational.com/news/oreo-little-known-facts/",
+        "description": "Mondelēz’s Oreo facts page gives two hours for making and baking a cookie; this is not two hours of oven time alone."
+      },
+      "editorialReason": "An unexpectedly lengthy production process adds a new dimension to an everyday snack."
+    },
+    {
+      "questionId": "q-jelly-belly-making-time",
+      "question": "How many days can making a Jelly Belly jelly bean take?",
+      "previousFact": "",
+      "fact": "More than three tons of Jelly Belly beans were supplied for Reagan’s 1981 inauguration festivities.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.reaganlibrary.gov/reagans/ronald-reagan/jelly-bellyr-jelly-beans-and-ronald-reagan",
+        "description": "The presidential library records three and a half tons shipped for the 1981 inaugural festivities; it dates blueberry development to 1980."
+      },
+      "editorialReason": "A surprising quantity tied to a familiar historical event, without claiming the flavor was invented in 1981."
+    },
+    {
+      "questionId": "q-big-mac-sesame-seeds",
+      "question": "About how many sesame seeds top an Australian Big Mac bun?",
+      "previousFact": "",
+      "fact": "A young advertising assistant at McDonald’s headquarters came up with the name “Big Mac”.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://mcdonalds.bg/en/every-time-again/",
+        "description": "McDonald’s Bulgarian brand history credits advertising assistant Esther Glickstein Rose with the name."
+      },
+      "editorialReason": "A specific human origin for a ubiquitous product; use the source’s role rather than embellishing it."
+    },
+    {
+      "questionId": "q-coca-cola-daily-servings-2024",
+      "question": "In 2024, Coca-Cola’s brands: how many billion 8-oz servings a day?",
+      "previousFact": "",
+      "fact": "The first Coca-Cola was sold for five cents a glass at a pharmacy soda fountain.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.coca-colacompany.com/about-us/history/the-birth-of-a-refreshing-idea",
+        "description": "Company history: the first Coca-Cola was sold at Jacobs’ Pharmacy for five cents a glass."
+      },
+      "editorialReason": "A familiar global drink’s small pharmacy origin makes a specific historical surprise."
+    },
+    {
+      "questionId": "q-record-pumpkin-weight-2025",
+      "question": "How many pounds did the world-record pumpkin of 2025 weigh?",
+      "previousFact": "",
+      "fact": "The growers nicknamed their giant pumpkin Muggle.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.guinnessworldrecords.com/news/2026/10/pumpkinpalooza-how-the-worlds-biggest-pumpkin-record-fell-twice-in-one-week",
+        "description": "Guinness explicitly identifies the Paton brothers’ 2025 pumpkin as Muggle; later pumpkins broke its weight record."
+      },
+      "editorialReason": "Keep the record’s 2025 scope and add a playful real nickname without inventing why it was chosen."
+    },
+    {
+      "questionId": "q-pineapple-fruitlets",
+      "question": "How many tiny fruits fuse together to make one pineapple?",
+      "previousFact": "",
+      "fact": "You can grow a new pineapple plant from the leafy crown of a store-bought pineapple.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/pineapple/",
+        "description": "UF/IFAS explains that the saved leafy top of a store-bought pineapple can be planted."
+      },
+      "editorialReason": "A useful, surprising second life for something players usually discard."
+    },
+    {
+      "questionId": "q-wine-bottle-grape-weight",
+      "question": "About how many pounds of grapes make a 750 mL bottle of dry wine?",
+      "previousFact": "",
+      "fact": "Oak barrels can give wine vanilla and clove aromas.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://rmi.ucdavis.edu/blog/what-makes-wine-distinctive",
+        "description": "UC Davis Robert Mondavi Institute describes vanilla and clove notes appearing after wine’s contact with oak."
+      },
+      "editorialReason": "A familiar flavor arising from a wooden barrel adds something independent of grape weight; no recipe or conversion caveat."
+    },
+    {
+      "questionId": "q-newborn-african-elephant-weight",
+      "question": "About how many pounds does a newborn African elephant weigh?",
+      "previousFact": "",
+      "fact": "Baby elephants sometimes suck their trunks, a bit like babies sucking their thumbs.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://s3.amazonaws.com/ifaw-pantheon/sites/default/files/legacy/education-publications/uk/uk-aae-collection-animals-and-environment-ages-8-11.pdf",
+        "description": "IFAW Animals and Environment education resource describes baby elephants sucking their trunks like children suck thumbs."
+      },
+      "editorialReason": "A relatable, charming behavior adds something beyond the newborn’s size."
+    },
+    {
+      "questionId": "q-wolf-daily-travel",
+      "question": "About how many miles can a hunting wolf cover in a day?",
+      "previousFact": "",
+      "fact": "A typical wolf pack is a family: parents and their young.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.nps.gov/articles/life-of-a-wolf.htm",
+        "description": "NPS describes natural wolf packs as family units of a mated pair and offspring, with occasional variations."
+      },
+      "editorialReason": "A social insight corrects the common impression of unrelated wolves constantly fighting for leadership; typical avoids an absolute."
+    },
+    {
+      "questionId": "q-newborn-polar-bear-weight",
+      "question": "About how many pounds does a tiny newborn polar bear weigh?",
+      "previousFact": "The cubs are born blind and toothless.",
+      "fact": "Under that white fur, an adult polar bear has black skin.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin/",
+        "description": "Polar Bears International states polar bears have black skin beneath their white-looking fur."
+      },
+      "editorialReason": "A visual surprise about a familiar animal is stronger than the fairly common newborn traits; adult qualifier avoids implying newborn skin color."
+    },
+    {
+      "questionId": "q-wild-sloth-sleep-study",
+      "question": "In a rainforest study, how many hours a day did wild sloths sleep?",
+      "previousFact": "",
+      "fact": "Algae can grow in sloths’ fur, giving it a greenish tint.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://animals.sandiegozoo.org/animals/two-toed-sloth",
+        "description": "San Diego Zoo describes algae growing in sloth fur and producing a greenish tint, particularly in the wet season."
+      },
+      "editorialReason": "A little living ecosystem in an animal’s coat is a genuine extra discovery, not another sleep statistic."
+    },
+    {
+      "questionId": "q-alligator-lifetime-teeth",
+      "question": "About how many teeth can an American alligator use in its lifetime?",
+      "previousFact": "",
+      "fact": "A mother alligator carries her hatchlings to the water inside her mouth.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.nps.gov/ever/learn/nature/alligator.htm",
+        "description": "Everglades NPS species profile describes the female carrying hatchlings in her mouth down to the water."
+      },
+      "editorialReason": "A surprisingly gentle use for the frightening mouth is memorable and independent of lifetime tooth turnover."
+    },
+    {
+      "questionId": "q-giant-tortoise-goliath-weight",
+      "question": "How many pounds did the 4-foot-5 record giant tortoise weigh?",
+      "previousFact": "",
+      "fact": "Small birds help clean parasites from Galápagos tortoises’ skin.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://library.iucn-isg.org/documents/1980/Christian_1980_The_Auk.pdf",
+        "description": "Peer-reviewed Galápagos bird/reptile study discusses cleaning symbiosis between Darwin’s finches and giant tortoises, citing the detailed tortoise field study."
+      },
+      "editorialReason": "A small animal helping a giant one is a clear, friendly behavioral surprise."
+    },
+    {
+      "questionId": "q-giant-octopus-sucker-count",
+      "question": "How many suckers can a female giant Pacific octopus have?",
+      "previousFact": "The suckers help it sense taste and smell as well as grip.",
+      "fact": "An octopus can taste with its suckers.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.pdza.org/distracting-the-octopus/",
+        "description": "Point Defiance Zoo describes giant Pacific octopus suckers as helping it explore through taste and smell."
+      },
+      "editorialReason": "Keep the strong sensory surprise and make it concise and conversational."
+    },
+    {
+      "questionId": "q-blue-whale-feeding-day-krill",
+      "question": "On feeding days, about how many pounds of krill can a blue whale eat?",
+      "previousFact": "",
+      "fact": "Scientists can estimate a blue whale’s age by counting layers in its earwax.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+        "description": "NOAA explains age estimates from layers in wax-like earplugs collected from deceased whales."
+      },
+      "editorialReason": "An everyday substance acting like tree rings is memorable; no suggestion of sampling living whales."
+    },
+    {
+      "questionId": "q-record-puppy-litter",
+      "question": "How many puppies were born in the record litter set in 2004?",
+      "previousFact": "",
+      "fact": "Tia was a Neapolitan Mastiff—the breed used to play Hagrid’s dog Fang in the Harry Potter films.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.akc.org/expert-advice/lifestyle/meet-the-neapolitan-mastiff-formidable-with-intruders-loyal-and-loving-with/",
+        "description": "AKC describes Neapolitan Mastiffs playing Fang in the films; the existing Guinness litter source identifies Tia’s breed."
+      },
+      "editorialReason": "Connects an unfamiliar breed with a familiar movie character; explicitly films rather than the book’s boarhound description."
+    },
+    {
+      "questionId": "q-longest-cat-stewie-length",
+      "question": "How many inches long was the record cat, nose to tail tip, in 2010?",
+      "previousFact": "",
+      "fact": "Stewie was also a therapy cat who visited people in a senior centre.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.guinnessworldrecords.com/news/2013/2/rip-stewie-worlds-longest-cat-passes-away-46912",
+        "description": "Guinness reports Stewie was a certified therapy animal that frequently visited a local senior centre."
+      },
+      "editorialReason": "A warm, specific story gives the record animal personality without another measurement."
+    },
+    {
+      "questionId": "q-border-collie-object-names",
+      "question": "How many toy names did a border collie learn in a 2011 study?",
+      "previousFact": "",
+      "fact": "Chaser could pick out an unfamiliar toy when asked for a name she had never heard before.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21145379/",
+        "description": "Pilley and Reid’s Experiment 4 demonstrated learning by exclusion: inferring a novel object’s name among familiar named objects."
+      },
+      "editorialReason": "A simple example of reasoning is more surprising than another vocabulary total; no claim that this equals human language."
+    },
+    {
+      "questionId": "q-adult-skin-surface-area",
+      "question": "About how many square feet of skin cover an adult body?",
+      "previousFact": "",
+      "fact": "Goosebumps happen when tiny muscles pull your hairs upright.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://health.clevelandclinic.org/why-do-you-get-goosebumps",
+        "description": "Cleveland Clinic explains goosebumps result from contraction of small muscles attached to hair follicles."
+      },
+      "editorialReason": "An ordinary sensation turns out to involve many tiny muscles; easy to understand without specialist terms."
+    },
+    {
+      "questionId": "q-outer-skin-renewal-time",
+      "question": "About how many days do cells take to renew the outer skin layer?",
+      "previousFact": "",
+      "fact": "Tattoo ink sits in a deeper skin layer, below the surface that keeps renewing.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://blogs.bcm.edu/2024/04/23/prevent-trouble-with-your-tattoo/",
+        "description": "Baylor College of Medicine explains tattoo pigment is deposited in the dermis, beneath the epidermis; epidermal renewal is documented in the question’s original sources."
+      },
+      "editorialReason": "Answers the familiar puzzle of why tattoos remain while the surface renews, without promising tattoos never fade."
+    },
+    {
+      "questionId": "q-hand-bones-including-wrist",
+      "question": "How many bones are in one adult hand, including its wrist?",
+      "previousFact": "",
+      "fact": "Long tendons let muscles in your forearm help move your fingers like puppet strings.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.assh.org/handcare/servlet/servlet.FileDownload?file=00P0a00000obXKZEA2",
+        "description": "American Society for Surgery of the Hand explains finger movement via forearm muscles and flexor tendons; puppet strings is a clearly illustrative analogy."
+      },
+      "editorialReason": "A tangible mechanism makes anatomy interesting without another bone count or a misleading claim that fingers contain no muscles of any kind."
+    },
+    {
+      "questionId": "q-dripping-faucet-yearly-water",
+      "question": "One drip a second: about how many gallons can a tap waste yearly?",
+      "previousFact": "The EPA compares that waste with more than 180 showers.",
+      "fact": "The EPA compares that waste with more than 180 showers.",
+      "decision": "kept",
+      "factSource": {
+        "url": "https://www.epa.gov/watersense/fix-leak-week",
+        "description": "EPA compares the annual loss from a once-per-second faucet drip with water used for more than 180 showers."
+      },
+      "editorialReason": "Keep a concrete household-scale comparison, clearly attributed as EPA’s benchmark rather than a universal shower duration."
+    },
+    {
+      "questionId": "q-us-daily-waste-2018",
+      "question": "U.S. everyday waste: how many pounds per person per day in 2018?",
+      "previousFact": "",
+      "fact": "Food was the biggest single component of everyday waste sent to American landfills in 2018.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/national-overview-facts-and-figures-materials",
+        "description": "EPA’s landfill section identifies food as the largest 2018 municipal landfill component at about 24 percent; this is not all waste generated."
+      },
+      "editorialReason": "A specific counterintuitive composition fact; preserve the year and landfill scope."
+    },
+    {
+      "questionId": "q-aluminum-cans-per-pound",
+      "question": "About how many empty 12-ounce soda cans use a pound of aluminum?",
+      "previousFact": "",
+      "fact": "A used aluminum can can return to a store as a new can in as little as 60 days.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.abcrc.com/bring-it-in/aluminum-cans/",
+        "description": "Alberta’s beverage-container recycling operator describes remanufactured cans returning to store shelves in as little as 60 days."
+      },
+      "editorialReason": "An unexpectedly fast recycling journey adds a new discovery; can and as little as avoid guaranteeing every recycling cycle."
+    },
+    {
+      "questionId": "q-mlb-longest-homer-2019",
+      "question": "How far, in feet, did MLB track 2019’s longest home run?",
+      "previousFact": "",
+      "fact": "Before games, baseballs get rubbed with special mud to take the shine off the leather.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://abcnews.com/Sports/memo-mlb-require-teams-muddy-ball-exact-technique/story?id=85534018",
+        "description": "ESPN’s report on a league memo describes pre-game baseball preparation using rubbing mud to remove the glossy finish."
+      },
+      "editorialReason": "A quirky real ritual involving familiar sporting equipment adds more than another home-run measurement."
+    },
+    {
+      "questionId": "q-zamboni-snow-removal-weight",
+      "question": "About how many pounds of snow can a Zamboni remove in a resurfacing?",
+      "previousFact": "",
+      "fact": "The first Zamboni was built with surplus military parts, including its engine and axles.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://zamboni.com/about/zamboni-archives/patents/",
+        "description": "Manufacturer’s Model A history describes a hand-built chassis using a war-surplus engine and axles."
+      },
+      "editorialReason": "An unexpected origin story is accessible even to someone unfamiliar with ice-rink engineering."
+    },
+    {
+      "questionId": "q-great-pyramid-original-height",
+      "question": "How many feet tall was the Great Pyramid when newly built?",
+      "previousFact": "Its exterior was once covered in high-quality limestone casing.",
+      "fact": "The pyramid once had a smooth white limestone covering polished to a shine.",
+      "decision": "replaced",
+      "factSource": {
+        "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza",
+        "description": "National Museums Scotland’s actual casing-stone collection account describes fine white limestone polished until it shone."
+      },
+      "editorialReason": "A vivid picture of how the landmark originally looked replaces the bland phrase high-quality casing."
+    },
+    {
+      "questionId": "q-great-wall-all-eras-length",
+      "question": "China’s Great Wall system, all eras: about how many miles in total?",
+      "previousFact": "",
+      "fact": "The Great Wall is too thin to see from the Moon with the naked eye.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://esrs.jsc.nasa.gov/FAQ/",
+        "description": "NASA’s astronaut-photography FAQ states the Great Wall is not visible with the naked eye from the Moon."
+      },
+      "editorialReason": "A familiar myth corrected with a clear observer/location limit; does not claim it can never appear in orbital photographs."
+    },
+    {
+      "questionId": "q-horseshoe-falls-water-flow",
+      "question": "About how many gallons flow over Niagara’s Horseshoe Falls each second?",
+      "previousFact": "",
+      "fact": "The falls used to be about seven miles farther downstream; erosion has slowly moved the brink upstream.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.niagarafallsstatepark.com/park-information/amazing-niagara-facts/",
+        "description": "Niagara Falls State Park describes the falls’ former position seven miles downriver and upstream erosion over more than 12,000 years."
+      },
+      "editorialReason": "A familiar landmark actually moving over time is more interesting than another water-volume comparison."
+    },
+    {
+      "questionId": "q-everest-above-sea-level-height",
+      "question": "How many feet above sea level is Mount Everest’s summit?",
+      "previousFact": "",
+      "fact": "Rocks near Everest’s summit contain fossils of ancient sea creatures.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.montana.edu/everest/resources/documents/lesson03/Lesson03_Sea_Floor_to_Summit.pdf",
+        "description": "Montana State’s Everest Education Expedition describes fossil-bearing marine limestones in the summit pyramid, deposited in the ancient Tethys Ocean."
+      },
+      "editorialReason": "Ancient sea life at the highest summit is an unmistakable, shareable surprise."
+    },
+    {
+      "questionId": "q-cumulus-cloud-water-model",
+      "question": "A cloud roughly 0.6 mile on each side holds how many pounds of water?",
+      "previousFact": "",
+      "fact": "Clouds can hold tiny liquid droplets even when the air is below freezing.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.weather.gov/zme/safety_ice",
+        "description": "NWS explains supercooled cloud water: liquid droplets at below-freezing air temperatures, which can freeze onto aircraft surfaces."
+      },
+      "editorialReason": "A surprising property of ordinary water, without jargon or claiming every cloud/model has those conditions."
+    },
+    {
+      "questionId": "q-colorado-1921-record-snowfall",
+      "question": "Colorado’s 1921 record snowfall: how many inches fell in 24 hours?",
+      "previousFact": "",
+      "fact": "Snow can turn straight into water vapor without melting first.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.usgs.gov/water-science-school/science/sublimation-and-water-cycle",
+        "description": "USGS explains sublimation as snow or ice changing directly to water vapor without first becoming liquid."
+      },
+      "editorialReason": "A familiar winter observation has a surprising mechanism, beyond another snow-depth conversion."
+    },
+    {
+      "questionId": "q-global-lightning-flash-rate",
+      "question": "About how many lightning flashes happen worldwide each second?",
+      "previousFact": "",
+      "fact": "The air in lightning’s path can briefly be hotter than the surface of the Sun.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.weather.gov/safety/lightning-temperature",
+        "description": "NWS explains lightning heats the surrounding air to temperatures above the Sun’s surface; the heated air, not electrical charge itself, has that temperature."
+      },
+      "editorialReason": "A strong physical comparison, carefully worded without an incorrect temperature ratio."
+    },
+    {
+      "questionId": "q-large-oak-yearly-water",
+      "question": "About how many gallons can a large oak release into the air yearly?",
+      "previousFact": "",
+      "fact": "Some oaks get their start from acorns squirrels buried but never came back for.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://ask.extension.org/kb/faq.php?id=921601",
+        "description": "Cooperative Extension’s squirrel-caching explanation describes abandoned buried acorns helping establish native white oaks."
+      },
+      "editorialReason": "A familiar animal inadvertently planting trees is memorable; no unsupported claim about a forgetting rate."
+    },
+    {
+      "questionId": "q-a380-fuel-capacity",
+      "question": "How many gallons of fuel can the giant double-decker A380 hold?",
+      "previousFact": "",
+      "fact": "The A380 rolls on 22 wheels, including two under its nose.",
+      "decision": "added",
+      "factSource": {
+        "url": "https://www.airbus.com/sites/default/files/2021-11/Airbus-Aircraft-AC-A380.pdf",
+        "description": "Airbus landing-gear description: two four-wheel wing bogies, two six-wheel body bogies and a twin-wheel nose gear; 2×4 + 2×6 + 2 = 22."
+      },
+      "editorialReason": "A clear, easily pictured design detail distinct from fuel capacity; the total is transparent arithmetic from manufacturer specifications."
+    }
+  ]
+}

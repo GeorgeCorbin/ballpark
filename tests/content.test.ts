@@ -8,6 +8,9 @@ const bank = JSON.parse(readFileSync(new URL('../content/questions.json', import
   retired: string[];
   questions: EditorialQuestion[];
 };
+const factReview = JSON.parse(readFileSync(new URL('../content/reviews/fun-facts.json', import.meta.url), 'utf8')) as {
+  questions: Array<{ questionId: string; fact: string; factSource: { url: string } }>;
+};
 
 // These checks catch publication and mobile-copy regressions in the real bank.
 // They do not replace an editor checking the claims against the linked sources.
@@ -30,8 +33,9 @@ describe('editorial question bank', () => {
     }
   });
 
-  it('gives published answers a publisher and documented HTTPS sources', () => {
+  it('gives published questions a bonus fact, publisher and documented HTTPS sources', () => {
     for (const question of bank.questions.filter(q => q.status === 'approved')) {
+      expect(question.fact?.trim().length, question.id).toBeGreaterThan(0);
       expect(question.answerSource?.trim().length, question.id).toBeGreaterThan(0);
       for (const source of question.sources) {
         const url = new URL(source.url);
@@ -47,6 +51,22 @@ describe('editorial question bank', () => {
       expect(question.text.length, `${question.id}: question`).toBeLessThanOrEqual(75);
       expect(question.reference.length, `${question.id}: reference`).toBeLessThanOrEqual(65);
       expect(question.unit.length, `${question.id}: unit`).toBeLessThanOrEqual(16);
+    }
+  });
+
+  it('publishes the reviewed facts and their evidence without truncating the reveal', () => {
+    for (const review of factReview.questions) {
+      const question = bank.questions.find(q => q.id === review.questionId);
+      // The audit is historical; an editor may later retire a reviewed question.
+      if (!question) {
+        expect(bank.retired, review.questionId).toContain(review.questionId);
+        continue;
+      }
+      expect(question.fact, question.id).toBe(review.fact);
+      expect(question.fact?.trim().length, question.id).toBeGreaterThan(0);
+      expect(question.fact!.length, question.id).toBeLessThanOrEqual(160);
+      expect(question.fact!.split(/(?<=[.!?])\s/), question.id).toHaveLength(1);
+      expect(question.sources.map(source => source.url), question.id).toContain(review.factSource.url);
     }
   });
 });

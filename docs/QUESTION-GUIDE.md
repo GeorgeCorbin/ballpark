@@ -169,7 +169,15 @@ Shown on the reveal. Name the source and give the number in a sentence. If you a
 
 ### Fact
 
-A short bonus fact for the reveal screen, related but not repeating the explanation. "Her index finger alone is 8 feet long." It also needs a source.
+A short extra discovery a player might tell a friend, related to the subject but not repeating the answer or explanation. Good choices include an unusual animal behavior, a behind-the-scenes story, a useful misconception correction, or a vivid sourced comparison.
+
+- Give a concrete fact, not a reaction ("That's a lot of milk"), a generic caveat ("It varies by animal"), or a plain conversion of the answer.
+- Keep it to one sentence, at most 160 characters. The reveal takes the first sentence and caps it at 180 characters. Avoid abbreviation periods such as `U.S.` or `T. rex`, which can cut that teaser short; use "American" or "T-rex" where appropriate.
+- Check the actual claim against a credible source and include its evidence in `sources`. Preserve meaningful qualifiers: some aircraft have showers, for example, not every configuration of that model.
+- Prefer a separate discovery over another number alone. "The pen's barrel is clear" is dull; "The Museum of Modern Art has a BIC pen in its collection" is a stronger addition to a question about writing distance.
+- Do not leave an approved addition's fact blank: the reveal otherwise falls back to its answer explanation. Research a worthwhile extra before publishing.
+
+See the [recent fun-fact review](FUN-FACT-REVIEW.md) for sourced examples and the before/after audit. Keep the fact-review date separate from `verifiedAt` when the answer itself has not been rechecked.
 
 ## Answers, ranges and difficulty
 
